@@ -1,0 +1,118 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "1",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "104-VT-INDN-MAIN/104-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "55 mins",
+    "2": "64 mins",
+    "3": "48 mins"
+  },
+  "IngredientsIdList": [
+    "134",
+    "211",
+    "170"
+  ],
+  "averageRating": 3.5,
+  "LandscapeImage": "104-VT-INDN-MAIN/104-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sanjog@euphotic.io",
+      "timestamp": 1737697598
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sanjog@euphotic.io",
+      "timestamp": 1737697610
+    },
+    {
+      "action": "Unpublished",
+      "editor": "priyanshu@euphotic.io",
+      "timestamp": 1743416441
+    },
+    {
+      "action": "Unpublished",
+      "editor": "priyanshu@euphotic.io",
+      "timestamp": 1743419071
+    },
+    {
+      "action": "Unpublished",
+      "editor": "priyanshu@euphotic.io",
+      "timestamp": 1743419566
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748503421
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748503830
+    },
+    {
+      "action": "Published",
+      "editor": "sanjog@euphotic.io",
+      "timestamp": 1748842537
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748847230
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1757588311
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#104-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "104-VT-INDN-MAIN/104-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "trivia for this dish\nepgiojs",
+  "Allergens": [
+    "Wheat",
+    "Fish",
+    "Peanut"
+  ],
+  "CookTime": "55 mins",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "134",
+    "211"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Tomato",
+    "Garlic",
+    "Green cardamom"
+  ],
+  "TrayImage": "104-VT-INDN-MAIN/104-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "dev_testing_1",
+  "DishDescription": "testting github with user name",
+  "Recipes": [
+    "1-1",
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "104-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Spicy",
+  "Category": "Sauteed Vegetable",
+  "PreparationTags": []
+}

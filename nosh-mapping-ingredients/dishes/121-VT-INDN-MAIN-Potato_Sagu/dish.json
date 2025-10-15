@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 7,
+  "DishImage": "121-VT-INDN-MAIN/121-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "24 mins",
+    "3": "25 mins",
+    "4": "25 mins"
+  },
+  "averageRating": 4.43,
+  "LandscapeImage": "121-VT-INDN-MAIN/121-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#121-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "121-VT-INDN-MAIN/121-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "25 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "154",
+    "250",
+    "122",
+    "128",
+    "137",
+    "138",
+    "202",
+    "130",
+    "174",
+    "110"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Onion",
+    "Potato",
+    "Lemon juice",
+    "Coriander leaves",
+    "Curry leaves",
+    "Ginger",
+    "Green chilli",
+    "Hing",
+    "Dry chili",
+    "Urad dal",
+    "Chana dal"
+  ],
+  "TrayImage": "121-VT-INDN-MAIN/121-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Potato Sagu",
+  "DishDescription": "A flavorful South Indian dish made with potatoes and a fragrant blend of spices. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "121-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "boiling",
+    "boiling"
+  ]
+}

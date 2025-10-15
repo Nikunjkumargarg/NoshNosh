@@ -1,0 +1,91 @@
+{
+  "CreatedOn": "1755778500",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "535-VT-INDN-MAIN/535-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "17 mins",
+    "2": "23 mins",
+    "3": "27 mins",
+    "4": "35 mins"
+  },
+  "IngredientsIdList": [
+    "337",
+    "104",
+    "150",
+    "122",
+    "138",
+    "126",
+    "289",
+    "109"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "535-VT-INDN-MAIN/535-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1755868040
+    }
+  ],
+  "MainIngredient": "Ghee-based",
+  "Tag": "INFO",
+  "SK": "INFO#535-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c",
+    "20fcf6c6-75ea-41c8-9ca7-e560514979e7"
+  ],
+  "PortraitImage": "535-VT-INDN-MAIN/535-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "35 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "138",
+    "126",
+    "289",
+    "109",
+    "337",
+    "104",
+    "150",
+    "122"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Green chilli",
+    "Fresh cream",
+    "Saffron",
+    "Cashews",
+    "Cardamom powder",
+    "Black pepper",
+    "Paneer",
+    "Coriander leaves"
+  ],
+  "TrayImage": "535-VT-INDN-MAIN/535-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Vratwale Paneer ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "535-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "Soaking",
+    "Grinding"
+  ]
+}

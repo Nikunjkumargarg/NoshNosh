@@ -1,0 +1,64 @@
+{
+  "CreatedOn": "1735030111",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "353-VT-INDN-MAIN/353-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "40 mins",
+    "2": "46 mins",
+    "3": "57 mins"
+  },
+  "averageRating": 4,
+  "LandscapeImage": "353-VT-INDN-MAIN/353-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1741945166
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#353-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "353-VT-INDN-MAIN/353-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "57 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "263",
+    "138",
+    "134"
+  ],
+  "PrepTime": "20 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Okra/lady finger",
+    "Green chilli",
+    "Garlic"
+  ],
+  "TrayImage": "353-VT-INDN-MAIN/353-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chilli Garlic Bhindi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "353-VT-INDN-MAIN",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

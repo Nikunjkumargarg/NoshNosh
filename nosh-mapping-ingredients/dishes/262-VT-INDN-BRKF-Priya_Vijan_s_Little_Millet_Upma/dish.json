@@ -1,0 +1,137 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "262-VT-INDN-BRKF/262-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "35 mins",
+    "2": "35 mins",
+    "3": "41 mins",
+    "4": "52 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "262-VT-INDN-BRKF/262-VT-INDN-BRKF-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1743654319
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1744367189
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1744367269
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1744697343
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1745391635
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1746440364
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1746440426
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1746613511
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1746613652
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1747207669
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1747207991
+    }
+  ],
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#262-VT-INDN-BRKF",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "b9393465-bac8-4d73-9141-a74cacb4b307"
+  ],
+  "PortraitImage": "262-VT-INDN-BRKF/262-VT-INDN-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "152",
+    "108",
+    "103",
+    "250",
+    "321",
+    "122",
+    "174",
+    "110",
+    "138",
+    "137",
+    "128"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Onion",
+    "Green peas",
+    "Carrot",
+    "Beans",
+    "Lemon juice",
+    "Little millet",
+    "Coriander leaves",
+    "Urad dal",
+    "Chana dal",
+    "Green chilli",
+    "Ginger",
+    "Curry leaves"
+  ],
+  "TrayImage": "262-VT-INDN-BRKF/262-VT-INDN-BRKF-TRY.webp",
+  "isPublished": false,
+  "DishName": "Priya Vijan's Little Millet Upma",
+  "DishDescription": "A nutritious and flavorful South Indian breakfast dish made with little millet (also known as samai or kutki). It’s a great alternative to rice or semolina (rava) upma and offers a higher nutritional profile with more fiber and protein.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "262-VT-INDN-BRKF",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Breakfast",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

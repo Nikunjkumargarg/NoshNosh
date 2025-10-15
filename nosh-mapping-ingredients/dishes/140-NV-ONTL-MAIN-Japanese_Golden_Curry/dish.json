@@ -1,0 +1,93 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "140-NV-ONTL-MAIN/140-NV-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "32 mins",
+    "2": "33 mins",
+    "3": "35 mins",
+    "4": "35 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "140-NV-ONTL-MAIN/140-NV-ONTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1743484095
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1743484272
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1743485366
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1743485427
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1743575526
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#140-NV-ONTL-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "140-NV-ONTL-MAIN/140-NV-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "Japanese curry has its roots in British curry, which was introduced to Japan by the British in the late 19th century. Over time, it evolved to suit Japanese tastes .",
+  "Allergens": [
+    "Wheat",
+    "Soya"
+  ],
+  "CookTime": "35 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "108",
+    "154",
+    "207",
+    "307",
+    "148",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Carrot",
+    "Potato",
+    "Chicken (thigh boneless)",
+    "Japanese curry mix",
+    "Onion",
+    "Garlic"
+  ],
+  "TrayImage": "140-NV-ONTL-MAIN/140-NV-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Japanese Golden Curry",
+  "DishDescription": "Japanese-style golden curry, also known as \"kare\" or \"kare-raisu,\" is a popular dish in Japan known for its mild yet flavorful curry sauce served over rice. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "140-NV-ONTL-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Garlicky",
+  "Category": "Curries Non-Veg"
+}

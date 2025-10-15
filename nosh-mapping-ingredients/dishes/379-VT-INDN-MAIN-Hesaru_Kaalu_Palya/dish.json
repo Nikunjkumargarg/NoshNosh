@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1737717439",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "379-VT-INDN-MAIN/379-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "17 mins",
+    "2": "20 mins",
+    "3": "24 mins",
+    "4": "32 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "310",
+    "406",
+    "138",
+    "134"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "379-VT-INDN-MAIN/379-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1739869517
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#379-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "379-VT-INDN-MAIN/379-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "32 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "310",
+    "406",
+    "138",
+    "134"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669644",
+  "Ingredients": [
+    "Onion",
+    "Dill leaves (soya saag)",
+    "Green moong dal",
+    "Green chilli",
+    "Garlic"
+  ],
+  "TrayImage": "379-VT-INDN-MAIN/379-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Hesaru Kaalu Palya",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "379-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

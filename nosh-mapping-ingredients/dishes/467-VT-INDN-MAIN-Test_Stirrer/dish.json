@@ -1,0 +1,54 @@
+{
+  "CreatedOn": "1746450404",
+  "Creator": "Nosh",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "467-VT-INDN-MAIN/467-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "1 min"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "467-VT-INDN-MAIN/467-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748509476
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#467-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "467-VT-INDN-MAIN/467-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "1 min",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "467-VT-INDN-MAIN/467-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Test Stirrer",
+  "DishDescription": "Testing of Stirrer",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "467-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Spicy",
+  "Category": "Breakfast"
+}

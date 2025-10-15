@@ -1,0 +1,46 @@
+{
+  "CreatedOn": "1740562377",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "420-VT-INDN-MAIN/420-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#420-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "22 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": false,
+  "Course": "Main",
+  "LastUpdated": "1757669645",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "420-VT-INDN-MAIN/420-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Dry Green Peas Curry (Kerala Style)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "420-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

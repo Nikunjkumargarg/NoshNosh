@@ -1,0 +1,93 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "165-NV-CNTL-APTR/165-NV-CNTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "15 mins",
+    "3": "15 mins",
+    "4": "20 mins"
+  },
+  "IngredientsIdList": [
+    "106",
+    "214",
+    "213",
+    "184",
+    "145",
+    "326",
+    "332",
+    "162",
+    "250",
+    "122",
+    "134",
+    "148"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "165-NV-CNTL-APTR/165-NV-CNTL-APTR-LND.webp",
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#165-NV-CNTL-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "165-NV-CNTL-APTR/165-NV-CNTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Wheat"
+  ],
+  "CookTime": "15 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "106",
+    "214",
+    "213",
+    "184",
+    "145",
+    "326",
+    "332",
+    "162",
+    "250",
+    "122",
+    "134",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Capsicum",
+    "Red bellpepper",
+    "Yellow bellpepper",
+    "Sweet corn",
+    "Mushroom",
+    "Mexican seasoning",
+    "Chicken (breast boneless)",
+    "Salt",
+    "Lemon juice",
+    "Coriander leaves",
+    "Garlic",
+    "Onion"
+  ],
+  "TrayImage": "165-NV-CNTL-APTR/165-NV-CNTL-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chicken Quesadilla Filling ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "165-NV-CNTL-APTR",
+  "Flavor1": "Tangy",
+  "Flavor2": "Spicy",
+  "Category": "Appetizer"
+}

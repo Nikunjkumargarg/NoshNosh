@@ -1,0 +1,58 @@
+{
+  "CreatedOn": "1738126561",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "385-VT-INDN-SNCK/385-VT-INDN-SNCK-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "5 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1738126594
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1738134826
+    }
+  ],
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#385-VT-INDN-SNCK",
+  "Consistency": "Dry",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "5 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "160"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": false,
+  "Course": "Snacks",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Rava"
+  ],
+  "TrayImage": "385-VT-INDN-SNCK/385-VT-INDN-SNCK-TRY.webp",
+  "isPublished": false,
+  "DishName": "Indira Test",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "385-VT-INDN-SNCK",
+  "Flavor1": "Nutty",
+  "Flavor2": "Nutty",
+  "Category": "Snacks"
+}

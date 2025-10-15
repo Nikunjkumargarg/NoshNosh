@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "196-VT-INDN-MAIN/196-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins",
+    "2": "19 mins",
+    "3": "22 mins",
+    "4": "25 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "196-VT-INDN-MAIN/196-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#196-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "b09923bc-56fd-409c-af0c-4830d40d60b8"
+  ],
+  "PortraitImage": "196-VT-INDN-MAIN/196-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "25 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "151",
+    "172",
+    "122",
+    "250",
+    "270",
+    "257",
+    "128",
+    "138",
+    "202"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Tomato",
+    "Peanuts",
+    "Toor daal",
+    "Coriander leaves",
+    "Lemon juice",
+    "Jaggery",
+    "Methi seeds",
+    "Curry leaves",
+    "Green chilli",
+    "Hing"
+  ],
+  "TrayImage": "196-VT-INDN-MAIN/196-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Gujarati Dal ",
+  "DishDescription": "Also known as Gujarati dal tadka, is a flavorful and comforting lentil dish that hails from the Indian state of Gujarat.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "196-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Sweet",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

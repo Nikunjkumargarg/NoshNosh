@@ -1,0 +1,48 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "1",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "68-VT-INDN-MAIN/68-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "2": "32 mins"
+  },
+  "averageRating": 0,
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#68-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishTrivia": "test",
+  "Allergens": [],
+  "CookTime": "32 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "200",
+    "148",
+    "264"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Atta",
+    "Onion",
+    "Black chickpeas(kala chana)"
+  ],
+  "TrayImage": "68-VT-INDN-MAIN/68-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "testing - defects",
+  "DishDescription": "test",
+  "Recipes": [
+    "2-1"
+  ],
+  "DishID": "68-VT-INDN-MAIN",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Sweet-scipy",
+  "Category": "Wholemeal"
+}

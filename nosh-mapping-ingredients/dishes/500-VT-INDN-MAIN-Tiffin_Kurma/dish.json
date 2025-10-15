@@ -1,0 +1,101 @@
+{
+  "CreatedOn": "1752816298",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "500-VT-INDN-MAIN/500-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "40 mins",
+    "2": "43 mins",
+    "3": "45 mins",
+    "4": "46 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "170",
+    "136",
+    "190",
+    "131",
+    "109",
+    "261",
+    "",
+    "128",
+    "102",
+    "119",
+    "120",
+    "262"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "500-VT-INDN-MAIN/500-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1752840942
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#500-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "500-VT-INDN-MAIN/500-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "46 mins",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "170",
+    "136",
+    "190",
+    "131",
+    "109",
+    "261",
+    "138",
+    "128",
+    "102",
+    "119",
+    "120",
+    "262"
+  ],
+  "PrepTime": "20 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "Onion",
+    "Tomato",
+    "Ginger garlic paste",
+    "Coconut grated",
+    "Fennel seeds",
+    "Cashews",
+    "Poppy seeds",
+    "Green chilli",
+    "Curry leaves",
+    "Bay leaf",
+    "Cinnamon",
+    "Cloves",
+    "Stone flower"
+  ],
+  "TrayImage": "500-VT-INDN-MAIN/500-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tiffin Kurma",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "500-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

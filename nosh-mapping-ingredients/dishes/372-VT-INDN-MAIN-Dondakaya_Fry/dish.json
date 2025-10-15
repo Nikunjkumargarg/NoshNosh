@@ -1,0 +1,72 @@
+{
+  "CreatedOn": "1737022690",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "372-VT-INDN-MAIN/372-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "28 mins",
+    "2": "38 mins",
+    "3": "43 mins",
+    "4": "54  mins"
+  },
+  "averageRating": 4.33,
+  "LandscapeImage": "372-VT-INDN-MAIN/372-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1739857896
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#372-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "372-VT-INDN-MAIN/372-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "54  mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "253",
+    "128",
+    "151",
+    "164",
+    "134",
+    "298"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Tendli(ivy gourd)",
+    "Curry leaves",
+    "Peanuts",
+    "Shallots",
+    "Garlic",
+    "Sambar masala"
+  ],
+  "TrayImage": "372-VT-INDN-MAIN/372-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dondakaya Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "372-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Garlicky",
+  "Category": "Sauteed Vegetable"
+}

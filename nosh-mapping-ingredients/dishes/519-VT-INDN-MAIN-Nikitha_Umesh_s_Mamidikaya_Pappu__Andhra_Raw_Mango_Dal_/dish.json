@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1755155715",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "519-VT-INDN-MAIN/519-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "23 mins",
+    "2": "24 mins",
+    "3": "31 mins",
+    "4": "37 mins"
+  },
+  "IngredientsIdList": [
+    "252",
+    "172",
+    "135",
+    "130",
+    "128",
+    "134",
+    "202",
+    "138"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "519-VT-INDN-MAIN/519-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1755324238
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#519-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "519-VT-INDN-MAIN/519-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "37 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "252",
+    "172",
+    "135",
+    "130",
+    "128",
+    "134",
+    "202",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Raw mango",
+    "Toor daal",
+    "Ghee",
+    "Dry chili",
+    "Curry leaves",
+    "Garlic",
+    "Hing",
+    "Green chilli"
+  ],
+  "TrayImage": "519-VT-INDN-MAIN/519-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Nikitha Umesh's Mamidikaya Pappu (Andhra Raw Mango Dal)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "519-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Earthy",
+  "Category": "Wholemeal",
+  "PreparationTags": []
+}

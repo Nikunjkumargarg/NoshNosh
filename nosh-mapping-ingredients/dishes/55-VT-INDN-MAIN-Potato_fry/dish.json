@@ -1,0 +1,76 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 11,
+  "DishImage": "55-VT-INDN-MAIN/55-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "28 mins",
+    "2": "28 mins",
+    "3": "29 mins",
+    "4": "31 mins"
+  },
+  "averageRating": 3.91,
+  "LandscapeImage": "55-VT-INDN-MAIN/55-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1729778040
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1729778309
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1734710041
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#55-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "55-VT-INDN-MAIN/55-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "128",
+    "130"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669645",
+  "Ingredients": [
+    "Potato",
+    "Curry leaves",
+    "Dry chili"
+  ],
+  "TrayImage": "55-VT-INDN-MAIN/55-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Potato fry",
+  "DishDescription": "A simple yet delicious dish that can be enjoyed as a side dish or snack. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "55-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

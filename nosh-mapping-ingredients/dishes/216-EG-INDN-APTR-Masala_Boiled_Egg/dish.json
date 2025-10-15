@@ -1,0 +1,66 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "216-EG-INDN-APTR/216-EG-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "14 mins",
+    "3": "15 mins",
+    "4": "16 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "216-EG-INDN-APTR/216-EG-INDN-APTR-LND.webp",
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#216-EG-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "216-EG-INDN-APTR/216-EG-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs"
+  ],
+  "CookTime": "16 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "186",
+    "122",
+    "138",
+    "136"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Eggs",
+    "Coriander leaves",
+    "Green chilli",
+    "Ginger garlic paste"
+  ],
+  "TrayImage": "216-EG-INDN-APTR/216-EG-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Masala Boiled Egg",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "216-EG-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer",
+  "PreparationTags": [
+    "boiling"
+  ]
+}

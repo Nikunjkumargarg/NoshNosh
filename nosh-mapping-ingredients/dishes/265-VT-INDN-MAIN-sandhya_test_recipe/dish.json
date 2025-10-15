@@ -1,0 +1,44 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "265-VT-INDN-MAIN/265-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins"
+  },
+  "averageRating": 5,
+  "MainIngredient": "Red-meat",
+  "Tag": "INFO",
+  "SK": "INFO#265-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "10 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "265-VT-INDN-MAIN/265-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "sandhya test recipe",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "265-VT-INDN-MAIN",
+  "Flavor1": "Nutty",
+  "Flavor2": "Sour",
+  "Category": "Wholemeal"
+}

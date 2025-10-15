@@ -1,0 +1,78 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 30,
+  "DishImage": "16-NV-INDN-MAIN/16-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "42 mins",
+    "3": "44 mins",
+    "4": "49 mins"
+  },
+  "averageRating": 4.53,
+  "LandscapeImage": "16-NV-INDN-MAIN/16-NV-INDN-MAIN-LND.webp",
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#16-NV-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "16-NV-INDN-MAIN/16-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "49 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "170",
+    "207",
+    "162",
+    "136",
+    "216",
+    "131",
+    "127",
+    "122",
+    "148",
+    "128"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Tomato",
+    "Chicken (thigh boneless)",
+    "Salt",
+    "Ginger garlic paste",
+    "Black peppercorn",
+    "Fennel seeds",
+    "Cumin",
+    "Coriander leaves",
+    "Onion",
+    "Curry leaves"
+  ],
+  "TrayImage": "16-NV-INDN-MAIN/16-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chicken Pepper Dry",
+  "DishDescription": "Pepper chicken features chicken pieces cooked with a blend of spices, including black pepper, along with onions, tomatoes, cumin and fennel seeds.",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "4-1",
+    "1-1"
+  ],
+  "DishID": "16-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Appetizer",
+  "PreparationTags": [
+    "roasting",
+    "grinding",
+    "marination"
+  ]
+}

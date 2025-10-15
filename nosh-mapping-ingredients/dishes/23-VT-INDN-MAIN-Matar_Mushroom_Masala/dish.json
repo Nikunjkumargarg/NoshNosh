@@ -1,0 +1,61 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 31,
+  "DishImage": "23-VT-INDN-MAIN/23-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "44 mins",
+    "2": "45 mins",
+    "3": "48 mins",
+    "4": "52 mins"
+  },
+  "averageRating": 4.42,
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#23-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "130",
+    "170",
+    "136",
+    "145",
+    "152"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Onion",
+    "Dry chili",
+    "Tomato",
+    "Ginger garlic paste",
+    "Mushroom",
+    "Green peas"
+  ],
+  "TrayImage": "23-VT-INDN-MAIN/23-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Matar Mushroom Masala",
+  "DishDescription": "A flavorful and aromatic Indian dish made with mushrooms and green peas (matar) cooked in a rich and spicy onion-tomato gravy.",
+  "Recipes": [
+    "2-1",
+    "2-1",
+    "3-1",
+    "4-1",
+    "1-1"
+  ],
+  "DishID": "23-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

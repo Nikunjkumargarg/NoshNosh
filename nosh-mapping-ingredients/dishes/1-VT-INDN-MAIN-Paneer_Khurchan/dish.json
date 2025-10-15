@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 44,
+  "DishImage": "1-VT-INDN-MAIN/1-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "37 mins",
+    "2": "38 mins",
+    "3": "40 mins",
+    "4": "43 mins"
+  },
+  "averageRating": 4.36,
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#1-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "43 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "137",
+    "138",
+    "170",
+    "106",
+    "150",
+    "182",
+    "136",
+    "162",
+    "115",
+    "133",
+    "173",
+    "140",
+    "198",
+    "122"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Onion",
+    "Ginger",
+    "Green chilli",
+    "Tomato",
+    "Capsicum",
+    "Paneer",
+    "Fresh curd",
+    "Ginger garlic paste",
+    "Salt",
+    "Chili powder",
+    "Garam masala",
+    "Turmeric",
+    "Kasuri methi",
+    "Mustard oil",
+    "Coriander leaves"
+  ],
+  "TrayImage": "1-VT-INDN-MAIN/1-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Paneer Khurchan",
+  "DishDescription": "A delicious North Indian dish that features Paneer (Indian cottage cheese) cooked with onions, bell peppers, tomatoes, and a blend of aromatic spices.",
+  "Recipes": [
+    "2-1",
+    "1-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "1-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "marination"
+  ]
+}

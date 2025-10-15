@@ -1,0 +1,73 @@
+{
+  "CreatedOn": "1732538975",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "328-VT-INDN-BRKF/328-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "18 mins",
+    "2": "24 mins",
+    "3": "54 mins",
+    "4": "64 mins"
+  },
+  "averageRating": 0,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1733134309
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#328-VT-INDN-BRKF",
+  "Consistency": "Whole-meal",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "64 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "138",
+    "137",
+    "128",
+    "202",
+    "182",
+    "391",
+    "122",
+    "135"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Green chilli",
+    "Ginger",
+    "Curry leaves",
+    "Hing",
+    "Fresh curd",
+    "Rice flour",
+    "Coriander leaves",
+    "Ghee"
+  ],
+  "TrayImage": "328-VT-INDN-BRKF/328-VT-INDN-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tandulachi Ukad",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "328-VT-INDN-BRKF",
+  "Flavor1": "Savoury",
+  "Flavor2": "Tangy",
+  "Category": "Breakfast"
+}

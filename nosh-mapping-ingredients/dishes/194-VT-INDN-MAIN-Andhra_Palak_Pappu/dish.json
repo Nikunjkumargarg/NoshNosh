@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 8,
+  "DishImage": "194-VT-INDN-MAIN/194-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "17 mins",
+    "2": "22 mins",
+    "3": "29 mins",
+    "4": "33 mins"
+  },
+  "averageRating": 4.5,
+  "LandscapeImage": "194-VT-INDN-MAIN/194-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#194-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "b09923bc-56fd-409c-af0c-4830d40d60b8"
+  ],
+  "PortraitImage": "194-VT-INDN-MAIN/194-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "17 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "205",
+    "172",
+    "130",
+    "148",
+    "138",
+    "128",
+    "134",
+    "174",
+    "110"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Tomato",
+    "Spinach",
+    "Toor daal",
+    "Dry chili",
+    "Onion",
+    "Green chilli",
+    "Curry leaves",
+    "Garlic",
+    "Urad dal",
+    "Chana dal"
+  ],
+  "TrayImage": "194-VT-INDN-MAIN/194-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Andhra Palak Pappu",
+  "DishDescription": "A traditional dish from the Indian state of Andhra Pradesh. It is a flavorful and nutritious lentil-based dish made with spinach (palak) and pigeon peas (toor dal)",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "194-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Spicy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

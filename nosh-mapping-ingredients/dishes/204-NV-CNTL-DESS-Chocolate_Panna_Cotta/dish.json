@@ -1,0 +1,66 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 11,
+  "DishImage": "204-NV-CNTL-DESS/204-NV-CNTL-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "5 mins",
+    "2": "12 mins",
+    "3": "14 mins",
+    "4": "15 mins"
+  },
+  "averageRating": 4.45,
+  "LandscapeImage": "204-NV-CNTL-DESS/204-NV-CNTL-DESS-LND.webp",
+  "MainIngredient": "Chocolate",
+  "Tag": "INFO",
+  "SK": "INFO#204-NV-CNTL-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "e49813da-ccc6-4e1e-9951-927bc6407d29"
+  ],
+  "PortraitImage": "204-NV-CNTL-DESS/204-NV-CNTL-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "15 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "335",
+    "351",
+    "352",
+    "166"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Dark chocolate",
+    "Gelatin",
+    "Vanilla extract",
+    "Sugar"
+  ],
+  "TrayImage": "204-NV-CNTL-DESS/204-NV-CNTL-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chocolate Panna Cotta",
+  "DishDescription": "A decadent and creamy Italian dessert that combines the smooth texture of panna cotta with the rich flavor of chocolate.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "204-NV-CNTL-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

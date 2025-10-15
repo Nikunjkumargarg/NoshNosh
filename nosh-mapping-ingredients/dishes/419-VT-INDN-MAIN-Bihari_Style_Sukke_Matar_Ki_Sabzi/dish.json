@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1740558052",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "419-VT-INDN-MAIN/419-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "33 mins",
+    "2": "37 mins",
+    "3": "38 mins",
+    "4": "39 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "136",
+    "104",
+    "122",
+    "409",
+    "148",
+    "138",
+    "102",
+    "120"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "419-VT-INDN-MAIN/419-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1740560886
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#419-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "419-VT-INDN-MAIN/419-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "33 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "104",
+    "122",
+    "409",
+    "148",
+    "138",
+    "102",
+    "120"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Black pepper",
+    "Coriander leaves",
+    "Dried green peas",
+    "Onion",
+    "Green chilli",
+    "Bay leaf",
+    "Cloves"
+  ],
+  "TrayImage": "419-VT-INDN-MAIN/419-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Bihari Style Sukke Matar Ki Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "419-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg"
+}

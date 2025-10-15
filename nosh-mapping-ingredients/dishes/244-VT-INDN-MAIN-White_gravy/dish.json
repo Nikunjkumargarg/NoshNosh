@@ -1,0 +1,54 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "244-VT-INDN-MAIN/244-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins"
+  },
+  "averageRating": 0,
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#244-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "14 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "148",
+    "109",
+    "368",
+    "219",
+    "139"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Onion",
+    "Cashews",
+    "Salt sugar mix",
+    "Nutmeg",
+    "Mace"
+  ],
+  "TrayImage": "244-VT-INDN-MAIN/244-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "White gravy",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "244-VT-INDN-MAIN",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

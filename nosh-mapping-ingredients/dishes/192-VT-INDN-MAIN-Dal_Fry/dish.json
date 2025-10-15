@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 16,
+  "DishImage": "192-VT-INDN-MAIN/192-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "27 mins",
+    "2": "32 mins",
+    "3": "33 mins",
+    "4": "35 mins"
+  },
+  "averageRating": 4.63,
+  "LandscapeImage": "192-VT-INDN-MAIN/192-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#192-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "b09923bc-56fd-409c-af0c-4830d40d60b8"
+  ],
+  "PortraitImage": "192-VT-INDN-MAIN/192-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "35 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "172",
+    "122",
+    "135",
+    "250",
+    "130",
+    "202",
+    "148",
+    "138",
+    "137",
+    "134"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669644",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Toor daal",
+    "Coriander leaves",
+    "Ghee",
+    "Lemon juice",
+    "Dry chili",
+    "Hing",
+    "Onion",
+    "Green chilli",
+    "Ginger",
+    "Garlic"
+  ],
+  "TrayImage": "192-VT-INDN-MAIN/192-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dal Fry",
+  "DishDescription": "A popular Indian dish made from lentils (usually split pigeon peas, also known as toor dal) cooked with spices and then tempered with ghee (clarified butter) and aromatic spices.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "192-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Garlicky",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

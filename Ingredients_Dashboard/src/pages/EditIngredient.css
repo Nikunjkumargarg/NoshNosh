@@ -1,0 +1,13 @@
+.btn {
+    background-color: #ff5827;
+  }
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+.edit_ingredient {
+    text-align: center;
+    color: #ff5827;
+    padding-bottom: 20px;
+}

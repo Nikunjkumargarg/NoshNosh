@@ -1,0 +1,74 @@
+{
+  "CreatedOn": "1752726942",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "498-VT-INDN-DESS/498-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "19 mins",
+    "3": "20 mins",
+    "4": "22 mins"
+  },
+  "IngredientsIdList": [
+    "135",
+    "247",
+    "337",
+    "166"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "498-VT-INDN-DESS/498-VT-INDN-DESS-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1752841828
+    }
+  ],
+  "MainIngredient": "Ghee-based",
+  "Tag": "INFO",
+  "SK": "INFO#498-VT-INDN-DESS",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "498-VT-INDN-DESS/498-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "22 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "135",
+    "247",
+    "337",
+    "166"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Ghee",
+    "Besan/gram flour",
+    "Cardamom powder",
+    "Sugar"
+  ],
+  "TrayImage": "498-VT-INDN-DESS/498-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Ghee Mysore Pak",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "498-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Nutty",
+  "Category": "Dessert"
+}

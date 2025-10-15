@@ -1,0 +1,60 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 17,
+  "DishImage": "42-VT-INDN-MAIN/42-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "36 mins",
+    "2": "39 mins",
+    "3": "41 mins",
+    "4": "48 mins"
+  },
+  "averageRating": 3.59,
+  "LandscapeImage": "42-VT-INDN-MAIN/42-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#42-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "42-VT-INDN-MAIN/42-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "48 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "170",
+    "122"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Potato",
+    "Tomato",
+    "Coriander leaves"
+  ],
+  "TrayImage": "42-VT-INDN-MAIN/42-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tariwale Aloo Tamatar",
+  "DishDescription": "A North Indian curry dish featuring potatoes (aloo) and tomatoes (tamatar) cooked in a flavorful, spiced gravy (tari).",
+  "Recipes": [
+    "1-1",
+    "3-1",
+    "4-1",
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "42-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

@@ -1,0 +1,66 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 6,
+  "DishImage": "127-VT-INDN-MAIN/127-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "49 mins",
+    "2": "50 mins",
+    "3": "52 mins",
+    "4": "54 mins"
+  },
+  "averageRating": 4.33,
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#127-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "54 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "128",
+    "202",
+    "170",
+    "136",
+    "300",
+    "122"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Onion",
+    "Curry leaves",
+    "Hing",
+    "Tomato",
+    "Ginger garlic paste",
+    "Black-eyed pea (lobia)",
+    "Coriander leaves"
+  ],
+  "TrayImage": "127-VT-INDN-MAIN/127-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Lobia Masala",
+  "DishDescription": "A flavorful North Indian dish made with black-eyed peas (lobia) cooked in a spiced tomato-based gravy.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "127-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

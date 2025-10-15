@@ -1,0 +1,74 @@
+{
+  "CreatedOn": "1742559040",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "445-VT-INDN-MAIN/445-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "24 mins",
+    "2": "26 mins"
+  },
+  "IngredientsIdList": [
+    "203",
+    "413",
+    "412",
+    "128",
+    "151",
+    "130"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "445-VT-INDN-MAIN/445-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742559256
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#445-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "445-VT-INDN-MAIN/445-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "203",
+    "413",
+    "412",
+    "128",
+    "151",
+    "130"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Brinjal",
+    "Vangi bhath masala",
+    "Cooked rice",
+    "Curry leaves",
+    "Peanuts",
+    "Dry chili"
+  ],
+  "TrayImage": "445-VT-INDN-MAIN/445-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Vangi Bhath",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "445-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

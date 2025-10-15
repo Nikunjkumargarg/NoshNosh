@@ -1,0 +1,89 @@
+{
+  "CreatedOn": "1742551167",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "441-NV-INDN-APTR/441-NV-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "9 mins",
+    "2": "11 mins",
+    "3": "13 mins",
+    "4": "14 mins"
+  },
+  "IngredientsIdList": [
+    "155",
+    "122",
+    "254",
+    "136",
+    "198",
+    "140",
+    "281",
+    "162",
+    "250"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "441-NV-INDN-APTR/441-NV-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742973499
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#441-NV-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "441-NV-INDN-APTR/441-NV-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "14 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "155",
+    "122",
+    "254",
+    "136",
+    "198",
+    "140",
+    "281",
+    "162",
+    "250"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Prawns",
+    "Coriander leaves",
+    "Chat masala",
+    "Ginger garlic paste",
+    "Mustard oil",
+    "Kasuri methi",
+    "Tandoori masala",
+    "Salt",
+    "Lemon juice"
+  ],
+  "TrayImage": "441-NV-INDN-APTR/441-NV-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tandoori Masala Prawns Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "441-NV-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer"
+}

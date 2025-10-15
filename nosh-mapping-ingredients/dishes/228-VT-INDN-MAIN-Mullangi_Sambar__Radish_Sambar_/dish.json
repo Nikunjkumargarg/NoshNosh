@@ -1,0 +1,73 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 5,
+  "DishImage": "228-VT-INDN-MAIN/228-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "45 mins",
+    "3": "51 mins",
+    "4": "58 mins"
+  },
+  "averageRating": 4.8,
+  "LandscapeImage": "228-VT-INDN-MAIN/228-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#228-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "c596f56f-b92b-430c-83e6-c3569069d35f"
+  ],
+  "PortraitImage": "228-VT-INDN-MAIN/228-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "58 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "356",
+    "172",
+    "167",
+    "298",
+    "164",
+    "130",
+    "128",
+    "202"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "White radish",
+    "Toor daal",
+    "Tamarind paste",
+    "Sambar masala",
+    "Shallots",
+    "Dry chili",
+    "Curry leaves",
+    "Hing"
+  ],
+  "TrayImage": "228-VT-INDN-MAIN/228-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mullangi Sambar (Radish Sambar)",
+  "DishDescription": "Mullangi sambar\" or \"radish sambar\" is a South Indian dish that combines the flavors of lentils (toor dal), vegetables (radish in this case), and a blend of spices. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "228-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1736686055",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "369-VT-INDN-MAIN/369-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "29 mins",
+    "2": "43 mins",
+    "3": "56 mins",
+    "4": "63 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "369-VT-INDN-MAIN/369-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1737636204
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#369-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "253",
+    "202",
+    "138",
+    "122",
+    "154"
+  ],
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "369-VT-INDN-MAIN/369-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "29 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "253",
+    "202",
+    "138",
+    "122",
+    "154"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Tendli(ivy gourd)",
+    "Hing",
+    "Green chilli",
+    "Coriander leaves",
+    "Potato"
+  ],
+  "TrayImage": "369-VT-INDN-MAIN/369-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tendli Aloo Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "369-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

@@ -1,0 +1,48 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "dk",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "276-VT-INDN-BRKF/276-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "2": "50 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "276-VT-INDN-BRKF/276-VT-INDN-BRKF-LND.webp",
+  "MainIngredient": "Pasta",
+  "Tag": "INFO",
+  "SK": "INFO#276-VT-INDN-BRKF",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "276-VT-INDN-BRKF/276-VT-INDN-BRKF-PRT.webp",
+  "DishTrivia": "dgs",
+  "Allergens": [],
+  "CookTime": "50 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    ""
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Breakfast",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "dxfd"
+  ],
+  "TrayImage": "276-VT-INDN-BRKF/276-VT-INDN-BRKF-TRY.webp",
+  "isPublished": false,
+  "DishName": "dev_testing_6",
+  "DishDescription": "fd",
+  "Recipes": [
+    "2-4"
+  ],
+  "DishID": "276-VT-INDN-BRKF",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Buttery",
+  "Category": "Wholemeal",
+  "PreparationTags": []
+}

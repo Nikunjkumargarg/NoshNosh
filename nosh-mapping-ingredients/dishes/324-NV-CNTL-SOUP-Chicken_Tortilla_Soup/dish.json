@@ -1,0 +1,80 @@
+{
+  "CreatedOn": "1732447640",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "324-NV-CNTL-SOUP/324-NV-CNTL-SOUP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "27 mins",
+    "2": "33 mins",
+    "3": "43 mins",
+    "4": "46 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "324-NV-CNTL-SOUP/324-NV-CNTL-SOUP-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1732451794
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#324-NV-CNTL-SOUP",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "e2470cdb-84ea-4e72-bdd7-7739f6437c12"
+  ],
+  "PortraitImage": "324-NV-CNTL-SOUP/324-NV-CNTL-SOUP-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "46 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "207",
+    "104",
+    "398",
+    "396",
+    "184",
+    "122",
+    "165",
+    "148",
+    "134",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Soup",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Chicken (thigh boneless)",
+    "Black pepper",
+    "Paprika powder",
+    "Canned peeled tomatoes",
+    "Sweet corn",
+    "Coriander leaves",
+    "Spring onion",
+    "Onion",
+    "Garlic",
+    "Green chilli"
+  ],
+  "TrayImage": "324-NV-CNTL-SOUP/324-NV-CNTL-SOUP-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chicken Tortilla Soup",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "324-NV-CNTL-SOUP",
+  "Flavor1": "Sour",
+  "Flavor2": "Spicy",
+  "Category": "Appetizer"
+}

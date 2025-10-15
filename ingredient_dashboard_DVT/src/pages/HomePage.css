@@ -1,0 +1,31 @@
+.all_ingredients {
+    text-align: center;
+    color: #ff5827;
+    padding-bottom: 20px;
+
+}
+
+/* .table-striped>tbody>tr:nth-child(odd)>td,
+.table-striped>tbody>tr:nth-child(odd)>th
+{
+ background-color: rgb(118, 187, 189);
+} */
+
+p:hover, a:hover {
+    transform: scale(1.1);
+}
+
+tr:hover {
+    border: #ff5827;
+    font-weight: 500;
+}
+
+.download-data-btn{
+    margin-bottom: 10px;    
+    text-decoration: none;
+    color: white;
+}
+
+.table-striped {
+    font-size: 15px;
+}

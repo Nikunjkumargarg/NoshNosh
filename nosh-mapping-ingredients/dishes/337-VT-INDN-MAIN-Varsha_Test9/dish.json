@@ -1,0 +1,190 @@
+{
+  "CreatedOn": "1733312105",
+  "Creator": "VP",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "337-VT-INDN-MAIN/337-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "10 mins",
+    "3": "10 mins",
+    "4": "10 mins"
+  },
+  "IngredientsIdList": [
+    "256",
+    "361",
+    "101",
+    "172",
+    "105"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "337-VT-INDN-MAIN/337-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1733313704
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1733314057
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737622189
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737624650
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1739776340
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1740564419
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1741849389
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1741849828
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1741852039
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1747818221
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1747825190
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748000972
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748002395
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1750834951
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1750835965
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1750838892
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754552084
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754559233
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1754559493
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756461386
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756469792
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#337-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "299",
+    "282",
+    "263",
+    "391",
+    "149"
+  ],
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "6ededcb1-bc93-40e5-96d1-3961882470c9"
+  ],
+  "PortraitImage": "337-VT-INDN-MAIN/337-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "10 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "105",
+    "256",
+    "361",
+    "101",
+    "172"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Butter",
+    "Almonds",
+    "Bacon",
+    "Basmati rice",
+    "Toor daal"
+  ],
+  "TrayImage": "337-VT-INDN-MAIN/337-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Varsha_Test9",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "4-1",
+    "3-1"
+  ],
+  "DishID": "337-VT-INDN-MAIN",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Sweet",
+  "Category": "Sauces",
+  "PreparationTags": [
+    "Pressure Cooking",
+    "Blanching",
+    "Roasting",
+    "Grinding"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "CreatedOn": "1740918763",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "424-VT-INDN-MAIN/424-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "40 mins",
+    "3": "54 mins",
+    "4": "69 mins"
+  },
+  "IngredientsIdList": [
+    "108",
+    "259",
+    "134"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "424-VT-INDN-MAIN/424-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740989081
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#424-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "424-VT-INDN-MAIN/424-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "38 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "108",
+    "259",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Carrot",
+    "Baby corn",
+    "Garlic"
+  ],
+  "TrayImage": "424-VT-INDN-MAIN/424-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Baby Corn Carrot Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "3-1",
+    "4-1",
+    "2-1"
+  ],
+  "DishID": "424-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

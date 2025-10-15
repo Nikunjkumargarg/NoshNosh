@@ -1,0 +1,50 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "1",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "125-VT-INDN-BRKF/125-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "30 mins",
+    "3": "81 mins"
+  },
+  "averageRating": 0,
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#125-VT-INDN-BRKF",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "81 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "134",
+    "148",
+    "170"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Garlic",
+    "Onion",
+    "Tomato"
+  ],
+  "TrayImage": "125-VT-INDN-BRKF/125-VT-INDN-BRKF-TRY.webp",
+  "isPublished": false,
+  "DishName": "Salcomp-24Hr-Recipe-Test ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "3-1"
+  ],
+  "DishID": "125-VT-INDN-BRKF",
+  "Flavor1": "Earthy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

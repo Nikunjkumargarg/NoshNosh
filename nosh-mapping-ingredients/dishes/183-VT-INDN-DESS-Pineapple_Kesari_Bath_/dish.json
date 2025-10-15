@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 7,
+  "DishImage": "183-VT-INDN-DESS/183-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "15 mins",
+    "3": "16 mins",
+    "4": "20 mins"
+  },
+  "averageRating": 4.71,
+  "LandscapeImage": "183-VT-INDN-DESS/183-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Ghee-based",
+  "Tag": "INFO",
+  "SK": "INFO#183-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "183-VT-INDN-DESS/183-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "20 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "160",
+    "109",
+    "256",
+    "159",
+    "166",
+    "343",
+    "289",
+    "290",
+    "337",
+    "135"
+  ],
+  "PrepTime": "22 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Rava",
+    "Cashews",
+    "Almonds",
+    "Raisins",
+    "Sugar",
+    "Pineapple (canned)",
+    "Saffron",
+    "Whole milk",
+    "Cardamom powder",
+    "Ghee"
+  ],
+  "TrayImage": "183-VT-INDN-DESS/183-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Pineapple Kesari Bath ",
+  "DishDescription": "Also known as Pineapple Sheera or Pineapple Semolina Pudding, is a popular South Indian dessert made with semolina (sooji/rava), pineapple, sugar, ghee (clarified butter), and flavored with cardamom and saffron.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "183-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Nutty",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

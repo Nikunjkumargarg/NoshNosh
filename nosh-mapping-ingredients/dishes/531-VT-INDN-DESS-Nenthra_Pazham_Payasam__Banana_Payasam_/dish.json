@@ -1,0 +1,88 @@
+{
+  "CreatedOn": "1755766870",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "531-VT-INDN-DESS/531-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "9 mins",
+    "2": "9 mins",
+    "3": "10 mins",
+    "4": "10 mins"
+  },
+  "IngredientsIdList": [
+    "441",
+    "440",
+    "337",
+    "270",
+    "210",
+    "267",
+    "159",
+    "109",
+    "135"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "531-VT-INDN-DESS/531-VT-INDN-DESS-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1755858453
+    }
+  ],
+  "MainIngredient": "Coconut",
+  "Tag": "INFO",
+  "SK": "INFO#531-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "531-VT-INDN-DESS/531-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "9 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "441",
+    "440",
+    "337",
+    "270",
+    "210",
+    "267",
+    "159",
+    "109",
+    "135"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Nendran banana",
+    "Ginger powder",
+    "Cardamom powder",
+    "Jaggery",
+    "Coconut milk",
+    "Coconut chunks",
+    "Raisins",
+    "Cashews",
+    "Ghee"
+  ],
+  "TrayImage": "531-VT-INDN-DESS/531-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Nenthra Pazham Payasam (Banana Payasam)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "531-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Dessert",
+  "PreparationTags": []
+}

@@ -1,0 +1,91 @@
+{
+  "CreatedOn": "1751623401",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "492-NV-CNTL-SOUP/492-NV-CNTL-SOUP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "25 mins",
+    "3": "28 mins",
+    "4": "33 mins"
+  },
+  "IngredientsIdList": [
+    "154",
+    "108",
+    "207",
+    "313",
+    "317",
+    "126",
+    "104",
+    "148",
+    "134"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "492-NV-CNTL-SOUP/492-NV-CNTL-SOUP-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1751655931
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#492-NV-CNTL-SOUP",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "e2470cdb-84ea-4e72-bdd7-7739f6437c12"
+  ],
+  "PortraitImage": "492-NV-CNTL-SOUP/492-NV-CNTL-SOUP-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "33 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "154",
+    "108",
+    "207",
+    "313",
+    "317",
+    "126",
+    "104",
+    "148",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Soup",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Potato",
+    "Carrot",
+    "Chicken (thigh boneless)",
+    "Magic cube (chicken)",
+    "Refined flour (maida)",
+    "Fresh cream",
+    "Black pepper",
+    "Onion",
+    "Garlic"
+  ],
+  "TrayImage": "492-NV-CNTL-SOUP/492-NV-CNTL-SOUP-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mike's Chicken Soup",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "492-NV-CNTL-SOUP",
+  "Flavor1": "Savoury",
+  "Flavor2": "Buttery",
+  "Category": "Appetizer"
+}

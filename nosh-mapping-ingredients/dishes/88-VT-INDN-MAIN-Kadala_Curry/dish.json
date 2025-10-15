@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 7,
+  "DishImage": "88-VT-INDN-MAIN/88-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "42 mins",
+    "2": "44 mins",
+    "3": "46 mins",
+    "4": "48 mins"
+  },
+  "averageRating": 4.29,
+  "LandscapeImage": "88-VT-INDN-MAIN/88-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#88-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "88-VT-INDN-MAIN/88-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Kadala curry is a popular dish served during the Onam festival, which is the harvest festival of Kerala",
+  "Allergens": [],
+  "CookTime": "48 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "123",
+    "164",
+    "170",
+    "264",
+    "128",
+    "210",
+    "267",
+    "134",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Coriander powder",
+    "Shallots",
+    "Tomato",
+    "Black chickpeas(kala chana)",
+    "Curry leaves",
+    "Coconut milk",
+    "Coconut chunks",
+    "Garlic",
+    "Onion"
+  ],
+  "TrayImage": "88-VT-INDN-MAIN/88-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kadala Curry",
+  "DishDescription": "A flavorful and aromatic kerala style curry made with black chickpeas (kadala), cooked in a rich blend of spices, coconut, and tangy tamarind.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "88-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Nutty",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

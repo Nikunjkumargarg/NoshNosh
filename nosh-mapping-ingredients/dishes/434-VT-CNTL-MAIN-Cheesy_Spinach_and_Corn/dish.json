@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1742375524",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "434-VT-CNTL-MAIN/434-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "37 mins",
+    "2": "43 mins",
+    "3": "49 mins",
+    "4": "55 mins"
+  },
+  "IngredientsIdList": [
+    "184",
+    "205",
+    "240",
+    "317",
+    "111",
+    "126",
+    "134"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "434-VT-CNTL-MAIN/434-VT-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742377202
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#434-VT-CNTL-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "b62238e3-aebc-4dcb-b526-b296f6de68da"
+  ],
+  "PortraitImage": "434-VT-CNTL-MAIN/434-VT-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "55 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "184",
+    "205",
+    "240",
+    "317",
+    "111",
+    "126",
+    "134"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669644",
+  "Ingredients": [
+    "Sweet corn",
+    "Spinach",
+    "Pasta seasoning",
+    "Refined flour (maida)",
+    "Processed cheese",
+    "Fresh cream",
+    "Garlic"
+  ],
+  "TrayImage": "434-VT-CNTL-MAIN/434-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Cheesy Spinach and Corn",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "434-VT-CNTL-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Continental"
+}

@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1740488629",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "417-VT-INDN-APTR/417-VT-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "45 mins",
+    "2": "45 mins",
+    "3": "49 mins",
+    "4": "60 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "134",
+    "259",
+    "104",
+    "122",
+    "131",
+    "119",
+    "128",
+    "138"
+  ],
+  "averageRating": 2,
+  "LandscapeImage": "417-VT-INDN-APTR/417-VT-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740986953
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#417-VT-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "417-VT-INDN-APTR/417-VT-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "60 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "134",
+    "259",
+    "104",
+    "122",
+    "131",
+    "119",
+    "128",
+    "138"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Appetizer",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Onion",
+    "Garlic",
+    "Baby corn",
+    "Black pepper",
+    "Coriander leaves",
+    "Fennel seeds",
+    "Cinnamon",
+    "Curry leaves",
+    "Green chilli"
+  ],
+  "TrayImage": "417-VT-INDN-APTR/417-VT-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Baby Corn Pepper Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "417-VT-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Appetizer"
+}

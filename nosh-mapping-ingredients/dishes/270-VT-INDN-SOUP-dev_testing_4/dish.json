@@ -1,0 +1,70 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "p",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "270-VT-INDN-SOUP/270-VT-INDN-SOUP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "270-VT-INDN-SOUP/270-VT-INDN-SOUP-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756121425
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756122621
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756123146
+    }
+  ],
+  "MainIngredient": "Dairy",
+  "Tag": "INFO",
+  "SK": "INFO#270-VT-INDN-SOUP",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "270-VT-INDN-SOUP/270-VT-INDN-SOUP-PRT.webp",
+  "DishTrivia": "a",
+  "Allergens": [],
+  "CookTime": "16 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Soup",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "270-VT-INDN-SOUP/270-VT-INDN-SOUP-TRY.webp",
+  "isPublished": false,
+  "DishName": "dev_testing_4",
+  "DishDescription": "",
+  "Recipes": [
+    "1-2"
+  ],
+  "DishID": "270-VT-INDN-SOUP",
+  "Flavor1": "Sweet",
+  "Flavor2": "Sour",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "Boiling",
+    "Soaking",
+    "Pressure Cooking",
+    "Grating"
+  ]
+}

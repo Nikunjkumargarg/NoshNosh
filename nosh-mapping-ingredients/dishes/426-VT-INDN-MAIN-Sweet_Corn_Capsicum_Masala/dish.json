@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1741007624",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "426-VT-INDN-MAIN/426-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "40 mins",
+    "2": "46 mins",
+    "3": "61 mins",
+    "4": "69 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "109",
+    "124",
+    "106",
+    "184",
+    "148",
+    "138"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "426-VT-INDN-MAIN/426-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1741353878
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#426-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "426-VT-INDN-MAIN/426-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts"
+  ],
+  "CookTime": "69 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "109",
+    "124",
+    "106",
+    "184",
+    "148",
+    "138"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Tomato",
+    "Cashews",
+    "Coriander stems",
+    "Capsicum",
+    "Sweet corn",
+    "Onion",
+    "Green chilli"
+  ],
+  "TrayImage": "426-VT-INDN-MAIN/426-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Sweet Corn Capsicum Masala",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "426-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

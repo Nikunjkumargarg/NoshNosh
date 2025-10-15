@@ -1,0 +1,67 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 13,
+  "DishImage": "168-VT-INDN-MAIN/168-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "17 mins",
+    "2": "25 mins",
+    "3": "30 mins"
+  },
+  "averageRating": 4.23,
+  "LandscapeImage": "168-VT-INDN-MAIN/168-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#168-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "168-VT-INDN-MAIN/168-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "30 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "203",
+    "138",
+    "205",
+    "122",
+    "166",
+    "154",
+    "130",
+    "334"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Brinjal",
+    "Green chilli",
+    "Spinach",
+    "Coriander leaves",
+    "Sugar",
+    "Potato",
+    "Dry chili",
+    "Panch phoron"
+  ],
+  "TrayImage": "168-VT-INDN-MAIN/168-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Aloo Baigan Palak",
+  "DishDescription": "A delightful Indian dish that combines potatoes (aloo), eggplant (baigan), and spinach (palak) in a harmonious blend of flavors and textures. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "168-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

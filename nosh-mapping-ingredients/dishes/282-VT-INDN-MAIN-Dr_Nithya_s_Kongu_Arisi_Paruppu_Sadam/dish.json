@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1727096596",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "282-VT-INDN-MAIN/282-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "58 mins",
+    "2": "70 mins",
+    "3": "77 mins",
+    "4": "89 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "282-VT-INDN-MAIN/282-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#282-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "5196bd0d-2726-4a96-9469-5f208d5a3c66"
+  ],
+  "PortraitImage": "282-VT-INDN-MAIN/282-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "89 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "216",
+    "134",
+    "127",
+    "298",
+    "217",
+    "294",
+    "122",
+    "135",
+    "128",
+    "174",
+    "130",
+    "164"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Tomato",
+    "Black peppercorn",
+    "Garlic",
+    "Cumin",
+    "Sambar masala",
+    "Moong dal",
+    "Rice (sona masoori)",
+    "Coriander leaves",
+    "Ghee",
+    "Curry leaves",
+    "Urad dal",
+    "Dry chili",
+    "Shallots"
+  ],
+  "TrayImage": "282-VT-INDN-MAIN/282-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dr Nithya's Kongu Arisi Paruppu Sadam",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "282-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

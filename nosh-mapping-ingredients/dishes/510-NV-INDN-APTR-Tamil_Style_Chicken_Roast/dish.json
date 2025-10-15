@@ -1,0 +1,92 @@
+{
+  "CreatedOn": "1753334665",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "510-NV-INDN-APTR/510-NV-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "18 mins",
+    "2": "23 mins",
+    "3": "30 mins",
+    "4": "35 mins"
+  },
+  "IngredientsIdList": [
+    "112",
+    "162",
+    "148",
+    "168",
+    "131",
+    "216",
+    "128",
+    "138",
+    "134",
+    "137"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "510-NV-INDN-APTR/510-NV-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1753426435
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#510-NV-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "510-NV-INDN-APTR/510-NV-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "35 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "112",
+    "162",
+    "148",
+    "168",
+    "131",
+    "216",
+    "128",
+    "138",
+    "134",
+    "137"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669645",
+  "Ingredients": [
+    "Chicken (curry cut)",
+    "Salt",
+    "Onion",
+    "Coriander seeds",
+    "Fennel seeds",
+    "Black peppercorn",
+    "Curry leaves",
+    "Green chilli",
+    "Garlic",
+    "Ginger"
+  ],
+  "TrayImage": "510-NV-INDN-APTR/510-NV-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tamil Style Chicken Roast",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "510-NV-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer"
+}

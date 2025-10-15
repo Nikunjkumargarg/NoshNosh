@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1739965185",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "402-VT-INDN-MAIN/402-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "31 mins",
+    "2": "35 mins",
+    "3": "36 mins",
+    "4": "38 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "136",
+    "300",
+    "104",
+    "122",
+    "254",
+    "148"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "402-VT-INDN-MAIN/402-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1740049076
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#402-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "402-VT-INDN-MAIN/402-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "300",
+    "104",
+    "122",
+    "254",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Black-eyed pea (lobia)",
+    "Black pepper",
+    "Coriander leaves",
+    "Chat masala",
+    "Onion"
+  ],
+  "TrayImage": "402-VT-INDN-MAIN/402-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Sukki Lobia Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "402-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

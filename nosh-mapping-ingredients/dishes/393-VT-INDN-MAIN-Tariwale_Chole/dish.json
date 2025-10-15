@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1739171412",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "393-VT-INDN-MAIN/393-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "46 mins",
+    "2": "46 mins",
+    "3": "50 mins",
+    "4": "52 mins"
+  },
+  "IngredientsIdList": [
+    "136",
+    "170",
+    "117",
+    "148",
+    "138"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "393-VT-INDN-MAIN/393-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739861645
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#393-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "393-VT-INDN-MAIN/393-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "170",
+    "117",
+    "148",
+    "138"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669660",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Tomato",
+    "Chole",
+    "Onion",
+    "Green chilli"
+  ],
+  "TrayImage": "393-VT-INDN-MAIN/393-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tariwale Chole",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "393-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg"
+}

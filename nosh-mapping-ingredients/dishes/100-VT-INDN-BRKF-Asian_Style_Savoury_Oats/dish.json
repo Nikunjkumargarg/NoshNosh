@@ -1,0 +1,72 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 6,
+  "DishImage": "100-VT-INDN-BRKF/100-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "20 mins",
+    "2": "25 mins",
+    "3": "25 mins",
+    "4": "27 mins"
+  },
+  "averageRating": 4.33,
+  "LandscapeImage": "100-VT-INDN-BRKF/100-VT-INDN-BRKF-LND.webp",
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#100-VT-INDN-BRKF",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "f049f59d-04a3-48a6-b366-17bd4ae25625"
+  ],
+  "PortraitImage": "100-VT-INDN-BRKF/100-VT-INDN-BRKF-PRT.webp",
+  "DishTrivia": "Savory oats were initially introduced as a convenient and healthy breakfast option in response to the increasing demand for nutritious and quick-to-prepare meals.",
+  "Allergens": [],
+  "CookTime": "27 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "108",
+    "184",
+    "145",
+    "187",
+    "272",
+    "165",
+    "122",
+    "137",
+    "134",
+    "148"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Carrot",
+    "Sweet corn",
+    "Mushroom",
+    "Oats",
+    "Hakka noodle seasoning",
+    "Spring onion",
+    "Coriander leaves",
+    "Ginger",
+    "Garlic",
+    "Onion"
+  ],
+  "TrayImage": "100-VT-INDN-BRKF/100-VT-INDN-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Asian Style Savoury Oats",
+  "DishDescription": "A savory twist on traditional oatmeal, cooked with ingredients like vegetables, herbs, and spices for a hearty and satisfying meal.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "100-VT-INDN-BRKF",
+  "Flavor1": "Savoury",
+  "Flavor2": "Creamy",
+  "Category": "Breakfast"
+}

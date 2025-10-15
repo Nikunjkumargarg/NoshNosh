@@ -1,0 +1,63 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "222-EG-CNTL-APTR/222-EG-CNTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "9 mins",
+    "2": "9 mins",
+    "3": "10 mins",
+    "4": "12 mins"
+  },
+  "averageRating": 5,
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#222-EG-CNTL-APTR",
+  "Consistency": "Dry",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs"
+  ],
+  "CookTime": "12 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "134",
+    "359",
+    "186",
+    "126",
+    "206"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Garlic",
+    "Cajun  spice seasoning",
+    "Eggs",
+    "Fresh cream",
+    "Parsley"
+  ],
+  "TrayImage": "222-EG-CNTL-APTR/222-EG-CNTL-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Cajun Spiced Boiled Eggs ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "222-EG-CNTL-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer",
+  "PreparationTags": [
+    "boiling"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "CreatedOn": "1752816929",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "502-NV-CNTL-MAIN/502-NV-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "8 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#502-NV-CNTL-MAIN",
+  "Consistency": "Dry",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk",
+    "Soya",
+    "Fish",
+    "Wheat"
+  ],
+  "CookTime": "8 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "332",
+    "104",
+    "398",
+    "434",
+    "432",
+    "105",
+    "435",
+    "111",
+    "165"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": false,
+  "Course": "Main",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Chicken (breast boneless)",
+    "Black pepper",
+    "Paprika powder",
+    "Garlic powder",
+    "Buffalo sauce",
+    "Butter",
+    "Worcestershire sauce",
+    "Processed cheese",
+    "Spring onion"
+  ],
+  "TrayImage": "502-NV-CNTL-MAIN/502-NV-CNTL-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Buffalo Chicken Taco Filling",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "502-NV-CNTL-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Continental"
+}

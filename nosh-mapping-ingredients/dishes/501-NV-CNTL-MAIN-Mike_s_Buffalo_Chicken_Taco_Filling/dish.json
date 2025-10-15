@@ -1,0 +1,92 @@
+{
+  "CreatedOn": "1752816920",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "501-NV-CNTL-MAIN/501-NV-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "8 mins",
+    "2": "10 mins",
+    "3": "11 mins",
+    "4": "12 mins"
+  },
+  "IngredientsIdList": [
+    "332",
+    "432",
+    "105",
+    "435",
+    "111",
+    "165",
+    "104",
+    "398",
+    "434"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "501-NV-CNTL-MAIN/501-NV-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1752842637
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#501-NV-CNTL-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "501-NV-CNTL-MAIN/501-NV-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk",
+    "Soya",
+    "Fish",
+    "Wheat"
+  ],
+  "CookTime": "8 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "332",
+    "432",
+    "105",
+    "435",
+    "111",
+    "165",
+    "104",
+    "398",
+    "434"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "Chicken (breast boneless)",
+    "Buffalo sauce",
+    "Butter",
+    "Worcestershire sauce",
+    "Processed cheese",
+    "Spring onion",
+    "Black pepper",
+    "Paprika powder",
+    "Garlic powder"
+  ],
+  "TrayImage": "501-NV-CNTL-MAIN/501-NV-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mike's Buffalo Chicken Taco Filling",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "501-NV-CNTL-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Continental"
+}

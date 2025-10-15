@@ -1,0 +1,90 @@
+{
+  "CreatedOn": "1740135416",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "408-VT-INDN-MAIN/408-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "29 mins",
+    "2": "33 mins",
+    "3": "36 mins",
+    "4": "41 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "170",
+    "109",
+    "124",
+    "137",
+    "134",
+    "152",
+    "140",
+    "211",
+    "119"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "408-VT-INDN-MAIN/408-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1740393633
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#408-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "408-VT-INDN-MAIN/408-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "33 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "170",
+    "109",
+    "124",
+    "137",
+    "134",
+    "152",
+    "140",
+    "211",
+    "119"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669643",
+  "Ingredients": [
+    "Onion",
+    "Tomato",
+    "Cashews",
+    "Coriander stems",
+    "Ginger",
+    "Garlic",
+    "Green peas",
+    "Kasuri methi",
+    "Green cardamom",
+    "Cinnamon"
+  ],
+  "TrayImage": "408-VT-INDN-MAIN/408-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kaju Matar Masala",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "408-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg"
+}

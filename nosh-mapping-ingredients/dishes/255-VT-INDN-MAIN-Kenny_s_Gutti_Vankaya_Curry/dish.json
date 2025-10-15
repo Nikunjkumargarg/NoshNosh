@@ -1,0 +1,91 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "255-VT-INDN-MAIN/255-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "34 mins",
+    "2": "47 mins",
+    "3": "53 mins",
+    "4": "63 mins"
+  },
+  "averageRating": 4,
+  "LandscapeImage": "255-VT-INDN-MAIN/255-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#255-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "255-VT-INDN-MAIN/255-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "63 mins",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "203",
+    "136",
+    "151",
+    "387",
+    "248",
+    "168",
+    "127",
+    "119",
+    "120",
+    "211",
+    "354",
+    "167",
+    "122",
+    "128",
+    "138",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Brinjal",
+    "Ginger garlic paste",
+    "Peanuts",
+    "Dry coconut",
+    "White sesame",
+    "Coriander seeds",
+    "Cumin",
+    "Cinnamon",
+    "Cloves",
+    "Green cardamom",
+    "Dry guntur chilli",
+    "Tamarind paste",
+    "Coriander leaves",
+    "Curry leaves",
+    "Green chilli",
+    "Onion"
+  ],
+  "TrayImage": "255-VT-INDN-MAIN/255-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kenny's Gutti Vankaya Curry",
+  "DishDescription": "A flavorful and aromatic South Indian dish, particularly popular in Andhra Pradesh and Telangana. It's a variation of the classic brinjal (eggplant) curry that features a spicy and tangy sauce.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "255-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Nutty",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "roasting",
+    "grinding"
+  ]
+}

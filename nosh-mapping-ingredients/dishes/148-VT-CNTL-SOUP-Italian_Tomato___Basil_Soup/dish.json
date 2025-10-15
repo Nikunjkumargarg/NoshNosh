@@ -1,0 +1,69 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 9,
+  "DishImage": "148-VT-CNTL-SOUP/148-VT-CNTL-SOUP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "26 mins",
+    "2": "26 mins",
+    "3": "29 mins",
+    "4": "29 mins"
+  },
+  "averageRating": 4.33,
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#148-VT-CNTL-SOUP",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "29 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "134",
+    "100",
+    "104",
+    "240",
+    "170",
+    "108",
+    "243",
+    "308",
+    "126"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Soup",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Garlic",
+    "Basil",
+    "Black pepper",
+    "Pasta seasoning",
+    "Tomato",
+    "Carrot",
+    "Ketchup",
+    "Magic cubes (vegetarian)",
+    "Fresh cream"
+  ],
+  "TrayImage": "148-VT-CNTL-SOUP/148-VT-CNTL-SOUP-TRY.webp",
+  "isPublished": true,
+  "DishName": "Italian Tomato & Basil Soup",
+  "DishDescription": "A comforting, aromatic, and satisfying dish with combination of ripe tomatoes and fragrant basil, perfect for warming up on a chilly day.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "148-VT-CNTL-SOUP",
+  "Flavor1": "Tangy",
+  "Flavor2": "Creamy",
+  "Category": "Appetizer",
+  "PreparationTags": [
+    "grinding"
+  ]
+}

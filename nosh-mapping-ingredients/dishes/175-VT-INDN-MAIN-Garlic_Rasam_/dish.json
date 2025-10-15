@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 7,
+  "DishImage": "175-VT-INDN-MAIN/175-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "18 mins",
+    "2": "21 mins",
+    "3": "30 mins",
+    "4": "30 mins"
+  },
+  "averageRating": 4.57,
+  "LandscapeImage": "175-VT-INDN-MAIN/175-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#175-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "237c71a1-2d70-4512-9f22-389d2ecde7f9"
+  ],
+  "PortraitImage": "175-VT-INDN-MAIN/175-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "30 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "128",
+    "134",
+    "167",
+    "170",
+    "340",
+    "172",
+    "122",
+    "135",
+    "202"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Curry leaves",
+    "Garlic",
+    "Tamarind paste",
+    "Tomato",
+    "Rasam powder",
+    "Toor daal",
+    "Coriander leaves",
+    "Ghee",
+    "Hing"
+  ],
+  "TrayImage": "175-VT-INDN-MAIN/175-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Garlic Rasam ",
+  "DishDescription": "A flavorful South Indian soup or broth made with garlic, tamarind, tomatoes, and spices. It's a popular dish in Tamil Nadu and other parts of South India. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "175-VT-INDN-MAIN",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Spicy-sour",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

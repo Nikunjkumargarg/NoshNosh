@@ -1,0 +1,120 @@
+{
+  "CreatedOn": "1753251991",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "508-VT-INDN-MAIN/508-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "60 mins",
+    "2": "64 mins",
+    "3": "70mins",
+    "4": "74 mins"
+  },
+  "IngredientsIdList": [
+    "122",
+    "144",
+    "136",
+    "152",
+    "108",
+    "103",
+    "101",
+    "102",
+    "119",
+    "120",
+    "107",
+    "218",
+    "262",
+    "148",
+    "138"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "508-VT-INDN-MAIN/508-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1753426446
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1753426714
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1753430769
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1753430819
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#508-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "508-VT-INDN-MAIN/508-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "70mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "122",
+    "144",
+    "136",
+    "152",
+    "108",
+    "103",
+    "101",
+    "102",
+    "119",
+    "120",
+    "107",
+    "218",
+    "262",
+    "148",
+    "138"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Coriander leaves",
+    "Mint leaves",
+    "Ginger garlic paste",
+    "Green peas",
+    "Carrot",
+    "Beans",
+    "Basmati rice",
+    "Bay leaf",
+    "Cinnamon",
+    "Cloves",
+    "Cardamom",
+    "Star anise",
+    "Stone flower",
+    "Onion",
+    "Green chilli"
+  ],
+  "TrayImage": "508-VT-INDN-MAIN/508-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "White Vegetable Pulao",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "508-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

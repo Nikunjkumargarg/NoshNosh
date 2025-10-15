@@ -1,0 +1,93 @@
+{
+  "CreatedOn": "1739719133",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "398-VT-ONTL-APTR/398-VT-ONTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "13 mins",
+    "3": "19 mins",
+    "4": "21 mins"
+  },
+  "IngredientsIdList": [
+    "145",
+    "125",
+    "244",
+    "245",
+    "243",
+    "255",
+    "104",
+    "134",
+    "137",
+    "138"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "398-VT-ONTL-APTR/398-VT-ONTL-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740981025
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#398-VT-ONTL-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "398-VT-ONTL-APTR/398-VT-ONTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Wheat",
+    "Soya"
+  ],
+  "CookTime": "21 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "145",
+    "125",
+    "244",
+    "245",
+    "243",
+    "255",
+    "104",
+    "134",
+    "137",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Appetizer",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Mushroom",
+    "Corn flour",
+    "Red chilli sauce",
+    "Dark soya sauce",
+    "Ketchup",
+    "Honey",
+    "Black pepper",
+    "Garlic",
+    "Ginger",
+    "Green chilli"
+  ],
+  "TrayImage": "398-VT-ONTL-APTR/398-VT-ONTL-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Honey Chilli Mushroom",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "398-VT-ONTL-APTR",
+  "Flavor1": "Sweet-scipy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer"
+}

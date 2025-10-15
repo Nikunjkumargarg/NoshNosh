@@ -1,0 +1,75 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "173-VT-INDN-DESS/173-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "11 mins",
+    "2": "12 mins",
+    "3": "20 mins",
+    "4": "22 mins"
+  },
+  "averageRating": 4.33,
+  "LandscapeImage": "173-VT-INDN-DESS/173-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Milk",
+  "Tag": "INFO",
+  "SK": "INFO#173-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "173-VT-INDN-DESS/173-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "22 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "289",
+    "290",
+    "211",
+    "166",
+    "256",
+    "159",
+    "109",
+    "175"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Saffron",
+    "Whole milk",
+    "Green cardamom",
+    "Sugar",
+    "Almonds",
+    "Raisins",
+    "Cashews",
+    "Vermicelli"
+  ],
+  "TrayImage": "173-VT-INDN-DESS/173-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Vermicelli Kheer",
+  "DishDescription": "Also known as Seviyan Kheer or Semiya Payasam, is a creamy and aromatic Indian dessert made with vermicelli, milk, sugar, and flavored with cardamom, saffron, and nuts. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "173-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "soaking",
+    "boiling"
+  ]
+}

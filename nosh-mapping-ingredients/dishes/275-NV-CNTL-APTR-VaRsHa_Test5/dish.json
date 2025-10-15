@@ -1,0 +1,141 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "VP",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "275-NV-CNTL-APTR/275-NV-CNTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "5 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "275-NV-CNTL-APTR/275-NV-CNTL-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737628917
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1749039863
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1749039985
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752584916
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754473314
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754475210
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754477148
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754479667
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754481681
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754483418
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754563709
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755167313
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755169216
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755779235
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755780966
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755851712
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#275-NV-CNTL-APTR",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "275-NV-CNTL-APTR/275-NV-CNTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "5 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "136",
+    "150",
+    "213",
+    "439"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Dinner",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Paneer",
+    "Yellow bellpepper",
+    "123123qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq"
+  ],
+  "TrayImage": "275-NV-CNTL-APTR/275-NV-CNTL-APTR-TRY.webp",
+  "isPublished": false,
+  "DishName": "VaRsHa_Test5",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "275-NV-CNTL-APTR",
+  "Flavor1": "Buttery",
+  "Flavor2": "Creamy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "Soaking",
+    "Grinding",
+    "Roasting",
+    "Grating"
+  ]
+}

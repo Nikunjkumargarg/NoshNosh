@@ -1,0 +1,86 @@
+{
+  "CreatedOn": "1731317894",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 7,
+  "DishImage": "306-VT-INDN-MAIN/306-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "34 mins",
+    "2": "37 mins",
+    "3": "43 mins",
+    "4": "61 mins"
+  },
+  "averageRating": 4.71,
+  "LandscapeImage": "306-VT-INDN-MAIN/306-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1731662281
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#306-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "170",
+    "106",
+    "259",
+    "243",
+    "122",
+    "138",
+    "137",
+    "148"
+  ],
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "306-VT-INDN-MAIN/306-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "61 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "106",
+    "259",
+    "243",
+    "122",
+    "138",
+    "137",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Tomato",
+    "Capsicum",
+    "Baby corn",
+    "Ketchup",
+    "Coriander leaves",
+    "Green chilli",
+    "Ginger",
+    "Onion"
+  ],
+  "TrayImage": "306-VT-INDN-MAIN/306-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Baby Corn Jalfrezi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "306-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Sauteed Vegetable"
+}

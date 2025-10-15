@@ -1,0 +1,89 @@
+{
+  "CreatedOn": "1732618037",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "329-VT-CNTL-SAUC/329-VT-CNTL-SAUC-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "17 mins",
+    "2": "20 mins",
+    "3": "21 mins",
+    "4": "21 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "329-VT-CNTL-SAUC/329-VT-CNTL-SAUC-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732698627
+    },
+    {
+      "action": "Published",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748842762
+    },
+    {
+      "action": "Published",
+      "editor": "nikunjkumar@euphotic.io",
+      "timestamp": 1753430076
+    },
+    {
+      "action": "Published",
+      "editor": "nikunjkumar@euphotic.io",
+      "timestamp": 1753430833
+    }
+  ],
+  "MainIngredient": "Dairy",
+  "Tag": "INFO",
+  "SK": "INFO#329-VT-CNTL-SAUC",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "1b3afe92-432d-4122-b9fb-90568ed74d4d"
+  ],
+  "PortraitImage": "329-VT-CNTL-SAUC/329-VT-CNTL-SAUC-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "17 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "317",
+    "111",
+    "126",
+    "134",
+    "105",
+    "169",
+    "104"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Sauces",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Refined flour (maida)",
+    "Processed cheese",
+    "Fresh cream",
+    "Garlic",
+    "Butter",
+    "Thyme",
+    "Black pepper"
+  ],
+  "TrayImage": "329-VT-CNTL-SAUC/329-VT-CNTL-SAUC-TRY.webp",
+  "isPublished": true,
+  "DishName": "Alfredo Sauce (White Pasta Sauce)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "329-VT-CNTL-SAUC",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Sauces"
+}

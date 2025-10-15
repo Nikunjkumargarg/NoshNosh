@@ -1,0 +1,69 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 18,
+  "DishImage": "129-VT-INDN-MAIN/129-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "27 mins",
+    "2": "31 mins",
+    "3": "32 mins",
+    "4": "48 mins"
+  },
+  "averageRating": 4.33,
+  "LandscapeImage": "129-VT-INDN-MAIN/129-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#129-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "129-VT-INDN-MAIN/129-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "48 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "106",
+    "148",
+    "138",
+    "168",
+    "170",
+    "136",
+    "122"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Potato",
+    "Capsicum",
+    "Onion",
+    "Green chilli",
+    "Coriander seeds",
+    "Tomato",
+    "Ginger garlic paste",
+    "Coriander leaves"
+  ],
+  "TrayImage": "129-VT-INDN-MAIN/129-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Aloo Shimla Mirch Gravy",
+  "DishDescription": "A North Indian dish featuring potatoes(aloo) and green bell pepper(capsicum) cooked together in tomato gravy with aromatic spices.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "129-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg"
+}

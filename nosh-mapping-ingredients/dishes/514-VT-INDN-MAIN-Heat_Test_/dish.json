@@ -1,0 +1,68 @@
+{
+  "CreatedOn": "1753858799",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "514-VT-INDN-MAIN/514-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "5 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1753880854
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1753883462
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1755065298
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1755066577
+    }
+  ],
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#514-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "5 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "199"
+  ],
+  "PrepTime": "0 mins",
+  "IngredientDependent": false,
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Water"
+  ],
+  "TrayImage": "514-VT-INDN-MAIN/514-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Heat Test ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "514-VT-INDN-MAIN",
+  "Flavor1": "Nutty",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 29,
+  "DishImage": "7-VT-INDN-MAIN/7-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "43 mins",
+    "2": "44 mins",
+    "3": "46 mins",
+    "4": "47 mins"
+  },
+  "averageRating": 4.31,
+  "LandscapeImage": "7-VT-INDN-MAIN/7-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#7-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "7-VT-INDN-MAIN/7-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Palak Paneer is believed to have originated in the Indian subcontinent, particularly in North India, where spinach (palak) is a common ingredient in regional cuisine.",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "47 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "170",
+    "373",
+    "150",
+    "148",
+    "134",
+    "138",
+    "102",
+    "119",
+    "211"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Tomato",
+    "Blanched spinach puree",
+    "Paneer",
+    "Onion",
+    "Garlic",
+    "Green chilli",
+    "Bay leaf",
+    "Cinnamon",
+    "Green cardamom"
+  ],
+  "TrayImage": "7-VT-INDN-MAIN/7-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Palak Paneer",
+  "DishDescription": "A popular North Indian dish that consists of paneer (Indian cheese) cubes cooked in a creamy spinach gravy. ",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "1-1",
+    "4-1"
+  ],
+  "DishID": "7-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "blanching",
+    "grinding"
+  ]
+}

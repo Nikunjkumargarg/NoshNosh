@@ -1,0 +1,72 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "221-EG-ONTL-MAIN/221-EG-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "28 mins",
+    "3": "28 mins",
+    "4": "32 mins"
+  },
+  "averageRating": 4.75,
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#221-EG-ONTL-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs"
+  ],
+  "CookTime": "32 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "148",
+    "134",
+    "137",
+    "138",
+    "170",
+    "308",
+    "167",
+    "186",
+    "122"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669642",
+  "Ingredients": [
+    "Onion",
+    "Garlic",
+    "Ginger",
+    "Green chilli",
+    "Tomato",
+    "Magic cubes (vegetarian)",
+    "Tamarind paste",
+    "Eggs",
+    "Coriander leaves"
+  ],
+  "TrayImage": "221-EG-ONTL-MAIN/221-EG-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Burmese Egg Curry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "221-EG-ONTL-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "grinding",
+    "boiling"
+  ]
+}

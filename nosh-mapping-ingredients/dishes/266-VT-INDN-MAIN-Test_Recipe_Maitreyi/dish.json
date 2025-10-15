@@ -1,0 +1,50 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "266-VT-INDN-MAIN/266-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "50 mins",
+    "2": "55 mins",
+    "3": "60 mins"
+  },
+  "averageRating": 0,
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#266-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "60 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "263"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Tomato",
+    "Okra/lady finger"
+  ],
+  "TrayImage": "266-VT-INDN-MAIN/266-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Test Recipe_Maitreyi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "266-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg"
+}

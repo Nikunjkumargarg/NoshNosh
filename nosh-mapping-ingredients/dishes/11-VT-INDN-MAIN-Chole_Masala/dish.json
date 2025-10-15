@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 38,
+  "DishImage": "11-VT-INDN-MAIN/11-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "48 mins",
+    "2": "52 mins",
+    "3": "54 mins",
+    "4": "55 mins"
+  },
+  "averageRating": 4.11,
+  "LandscapeImage": "11-VT-INDN-MAIN/11-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#11-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "11-VT-INDN-MAIN/11-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "54 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "117",
+    "118",
+    "122",
+    "138",
+    "182",
+    "137",
+    "148",
+    "134",
+    "130",
+    "102",
+    "119"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Chole",
+    "Chole masala",
+    "Coriander leaves",
+    "Green chilli",
+    "Fresh curd",
+    "Ginger",
+    "Onion",
+    "Garlic",
+    "Dry chili",
+    "Bay leaf",
+    "Cinnamon"
+  ],
+  "TrayImage": "11-VT-INDN-MAIN/11-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chole Masala",
+  "DishDescription": "A hearty and flavorful dish that is often enjoyed as a main course in Punjabi cuisine. It's rich in protein, fiber, and essential nutrients, making it a nutritious and satisfying meal option.",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "1-1",
+    "4-1"
+  ],
+  "DishID": "11-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

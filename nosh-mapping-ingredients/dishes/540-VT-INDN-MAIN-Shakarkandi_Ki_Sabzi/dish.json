@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1756385557",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "540-VT-INDN-MAIN/540-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins",
+    "2": "22 mins",
+    "3": "31 mins"
+  },
+  "IngredientsIdList": [
+    "376",
+    "104",
+    "137",
+    "138",
+    "249",
+    "250",
+    "135"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "540-VT-INDN-MAIN/540-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1756527356
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#540-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92",
+    "20fcf6c6-75ea-41c8-9ca7-e560514979e7"
+  ],
+  "PortraitImage": "540-VT-INDN-MAIN/540-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "376",
+    "104",
+    "137",
+    "138",
+    "249",
+    "250",
+    "135"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Sweet potato ",
+    "Black pepper",
+    "Ginger",
+    "Green chilli",
+    "Amchur powder",
+    "Lemon juice",
+    "Ghee"
+  ],
+  "TrayImage": "540-VT-INDN-MAIN/540-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Shakarkandi Ki Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "540-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Sweet",
+  "Category": "Sauteed Vegetable",
+  "PreparationTags": []
+}

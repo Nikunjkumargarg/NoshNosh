@@ -1,0 +1,68 @@
+{
+  "CreatedOn": "1737024602",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "373-VT-INDN-MAIN/373-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "44 mins",
+    "2": "47 mins",
+    "3": "49 mins",
+    "4": "51 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "373-VT-INDN-MAIN/373-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1738820435
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#373-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "373-VT-INDN-MAIN/373-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "51 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "170",
+    "150",
+    "138",
+    "148"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Tomato",
+    "Paneer",
+    "Green chilli",
+    "Onion"
+  ],
+  "TrayImage": "373-VT-INDN-MAIN/373-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Paneer Masala",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "373-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg"
+}

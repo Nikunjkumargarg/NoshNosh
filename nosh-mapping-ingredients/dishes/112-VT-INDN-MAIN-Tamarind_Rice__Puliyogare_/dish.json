@@ -1,0 +1,82 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 6,
+  "DishImage": "112-VT-INDN-MAIN/112-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "58 mins",
+    "2": "70 mins",
+    "3": "79 mins",
+    "4": "88 mins"
+  },
+  "averageRating": 3.17,
+  "LandscapeImage": "112-VT-INDN-MAIN/112-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#112-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "5196bd0d-2726-4a96-9469-5f208d5a3c66"
+  ],
+  "PortraitImage": "112-VT-INDN-MAIN/112-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "88 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "167",
+    "270",
+    "275",
+    "294",
+    "122",
+    "128",
+    "110",
+    "174",
+    "130",
+    "280",
+    "135",
+    "202"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Tamarind paste",
+    "Jaggery",
+    "Puliogare powder",
+    "Rice (sona masoori)",
+    "Coriander leaves",
+    "Curry leaves",
+    "Chana dal",
+    "Urad dal",
+    "Dry chili",
+    "Roasted peanuts",
+    "Ghee",
+    "Hing"
+  ],
+  "TrayImage": "112-VT-INDN-MAIN/112-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tamarind Rice (Puliyogare)",
+  "DishDescription": "A tangy and flavorful South Indian rice dish made by mixing cooked rice with a spicy and sour tamarind-based paste, tempered with aromatic spices.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "112-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Spicy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

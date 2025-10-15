@@ -1,0 +1,74 @@
+{
+  "CreatedOn": "1738674904",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "388-VT-INDN-MAIN/388-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "29 mins",
+    "2": "33 mins",
+    "3": "33 mins",
+    "4": "41 mins"
+  },
+  "IngredientsIdList": [
+    "392",
+    "254",
+    "249",
+    "122"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "388-VT-INDN-MAIN/388-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1739945602
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#388-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "388-VT-INDN-MAIN/388-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "41 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "392",
+    "254",
+    "249",
+    "122"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Baby potato",
+    "Chat masala",
+    "Amchur powder",
+    "Coriander leaves"
+  ],
+  "TrayImage": "388-VT-INDN-MAIN/388-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chatpatta Baby Potato Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "388-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Sour",
+  "Category": "Sauteed Vegetable"
+}

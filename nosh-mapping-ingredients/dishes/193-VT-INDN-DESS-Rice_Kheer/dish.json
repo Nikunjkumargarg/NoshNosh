@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 11,
+  "DishImage": "193-VT-INDN-DESS/193-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "24 mins",
+    "2": "25 mins",
+    "3": "36 mins",
+    "4": "52 mins"
+  },
+  "averageRating": 4.45,
+  "LandscapeImage": "193-VT-INDN-DESS/193-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Milk",
+  "Tag": "INFO",
+  "SK": "INFO#193-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "193-VT-INDN-DESS/193-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "Kheer has ancient origins and is believed to have been mentioned in Hindu scriptures dating back thousands of years. It has been a part of Indian cuisine since ancient times, making it one of the oldest desserts in the world.",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "289",
+    "290",
+    "211",
+    "166",
+    "109",
+    "256",
+    "159",
+    "294"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Saffron",
+    "Whole milk",
+    "Green cardamom",
+    "Sugar",
+    "Cashews",
+    "Almonds",
+    "Raisins",
+    "Rice (sona masoori)"
+  ],
+  "TrayImage": "193-VT-INDN-DESS/193-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Rice Kheer",
+  "DishDescription": "Also known as Rice Pudding or Chawal ki Kheer, is a creamy and aromatic Indian dessert made with rice, milk, sugar, and flavored with cardamom, saffron, and nuts.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "193-VT-INDN-DESS",
+  "Flavor1": "Creamy",
+  "Flavor2": "Sweet",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

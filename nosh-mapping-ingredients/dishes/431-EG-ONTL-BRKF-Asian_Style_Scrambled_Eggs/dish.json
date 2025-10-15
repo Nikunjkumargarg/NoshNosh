@@ -1,0 +1,97 @@
+{
+  "CreatedOn": "1741339360",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "431-EG-ONTL-BRKF/431-EG-ONTL-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "8 mins",
+    "2": "11 mins",
+    "3": "12 mins",
+    "4": "17 mins"
+  },
+  "IngredientsIdList": [
+    "189",
+    "106",
+    "108",
+    "245",
+    "165",
+    "186",
+    "137",
+    "134",
+    "138"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "431-EG-ONTL-BRKF/431-EG-ONTL-BRKF-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1741944575
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1741944929
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1741947278
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#431-EG-ONTL-BRKF",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "431-EG-ONTL-BRKF/431-EG-ONTL-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "17 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "189",
+    "106",
+    "108",
+    "245",
+    "165",
+    "186",
+    "137",
+    "134",
+    "138"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Cabbage",
+    "Capsicum",
+    "Carrot",
+    "Dark soya sauce",
+    "Spring onion",
+    "Eggs",
+    "Ginger",
+    "Garlic",
+    "Green chilli"
+  ],
+  "TrayImage": "431-EG-ONTL-BRKF/431-EG-ONTL-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Asian Style Scrambled Eggs",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "431-EG-ONTL-BRKF",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Breakfast"
+}

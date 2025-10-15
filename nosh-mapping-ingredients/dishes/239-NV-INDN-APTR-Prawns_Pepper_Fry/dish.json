@@ -1,0 +1,74 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "239-NV-INDN-APTR/239-NV-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "20 mins",
+    "2": "22 mins",
+    "3": "24 mins",
+    "4": "24 mins"
+  },
+  "averageRating": 4,
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#239-NV-INDN-APTR",
+  "Consistency": "Dry",
+  "DishTrivia": "",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "24 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "148",
+    "138",
+    "134",
+    "216",
+    "131",
+    "127",
+    "128",
+    "155",
+    "122",
+    "135"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Onion",
+    "Green chilli",
+    "Garlic",
+    "Black peppercorn",
+    "Fennel seeds",
+    "Cumin",
+    "Curry leaves",
+    "Prawns",
+    "Coriander leaves",
+    "Ghee"
+  ],
+  "TrayImage": "239-NV-INDN-APTR/239-NV-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Prawns Pepper Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "239-NV-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer",
+  "PreparationTags": [
+    "roasting",
+    "grinding"
+  ]
+}

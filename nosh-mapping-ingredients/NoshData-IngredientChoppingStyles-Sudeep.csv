@@ -1,0 +1,205 @@
+Ingredient Name,Chopping Styles
+Onion,"['None', 'Fine chopped', 'Dice(cube)', 'Large Dice(cube)', 'Small dice', 'Thick sliced', 'Thin sliced', 'Paste']"
+Garlic,"['None','Fine chopped', 'Fine chopped (masala grinder)', 'Whole', 'Thick sliced', 'Thin sliced']"
+Ginger,"['None', 'Julienne(match sticks)', 'Fine chopped', 'Grated']"
+Green chilli,"['None', 'Fine chopped', 'Thick sliced', 'Thin sliced', 'Slit/Split', 'Chopped']"
+Tomato,"['None', 'Fine chopped', 'Dice(cube)', 'Large Dice(cube)', 'Small dice', 'Thick sliced', 'Thin sliced', 'Chopped', 'Puree']"
+Magic cubes (vegetarian),"['None', 'Whole', 'Crushed']"
+Tamarind paste,['None']
+Eggs,"['None','Boiled']"
+Coriander leaves,"['None','Fine chopped', 'Chopped']"
+Mushroom,"['None','Quartered', 'Fine chopped', 'Thin sliced', 'Thick sliced','Halves']"
+Spinach,"['None', 'Fine chopped', 'Shredds']"
+Carrot,"['None', 'Julienne(match sticks)', 'Fine chopped', 'Batons (french fries cut)', 'Semi rounds', 'Dice(cube)', 'Small dice', 'Thin sliced', 'Diagonals', 'Grated']"
+Sweet corn,"['None', 'Frozen']"
+Black pepper,"['None', 'Powder']"
+Thyme,"['None','Dry']"
+Fresh cream,['None']
+Curry leaves,"['None', 'Whole']"
+Shallots,"['None', 'Fine chopped', 'Whole', 'Thick sliced', 'Thin sliced']"
+Cloves,"['None', 'Whole']"
+Cinnamon,"['None', 'Whole']"
+Ginger garlic paste,['None']
+Coconut grated,['None']
+Fennel seeds,"['None', 'Whole', 'Powder']"
+Sprouts,['None']
+Cabbage,"['None', 'Shredds', 'Fine chopped']"
+Green peas,"['None', 'Fine chopped','Frozen']"
+Amchur powder,['None']
+Chicken (curry cut),['None']
+Salt,['None']
+Coriander seeds,"['None', 'Coarse', 'Whole']"
+Green cardamom,"['None', 'Whole', 'Powder', 'Slit/Split']"
+Black peppercorn,"['None', 'Whole']"
+Cashews,"['None', 'Chopped & Roasted', 'Whole', 'Paste', 'Thin sliced', 'Slit/Split', 'Soaked', 'Halves', 'Chopped']"
+Kasuri methi,"['None', 'Powder', 'Crushed']"
+Sugar,"['None','Powder']"
+Chana dal,"['None','Soaked', 'Boiled', 'Dry']"
+Urad dal,"[ 'None','Boiled', 'Dry']"
+Ghee,"['None', 'Whole']"
+Moong dal,"['None', 'Powder', 'Soaked', 'Boiled']"
+Little millet,"['None','Soaked']"
+Red bellpepper,"['None','Dice(cube)', 'Julienne(match sticks)', 'Large Dice(cube)', 'Small dice']"
+Tofu,"['None','Dice(cube)', 'Crumbled']"
+Spring onion,"['None','Julienne(match sticks)', 'Fine chopped', 'Chopped']"
+Bay leaf,"['None','Whole']"
+Soya granules,"['None','Soaked']"
+Potato,"['None', 'Batons (french fries cut)', 'Fine chopped', 'Dice(cube)', 'Large Dice(cube)', 'Small dice', 'Wedges','Boiled']"
+Pointed gourd (parwal),"['None','Thick sliced']"
+Chat masala,['None']
+Dark soya sauce,['None']
+Almonds,"['None','Chopped & Roasted', 'Thick sliced', 'Thin sliced', 'Halves', 'Chopped']"
+Pistachio,"['None','Thin sliced', 'Chopped']"
+Cardamom powder,['None']
+Flat beans(sem),"['None','Dice(cube)']"
+Dry chili,"['None', 'Broken', 'Whole']"
+Hing,"['None', 'Powder']"
+Toor daal,"['None', 'Boiled']"
+Lemon juice,['None']
+Okra/lady finger,"['None','Dice(cube)']"
+Methi seeds,"['None', 'Whole']"
+Rice,"['None', 'Coarsely ground', 'Soaked']"
+Fresh curd,['None']
+Gelatin,"['None','Soaked']"
+Whole black urad dal,"['None', 'Boiled']"
+Yam,"['Dice(cube)', 'Batons (french fries cut)']"
+ridged gourd (turai),"['None','Dice(cube)']"
+Tomato sauce,['None']
+Black chickpeas(kala chana),"['None','Boiled']"
+Boiled egg-with shell,['None']
+Couscous,['None']
+Thai green curry paste,['None']
+Mini fusilli pasta,"['None','Dry']"
+White pomfret fish,['Curry cut']
+Atta,['None']
+Garam masala,"['None','Powder']"
+Tahini paste ( white sesame seed paste),['None']
+Shahi garam masala,['None']
+Basmati rice,"['None', 'Soaked', 'Boiled']"
+Jaggery,"['None', 'Powder', 'Chopped']"
+Rava,['None']
+Raisins,"['None', 'Whole', 'Chopped & Roasted', 'Chopped']"
+Saffron,"['None', 'Soaked']"
+Whole milk,['None']
+Maggie magic masala,['None']
+Pumpkin,"['None','Dice(cube)']"
+Raw banana,"['None','Dice(cube)', 'Batons (french fries cut)', 'Small dice']"
+Brinjal,"['None','Dice(cube)', 'Small dice', 'Wedges']"
+Nutmeg,"['None','Grated']"
+Mace,"['None','Whole']"
+Guava,"['None','Dice(cube)']"
+Kashmiri chilli,"['None', 'Whole', 'Paste']"
+Prawns,"['None', 'Whole']"
+Coconut milk powder,['None']
+Maggi noodles masala,['None']
+Maggi noodles,"['None', 'Broken']"
+Bitter gourd ( small ),"['None','Thin sliced']"
+dxfd,['Big florets']
+Broccoli,"['None','Florets', 'Small florets']"
+Chicken (leg boneless),"['None','Dice(cube)', 'None', 'Large Dice(cube)', 'Small dice']"
+Processed cheese,"['None', 'Grated']"
+Panch phoron,"['None', 'Whole']"
+Masoor daal,"['None','Boiled','Soaked']"
+Black salt(kala namak),"['None', 'Powder']"
+Star Anise,"['None','Whole']"
+Turmeric,"['None', 'Powder']"
+Coriander powder,['None']
+Mint leaves,"['None', 'Chopped', 'Fine chopped']"
+Mustard oil,['None']
+Capsicum,"['None','Julienne(match sticks)', 'Fine chopped', 'Dice(cube)', 'Large Dice(cube)', 'Small dice', 'Thin sliced', 'Grated']"
+Beans,"['None','Batons (french fries cut)', 'Fine chopped', 'Dice(cube)', 'Small dice', 'Chopped']"
+Stone flower,"['None', 'Whole']"
+Star anise,"['None', 'Whole']"
+Cauliflower,"['None','Fine chopped', 'Florets', 'Small florets']"
+Poppy seeds,"['None', 'Whole']"
+Coconut chunks,"['None', 'Dice(cube)']"
+Coriander stems,"['None', 'Fine chopped']"
+Yellow bellpepper,"['None','Julienne(match sticks)', 'Dice(cube)', 'Large Dice(cube)', 'Small dice']"
+Paneer,"['None','Dice(cube)', 'Crumbled']"
+Basil pesto sauce,['None']
+Apple,"['None', 'Grated']"
+Multigrain macaroni,"['None','Dry']"
+Bok choy,"['None','Dice(cube)']"
+Magic cube (chicken),"['None', 'Whole', 'Crushed']"
+Shahi biryani masala,"['None', 'Powder']"
+Peanuts,"['None', 'Whole', 'Powder']"
+Poha (medium),"['None', 'Soaked']"
+sago/ sabudana (small),"['None','Soaked']"
+Beetroot,"['None','Fine chopped']"
+Black cardamom,"['None','Whole']"
+Chole masala,['None']
+Sichuan peppercorn,"['None', 'Coarsely ground']"
+Sambar masala,"['None', 'Powder']"
+Bottle gourd,"['None','Fine chopped','Semi rounds', 'Small dice']"
+Tendli(ivy gourd),"['None','Julienne(match sticks)']"
+Rajma,"['None','Boiled']"
+Pineapple (canned),"['None','Chopped']"
+Bisibele bath masala,"['None', 'Powder']"
+Roasted peanuts,"['None', 'Whole', 'Powder']"
+Blanched spinach puree,['None']
+Cajun  spice seasoning,['None']
+Parsley,['Fine chopped']
+Dill leaves (soya saag),"['None', 'Chopped', 'Fine chopped']"
+Dark chocolate,"['None','Chopped']"
+Butter,"['None','Dice(cube)']"
+Pav bhaji masala,['None']
+Baking soda,"['None','Powder']"
+Sweet potato,"['None','Dice(cube)','Small dice']"
+Lemon zest,"['None', 'Grated']"
+Coconut oil,['None']
+Besan/gram flour,['None']
+White pepper powder,['None']
+Drumstick,"['None','Batons (french fries cut)']"
+Raw mango,"['None','Batons (french fries cut)', 'Puree','Thin sliced']"
+Japanese curry mix,"['None','Chopped']"
+Basil,"['None', 'Whole', 'Thin sliced']"
+Chili flakes,['None']
+Pasta seasoning,['None']
+Mini penne,"['None', 'Dry']"
+Piri piri,"['None','Powder']"
+Baby corn,"['None','Batons (french fries cut)', 'Diagonals']"
+Honey,['None']
+White vinegar,['None']
+Chole,"['None','Boiled']"
+zuchinni,"['None','Fine chopped','Semi rounds']"
+Kolam rice,"['None','Soaked']"
+Methi,"['None','Fine chopped']"
+Thai red curry paste,['None']
+Gongura,"['None','Fine chopped']"
+Tamarind,"['None','Soaked' ]"
+Aachi sambar powder,['None']
+White radish,"['None','Dice(cube)', 'Thin sliced']"
+Sambar cucumber,"['None','Dice(cube)']"
+Sabudana,"['None','Soaked']"
+,
+,
+Rice (sona masoori),"['None', 'Soaked']"
+Crispy fried noodles,['None']
+Chicken (breast boneless),"['None','Dice(cube)', 'None', 'Large Dice(cube)', 'Small dice']"
+Bacon,"['None','Thin sliced']"
+Parmesan cheese,"['None','Grated']"
+Walnuts,"['None','Chopped']"
+Kokam (deseeded),"['None','Whole']"
+fk,['Big florets']
+White chocolate,"['None','Chopped']"
+Orange zest,"['None','Fine chopped']"
+Black-eyed pea (lobia),"['None','Boiled']"
+Arborio rice,"['None','Dry']"
+Ajwain (carom seeds),"['None','Whole']"
+Cluster beans (gavar fali),"['None','Dice(cube)', 'Julienne(match sticks)']"
+Cumin powder,['None']
+Oregano,"['None','Dry']"
+Full cream milk,['None']
+Hakka noodle seasoning,['None']
+Kewra water,['None']
+Dry guntur chilli,"['None', 'Broken','Whole']"
+Broad beans (papdi),"['None','Dice(cube)', 'Julienne(match sticks)']"
+Elbow macaroni,"[ 'None','Dry']"
+Fish,"['None','Dice(cube)', 'Large Dice(cube)']"
+Dried cranberries,"['None','Whole']"
+Soya chaap,"['None','Frozen']"
+,
+Unsalted boondi,['None']
+Mix dal,"['None','Boiled']"
+Kalonji (nigella seeds),"['None','Whole']"
+Agar Agar,"['None','Soaked']"

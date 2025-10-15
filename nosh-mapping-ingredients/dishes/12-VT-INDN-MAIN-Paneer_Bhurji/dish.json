@@ -1,0 +1,62 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 45,
+  "DishImage": "12-VT-INDN-MAIN/12-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "15 mins",
+    "2": "22 mins",
+    "3": "22 mins",
+    "4": "29 mins"
+  },
+  "averageRating": 4.53,
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#12-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "29 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "138",
+    "134",
+    "170",
+    "150",
+    "122"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Onion",
+    "Green chilli",
+    "Garlic",
+    "Tomato",
+    "Paneer",
+    "Coriander leaves"
+  ],
+  "TrayImage": "12-VT-INDN-MAIN/12-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Paneer Bhurji",
+  "DishDescription": "A popular Indian dish made with paneer (Indian cottage cheese) that is scrambled and cooked with aromatic spices, onions, tomatoes, and herbs",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "1-1",
+    "4-1"
+  ],
+  "DishID": "12-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Garlicky",
+  "Category": "Sauteed Vegetable"
+}

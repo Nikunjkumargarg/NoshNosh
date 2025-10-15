@@ -1,0 +1,82 @@
+.navbar {
+    background-color: white; 
+    z-index: 1000;
+    width: 100%;
+    position: fixed; 
+    top: 0px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    display: flex;
+    height: 80px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+}
+
+.version {
+    font-size: 17px;
+    font-weight: bold;
+    color: #ff5827;
+    margin-left: 10px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    height: 100%;   
+}
+
+.menu li {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+.user-role {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ff5827;
+    margin-left: 10px;
+}
+
+.count {
+    font-size: 15px;
+    color: black;
+    margin-left: 10px;
+}
+
+.logoutButton {
+    font-size: 15px;
+    font-weight: bold;
+    margin-inline-end: 20px;
+    background-color: #ff5827;
+}
+
+.dish-select {
+    max-width: 400px;
+}
+
+.copy-button {
+    background-color: #ff5827;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin: auto;
+    margin-left: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    height: 100%;
+}

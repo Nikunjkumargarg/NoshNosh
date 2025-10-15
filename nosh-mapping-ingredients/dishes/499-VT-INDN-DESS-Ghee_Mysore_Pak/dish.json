@@ -1,0 +1,46 @@
+{
+  "CreatedOn": "1752726951",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "499-VT-INDN-DESS/499-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Ghee-based",
+  "Tag": "INFO",
+  "SK": "INFO#499-VT-INDN-DESS",
+  "Consistency": "Dry",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "12 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "166"
+  ],
+  "PrepTime": "10 min",
+  "IngredientDependent": false,
+  "Course": "Dessert",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Sugar"
+  ],
+  "TrayImage": "499-VT-INDN-DESS/499-VT-INDN-DESS-TRY.webp",
+  "isPublished": false,
+  "DishName": "Ghee Mysore Pak",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "499-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Nutty",
+  "Category": "Dessert"
+}

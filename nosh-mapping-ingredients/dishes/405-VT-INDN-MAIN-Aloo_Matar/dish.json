@@ -1,0 +1,80 @@
+{
+  "CreatedOn": "1740126622",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "405-VT-INDN-MAIN/405-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "47 mins",
+    "2": "52 mins",
+    "3": "53 mins",
+    "4": "55 mins"
+  },
+  "IngredientsIdList": [
+    "154",
+    "136",
+    "138",
+    "102",
+    "170",
+    "152"
+  ],
+  "averageRating": 3.67,
+  "LandscapeImage": "405-VT-INDN-MAIN/405-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1740127375
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#405-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "405-VT-INDN-MAIN/405-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "55 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "136",
+    "138",
+    "102",
+    "170",
+    "152"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Potato",
+    "Ginger garlic paste",
+    "Green chilli",
+    "Bay leaf",
+    "Tomato",
+    "Green peas"
+  ],
+  "TrayImage": "405-VT-INDN-MAIN/405-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Aloo Matar",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "405-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg"
+}

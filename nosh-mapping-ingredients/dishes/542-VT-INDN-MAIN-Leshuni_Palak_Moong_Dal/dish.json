@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1756446093",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "542-VT-INDN-MAIN/542-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "74 mins",
+    "2": "78 mins",
+    "3": "84 mins",
+    "4": "90 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "205",
+    "217",
+    "134",
+    "138",
+    "148",
+    "130"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "542-VT-INDN-MAIN/542-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#542-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "542-VT-INDN-MAIN/542-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "74 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "205",
+    "217",
+    "134",
+    "138",
+    "148",
+    "130"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Tomato",
+    "Spinach",
+    "Moong dal",
+    "Garlic",
+    "Green chilli",
+    "Onion",
+    "Dry chili"
+  ],
+  "TrayImage": "542-VT-INDN-MAIN/542-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Leshuni Palak Moong Dal",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "542-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Garlicky",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "Soaking"
+  ]
+}

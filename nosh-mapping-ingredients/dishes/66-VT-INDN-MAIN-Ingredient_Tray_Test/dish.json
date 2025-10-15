@@ -1,0 +1,204 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 14,
+  "DishImage": "66-VT-INDN-MAIN/66-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "29 mins",
+    "3": "0 mins",
+    "4": "22 mins"
+  },
+  "averageRating": 3.5,
+  "LandscapeImage": "66-VT-INDN-MAIN/66-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1729072569
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1729681012
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1729692881
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1729835181
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1729868145
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1730119333
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1746619687
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1746772958
+    },
+    {
+      "action": "Published",
+      "editor": "sanjog@euphotic.io",
+      "timestamp": 1746779734
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1747236257
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748517569
+    },
+    {
+      "action": "Published",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748517822
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748518007
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748518216
+    },
+    {
+      "action": "Published",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748518505
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748518967
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748520124
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748520236
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748521147
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748522000
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748523174
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1748525260
+    },
+    {
+      "action": "Unpublished",
+      "editor": "partha@euphotic.io",
+      "timestamp": 1748586798
+    },
+    {
+      "action": "Unpublished",
+      "editor": "partha@euphotic.io",
+      "timestamp": 1748587192
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1749707974
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1756831001
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#66-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "66-VT-INDN-MAIN/66-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "22 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "134",
+    "137",
+    "128",
+    "148",
+    "170",
+    "246",
+    "112",
+    "133",
+    "115",
+    "122"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Garlic",
+    "Ginger",
+    "Curry leaves",
+    "Onion",
+    "Tomato",
+    "Sprouts",
+    "Chicken (curry cut)",
+    "Garam masala",
+    "Chili powder",
+    "Coriander leaves"
+  ],
+  "TrayImage": "66-VT-INDN-MAIN/66-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Ingredient Tray Test",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "66-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg",
+  "PreparationTags": []
+}

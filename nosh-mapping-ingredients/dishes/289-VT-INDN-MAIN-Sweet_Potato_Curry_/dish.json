@@ -1,0 +1,86 @@
+{
+  "CreatedOn": "1727855606",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "289-VT-INDN-MAIN/289-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "34 mins",
+    "2": "45 mins",
+    "3": "47 mins",
+    "4": "62 mins"
+  },
+  "averageRating": 4.67,
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732977058
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732977079
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732978213
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732978227
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#289-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "62 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "138",
+    "128",
+    "148",
+    "137",
+    "170",
+    "376",
+    "122",
+    "210"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Green chilli",
+    "Curry leaves",
+    "Onion",
+    "Ginger",
+    "Tomato",
+    "Sweet potato ",
+    "Coriander leaves",
+    "Coconut milk"
+  ],
+  "TrayImage": "289-VT-INDN-MAIN/289-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Sweet Potato Curry ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "289-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

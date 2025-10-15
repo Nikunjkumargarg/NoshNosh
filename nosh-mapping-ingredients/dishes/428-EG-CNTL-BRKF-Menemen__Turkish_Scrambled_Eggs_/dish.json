@@ -1,0 +1,86 @@
+{
+  "CreatedOn": "1741243346",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "428-EG-CNTL-BRKF/428-EG-CNTL-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "35 mins",
+    "2": "38 mins",
+    "3": "40 mins",
+    "4": "41 mins"
+  },
+  "IngredientsIdList": [
+    "106",
+    "170",
+    "111",
+    "186",
+    "148",
+    "138",
+    "134",
+    "169"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "428-EG-CNTL-BRKF/428-EG-CNTL-BRKF-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1741609254
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#428-EG-CNTL-BRKF",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "428-EG-CNTL-BRKF/428-EG-CNTL-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs"
+  ],
+  "CookTime": "40 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "106",
+    "170",
+    "111",
+    "186",
+    "148",
+    "138",
+    "134",
+    "169"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Capsicum",
+    "Tomato",
+    "Processed cheese",
+    "Eggs",
+    "Onion",
+    "Green chilli",
+    "Garlic",
+    "Thyme"
+  ],
+  "TrayImage": "428-EG-CNTL-BRKF/428-EG-CNTL-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Menemen (Turkish Scrambled Eggs)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "428-EG-CNTL-BRKF",
+  "Flavor1": "Savoury",
+  "Flavor2": "Tangy",
+  "Category": "Breakfast"
+}

@@ -1,0 +1,66 @@
+{
+  "CreatedOn": "1748870846",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "485-VT-CNTL-SNCK/485-VT-CNTL-SNCK-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "13 mins",
+    "3": "18 mins"
+  },
+  "IngredientsIdList": [
+    "425",
+    "335"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "485-VT-CNTL-SNCK/485-VT-CNTL-SNCK-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1748874990
+    }
+  ],
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#485-VT-CNTL-SNCK",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "b18c38fb-b485-4603-b0d3-7f1ef99760da"
+  ],
+  "PortraitImage": "485-VT-CNTL-SNCK/485-VT-CNTL-SNCK-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "13 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "425",
+    "335"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Snacks",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Makhana/foxnuts (big)",
+    "Dark chocolate"
+  ],
+  "TrayImage": "485-VT-CNTL-SNCK/485-VT-CNTL-SNCK-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chocolate Makhana",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "485-VT-CNTL-SNCK",
+  "Flavor1": "Sweet",
+  "Flavor2": "Nutty",
+  "Category": "Snacks"
+}

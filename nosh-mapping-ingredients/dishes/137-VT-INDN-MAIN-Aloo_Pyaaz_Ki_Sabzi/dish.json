@@ -1,0 +1,57 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 13,
+  "DishImage": "137-VT-INDN-MAIN/137-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "20 mins",
+    "2": "26 mins",
+    "3": "33 mins",
+    "4": "39 mins"
+  },
+  "averageRating": 4.69,
+  "LandscapeImage": "137-VT-INDN-MAIN/137-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#137-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "137-VT-INDN-MAIN/137-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "20 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "148",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Potato",
+    "Onion",
+    "Curry leaves"
+  ],
+  "TrayImage": "137-VT-INDN-MAIN/137-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Aloo Pyaaz Ki Sabzi",
+  "DishDescription": "A North Indian dry sabzi which can be made in a jiffy and is perfect for beginners.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "137-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg"
+}

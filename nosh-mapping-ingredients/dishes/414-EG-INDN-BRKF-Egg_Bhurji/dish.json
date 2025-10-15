@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1740481580",
+  "Creator": "1",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 8,
+  "DishImage": "414-EG-INDN-BRKF/414-EG-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "17 mins",
+    "3": "20 mins",
+    "4": "25 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "186",
+    "122",
+    "148",
+    "138",
+    "137",
+    "134"
+  ],
+  "averageRating": 3.88,
+  "LandscapeImage": "414-EG-INDN-BRKF/414-EG-INDN-BRKF-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1741155803
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#414-EG-INDN-BRKF",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "414-EG-INDN-BRKF/414-EG-INDN-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "25 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "170",
+    "186",
+    "122",
+    "148",
+    "138",
+    "137",
+    "134"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Tomato",
+    "Eggs",
+    "Coriander leaves",
+    "Onion",
+    "Green chilli",
+    "Ginger",
+    "Garlic"
+  ],
+  "TrayImage": "414-EG-INDN-BRKF/414-EG-INDN-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Egg Bhurji",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "414-EG-INDN-BRKF",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Breakfast"
+}

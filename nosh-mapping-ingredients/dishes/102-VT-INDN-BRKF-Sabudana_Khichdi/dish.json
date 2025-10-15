@@ -1,0 +1,89 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "102-VT-INDN-BRKF/102-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "16 mins",
+    "3": "19 mins",
+    "4": "20 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "102-VT-INDN-BRKF/102-VT-INDN-BRKF-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1737727635
+    }
+  ],
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#102-VT-INDN-BRKF",
+  "IngredientsIds": [
+    "138",
+    "404",
+    "280",
+    "166",
+    "122",
+    "250",
+    "135"
+  ],
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "f049f59d-04a3-48a6-b366-17bd4ae25625"
+  ],
+  "PortraitImage": "102-VT-INDN-BRKF/102-VT-INDN-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "20 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "135",
+    "138",
+    "404",
+    "280",
+    "166",
+    "122",
+    "250",
+    "196"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "true",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Green chilli",
+    "Sago/ sabudana (big)",
+    "Roasted peanuts",
+    "Sugar",
+    "Coriander leaves",
+    "Lemon juice",
+    "Ghee"
+  ],
+  "TrayImage": "102-VT-INDN-BRKF/102-VT-INDN-BRKF-TRY.webp",
+  "isPublished": false,
+  "DishName": "Sabudana Khichdi",
+  "DishDescription": "A wholesome and nutritious dish commonly consumed during fasting periods or as a light meal. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "102-VT-INDN-BRKF",
+  "Flavor1": "Nutty",
+  "Flavor2": "Spicy",
+  "Category": "Breakfast",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

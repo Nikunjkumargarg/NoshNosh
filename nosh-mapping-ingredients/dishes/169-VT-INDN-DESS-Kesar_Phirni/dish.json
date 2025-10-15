@@ -1,0 +1,69 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 5,
+  "DishImage": "169-VT-INDN-DESS/169-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "15 mins",
+    "2": "23 mins",
+    "3": "28 mins",
+    "4": "38 mins"
+  },
+  "averageRating": 4.4,
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#169-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishTrivia": "Phirni has a long history and is believed to have originated in the Indian subcontinent, particularly in the Mughal courts during the medieval period. It was often served to royalty and nobility as a luxurious dessert.",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "38 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "161",
+    "119",
+    "289",
+    "290",
+    "166",
+    "135",
+    "211"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Rice",
+    "Cinnamon",
+    "Saffron",
+    "Whole milk",
+    "Sugar",
+    "Ghee",
+    "Green cardamom"
+  ],
+  "TrayImage": "169-VT-INDN-DESS/169-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kesar Phirni",
+  "DishDescription": "A traditional Indian dessert that is rich, creamy, and infused with the delicate flavor of saffron (kesar).",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "169-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

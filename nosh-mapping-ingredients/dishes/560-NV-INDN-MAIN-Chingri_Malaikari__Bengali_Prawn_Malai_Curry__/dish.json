@@ -1,0 +1,108 @@
+{
+  "CreatedOn": "1757665723",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": "0",
+  "Region": [],
+  "ReviewCount": "0",
+  "DishImage": "560-NV-INDN-MAIN/560-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "26 mins",
+    "2": "31 mins",
+    "3": "33 mins",
+    "4": "38 mins"
+  },
+  "IngredientsIdList": [
+    "138",
+    "182",
+    "162",
+    "155",
+    "210",
+    "198",
+    "120",
+    "102",
+    "119",
+    "130",
+    "211",
+    "166",
+    "137",
+    "148"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "560-NV-INDN-MAIN/560-NV-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757670987
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#560-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "560-NV-INDN-MAIN/560-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "138",
+    "182",
+    "162",
+    "155",
+    "210",
+    "198",
+    "120",
+    "102",
+    "119",
+    "130",
+    "211",
+    "166",
+    "137",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757675770",
+  "Ingredients": [
+    "Green chilli",
+    "Fresh curd",
+    "Salt",
+    "Prawns",
+    "Coconut milk",
+    "Mustard oil",
+    "Cloves",
+    "Bay leaf",
+    "Cinnamon",
+    "Dry chili",
+    "Green cardamom",
+    "Sugar",
+    "Ginger",
+    "Onion"
+  ],
+  "TrayImage": "560-NV-INDN-MAIN/560-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chingri Malaikari (Bengali Prawn Malai Curry) ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "560-NV-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Spicy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "Marination",
+    "Grinding"
+  ]
+}

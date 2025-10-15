@@ -1,0 +1,70 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 14,
+  "DishImage": "159-VT-CNTL-MAIN/159-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "36 mins",
+    "2": "38 mins",
+    "3": "39 mins",
+    "4": "43 mins"
+  },
+  "averageRating": 3.36,
+  "LandscapeImage": "159-VT-CNTL-MAIN/159-VT-CNTL-MAIN-LND.webp",
+  "MainIngredient": "Pasta",
+  "Tag": "INFO",
+  "SK": "INFO#159-VT-CNTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "6e242098-2756-433d-8fd2-28da3f2ee5e1"
+  ],
+  "PortraitImage": "159-VT-CNTL-MAIN/159-VT-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk",
+    "Wheat"
+  ],
+  "CookTime": "43 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "323",
+    "234",
+    "111",
+    "126",
+    "134",
+    "105",
+    "324"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Elbow macaroni",
+    "Mustard sauce",
+    "Processed cheese",
+    "Fresh cream",
+    "Garlic",
+    "Butter",
+    "Garlic bread seasoning"
+  ],
+  "TrayImage": "159-VT-CNTL-MAIN/159-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mac & Cheese",
+  "DishDescription": "A beloved comfort food that combines tender macaroni pasta with a creamy cheese sauce. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "159-VT-CNTL-MAIN",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Creamy",
+  "Category": "Wholemeal"
+}

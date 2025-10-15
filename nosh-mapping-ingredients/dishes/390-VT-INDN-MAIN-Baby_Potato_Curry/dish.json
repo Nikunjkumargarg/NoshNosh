@@ -1,0 +1,82 @@
+{
+  "CreatedOn": "1738754505",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "390-VT-INDN-MAIN/390-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "46 mins",
+    "2": "53 mins",
+    "3": "64 mins",
+    "4": "66 mins"
+  },
+  "IngredientsIdList": [
+    "392",
+    "138",
+    "128",
+    "148",
+    "170",
+    "136",
+    "210",
+    "154"
+  ],
+  "averageRating": 2.5,
+  "LandscapeImage": "390-VT-INDN-MAIN/390-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1739948956
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#390-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "390-VT-INDN-MAIN/390-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "66 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "392",
+    "138",
+    "128",
+    "148",
+    "170",
+    "136",
+    "210"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Baby potato",
+    "Green chilli",
+    "Curry leaves",
+    "Onion",
+    "Tomato",
+    "Ginger garlic paste",
+    "Coconut milk"
+  ],
+  "TrayImage": "390-VT-INDN-MAIN/390-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Baby Potato Curry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "390-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

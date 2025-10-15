@@ -1,0 +1,65 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 14,
+  "DishImage": "164-VT-CNTL-BRKF/164-VT-CNTL-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "15 mins",
+    "2": "21 mins",
+    "3": "22 mins",
+    "4": "24 mins"
+  },
+  "averageRating": 4.71,
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#164-VT-CNTL-BRKF",
+  "Consistency": "Whole-meal",
+  "DishTrivia": "Apple oats porridge has been a beloved breakfast staple for centuries.",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "24 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "105",
+    "330",
+    "256",
+    "187",
+    "331",
+    "255",
+    "142"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Butter",
+    "Cinnamon powder",
+    "Almonds",
+    "Oats",
+    "Apple",
+    "Honey",
+    "Milk powder"
+  ],
+  "TrayImage": "164-VT-CNTL-BRKF/164-VT-CNTL-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Apple Oats Porridge",
+  "DishDescription": "A comforting and nutritious breakfast dish that combines the wholesome goodness of oats with the sweet and tangy flavor of apples.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "164-VT-CNTL-BRKF",
+  "Flavor1": "Creamy",
+  "Flavor2": "Sweet",
+  "Category": "Breakfast"
+}

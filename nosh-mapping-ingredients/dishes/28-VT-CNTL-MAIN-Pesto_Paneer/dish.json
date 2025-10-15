@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 57,
+  "DishImage": "28-VT-CNTL-MAIN/28-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "8 mins",
+    "2": "8 mins",
+    "3": "10 mins",
+    "4": "14 mins"
+  },
+  "averageRating": 4.16,
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#28-VT-CNTL-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "14 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "134",
+    "148",
+    "213",
+    "214",
+    "106",
+    "150",
+    "215",
+    "104",
+    "240",
+    "126",
+    "111"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Garlic",
+    "Onion",
+    "Yellow bellpepper",
+    "Red bellpepper",
+    "Capsicum",
+    "Paneer",
+    "Basil pesto sauce",
+    "Black pepper",
+    "Pasta seasoning",
+    "Fresh cream",
+    "Processed cheese"
+  ],
+  "TrayImage": "28-VT-CNTL-MAIN/28-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Pesto Paneer",
+  "DishDescription": "A delicious fusion dish that combines the creamy texture of paneer (Indian cottage cheese) with the vibrant flavors of traditional Italian pesto sauce",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "4-1",
+    "1-1"
+  ],
+  "DishID": "28-VT-CNTL-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Earthy",
+  "Category": "Continental",
+  "PreparationTags": [
+    "marination"
+  ]
+}

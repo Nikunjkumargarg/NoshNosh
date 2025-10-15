@@ -1,0 +1,52 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "243-VT-INDN-MAIN/243-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "19 mins"
+  },
+  "averageRating": 0,
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#243-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "19 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "136",
+    "182",
+    "109",
+    "368"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Onion",
+    "Ginger garlic paste",
+    "Fresh curd",
+    "Cashews",
+    "Salt sugar mix"
+  ],
+  "TrayImage": "243-VT-INDN-MAIN/243-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "yellow gravy",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "243-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

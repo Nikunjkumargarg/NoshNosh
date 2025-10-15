@@ -1,0 +1,56 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "d",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "269-VT-INDN-MAIN/269-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "269-VT-INDN-MAIN/269-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756124063
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756125306
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#269-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "269-VT-INDN-MAIN/269-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "10 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [],
+  "TrayImage": "269-VT-INDN-MAIN/269-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "dev_testing_5 ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "269-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Buttery",
+  "Category": "Continental",
+  "PreparationTags": []
+}

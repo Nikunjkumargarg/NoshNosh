@@ -1,0 +1,57 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 11,
+  "DishImage": "30-VT-INDN-MAIN/30-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "25 mins",
+    "2": "36 mins",
+    "3": "48 mins",
+    "4": "49 mins"
+  },
+  "averageRating": 4.27,
+  "LandscapeImage": "30-VT-INDN-MAIN/30-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#30-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "30-VT-INDN-MAIN/30-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "25 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "194",
+    "128",
+    "130"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669660",
+  "Ingredients": [
+    "Cauliflower",
+    "Curry leaves",
+    "Dry chili"
+  ],
+  "TrayImage": "30-VT-INDN-MAIN/30-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Cauliflower Sabzi",
+  "DishDescription": "Also known as cauliflower fry, is a delicious and flavorful Indian dish made with cauliflower florets seasoned with spices and then shallow-fried until crispy and golden brown.",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "4-1",
+    "1-1"
+  ],
+  "DishID": "30-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

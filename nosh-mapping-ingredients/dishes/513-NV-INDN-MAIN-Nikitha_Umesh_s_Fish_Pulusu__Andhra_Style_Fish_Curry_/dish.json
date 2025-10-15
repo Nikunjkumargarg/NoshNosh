@@ -1,0 +1,93 @@
+{
+  "CreatedOn": "1753423303",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "513-NV-INDN-MAIN/513-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "35 mins",
+    "2": "39 mins",
+    "3": "44 mins",
+    "4": "54 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "209",
+    "270",
+    "132",
+    "173",
+    "162",
+    "257",
+    "353",
+    "128",
+    "148",
+    "138"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "513-NV-INDN-MAIN/513-NV-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1753433420
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#513-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "513-NV-INDN-MAIN/513-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "54 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "170",
+    "209",
+    "270",
+    "132",
+    "173",
+    "162",
+    "257",
+    "353",
+    "128",
+    "148",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Tomato",
+    "Tamarind",
+    "Jaggery",
+    "Fish",
+    "Turmeric",
+    "Salt",
+    "Methi seeds",
+    "Dry byadagi chilli",
+    "Curry leaves",
+    "Onion",
+    "Green chilli"
+  ],
+  "TrayImage": "513-NV-INDN-MAIN/513-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Nikitha Umesh's Fish Pulusu (Andhra Style Fish Curry)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "513-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Non-Veg"
+}

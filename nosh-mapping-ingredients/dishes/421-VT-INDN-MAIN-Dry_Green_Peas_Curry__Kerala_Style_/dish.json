@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1740562379",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "421-VT-INDN-MAIN/421-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "27 mins",
+    "3": "28 mins",
+    "4": "33 mins"
+  },
+  "IngredientsIdList": [
+    "136",
+    "409",
+    "122",
+    "190",
+    "131",
+    "148",
+    "138",
+    "128"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "421-VT-INDN-MAIN/421-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1740565606
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#421-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "421-VT-INDN-MAIN/421-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "28 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "409",
+    "122",
+    "190",
+    "131",
+    "148",
+    "138",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Dried green peas",
+    "Coriander leaves",
+    "Coconut grated",
+    "Fennel seeds",
+    "Onion",
+    "Green chilli",
+    "Curry leaves"
+  ],
+  "TrayImage": "421-VT-INDN-MAIN/421-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dry Green Peas Curry (Kerala Style)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "421-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

@@ -1,0 +1,74 @@
+{
+  "CreatedOn": "1732257981",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "317-VT-INDN-MAIN/317-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "33 mins",
+    "2": "39 mins",
+    "3": "42 mins",
+    "4": "44 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "317-VT-INDN-MAIN/317-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1734710362
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#317-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "317-VT-INDN-MAIN/317-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "44 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "392",
+    "134",
+    "208",
+    "122",
+    "170"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Baby potato",
+    "Garlic",
+    "Kashmiri chilli",
+    "Coriander leaves",
+    "Tomato"
+  ],
+  "TrayImage": "317-VT-INDN-MAIN/317-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Lasaniya Batata",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "317-VT-INDN-MAIN",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Spicy",
+  "Category": "Sauteed Vegetable",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

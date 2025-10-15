@@ -1,0 +1,65 @@
+{
+  "CreatedOn": "1733137048",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "335-VT-INDN-DESS/335-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "15 mins",
+    "3": "20 mins",
+    "4": "20 mins"
+  },
+  "averageRating": 3,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1733137955
+    }
+  ],
+  "MainIngredient": "Ghee-based",
+  "Tag": "INFO",
+  "SK": "INFO#335-VT-INDN-DESS",
+  "Consistency": "Dry",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "20 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "363",
+    "270",
+    "328",
+    "135",
+    "399"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Ragi flour",
+    "Jaggery",
+    "Walnuts",
+    "Ghee",
+    "Cocoa powder ( unsweetened )"
+  ],
+  "TrayImage": "335-VT-INDN-DESS/335-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Ragi Chocolate Walnut Ladoo Mix",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "335-VT-INDN-DESS",
+  "Flavor1": "Nutty",
+  "Flavor2": "Sweet",
+  "Category": "Dessert"
+}

@@ -1,0 +1,72 @@
+{
+  "CreatedOn": "1732701760",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "330-VT-INDN-PREP/330-VT-INDN-PREP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "36 mins",
+    "2": "39 mins",
+    "3": "54 mins",
+    "4": "54 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "330-VT-INDN-PREP/330-VT-INDN-PREP-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732704030
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#330-VT-INDN-PREP",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "b62238e3-aebc-4dcb-b526-b296f6de68da"
+  ],
+  "PortraitImage": "330-VT-INDN-PREP/330-VT-INDN-PREP-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "36 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "136",
+    "170",
+    "122",
+    "119",
+    "102"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Preparations",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Onion",
+    "Ginger garlic paste",
+    "Tomato",
+    "Coriander leaves",
+    "Cinnamon",
+    "Bay leaf"
+  ],
+  "TrayImage": "330-VT-INDN-PREP/330-VT-INDN-PREP-TRY.webp",
+  "isPublished": true,
+  "DishName": "All Purpose Khada Masala Gravy",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "330-VT-INDN-PREP",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Preparations"
+}

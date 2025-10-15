@@ -1,0 +1,127 @@
+.photo {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    padding: 10px;
+    color: #eee;
+    border-radius: 10px;
+    border: 1px solid silver;
+    margin: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.photoNameAndId {
+    text-align: center;
+}
+
+.photo p {
+    margin: 1rem;
+    color: black;
+}
+
+.photo button {
+    flex: 1;
+    margin: 5px;
+    width: 90%;
+    padding: 5px 10px;
+    border: none;
+    color: white;
+    background-color: #ec5a24;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.photoInfo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 65%;
+    background: rgba(0, 0, 0, 0.5);
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.photoInfo p{
+    color: white;
+    text-wrap: nowrap;
+}
+
+.photoInfo.visible {
+    opacity: 1;
+}
+
+.photo button:hover {
+    /* transform: scale(1.05); */
+    border: #ec5a24 2px solid;
+}
+
+.photo button:focus {
+    outline: none;
+}
+
+.photo img {
+    height: 220px;
+    width: 240px;
+    border-radius: 5px;
+}
+
+.photoContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding-top: 3rem;
+}
+
+.edit-button {
+    background-color: white !important;
+    border-radius: 10px !important;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2) !important;
+}
+
+#publish {
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2) !important;
+}
+
+#publish:hover {
+    border: none !important;
+}
+
+#add-serving-btn {
+    background-color: transparent;
+    color: black;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2) !important;
+}
+
+.editServingsDropdown {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    margin-left: 50%;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.servingSize {
+    cursor: pointer;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.servingSize:hover {
+    background-color: #ec5a24;
+    color: white;
+}

@@ -1,0 +1,93 @@
+{
+  "CreatedOn": "1730617197",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "300-NV-INDN-MAIN/300-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins",
+    "2": "24 mins",
+    "3": "25 mins",
+    "4": "27 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "300-NV-INDN-MAIN/300-NV-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1730967622
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#300-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "300-NV-INDN-MAIN/300-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Fish"
+  ],
+  "CookTime": "27 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "148",
+    "128",
+    "137",
+    "138",
+    "257",
+    "127",
+    "306",
+    "168",
+    "216",
+    "353",
+    "167",
+    "173",
+    "134",
+    "380"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669643",
+  "Ingredients": [
+    "Onion",
+    "Curry leaves",
+    "Ginger",
+    "Green chilli",
+    "Methi seeds",
+    "Cumin",
+    "Ajwain (carom seeds)",
+    "Coriander seeds",
+    "Black peppercorn",
+    "Dry byadagi chilli",
+    "Tamarind paste",
+    "Turmeric",
+    "Garlic",
+    "Mackerel - cleaned & gutted"
+  ],
+  "TrayImage": "300-NV-INDN-MAIN/300-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kenny's Mangalorean Pulimunchi ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "300-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "grinding"
+  ]
+}

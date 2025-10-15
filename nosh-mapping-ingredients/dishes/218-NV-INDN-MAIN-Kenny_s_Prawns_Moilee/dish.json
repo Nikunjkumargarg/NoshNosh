@@ -1,0 +1,88 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "218-NV-INDN-MAIN/218-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "15 mins",
+    "3": "18 mins",
+    "4": "20 mins"
+  },
+  "averageRating": 4.67,
+  "LandscapeImage": "218-NV-INDN-MAIN/218-NV-INDN-MAIN-LND.webp",
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#218-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "218-NV-INDN-MAIN/218-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "20 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "134",
+    "137",
+    "138",
+    "170",
+    "210",
+    "155",
+    "162",
+    "173",
+    "166",
+    "104",
+    "164",
+    "119",
+    "211",
+    "216",
+    "128"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Garlic",
+    "Ginger",
+    "Green chilli",
+    "Tomato",
+    "Coconut milk",
+    "Prawns",
+    "Salt",
+    "Turmeric",
+    "Sugar",
+    "Black pepper",
+    "Shallots",
+    "Cinnamon",
+    "Green cardamom",
+    "Black peppercorn",
+    "Curry leaves"
+  ],
+  "TrayImage": "218-NV-INDN-MAIN/218-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kenny's Prawns Moilee",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "218-NV-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "marination"
+  ]
+}

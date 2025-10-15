@@ -1,0 +1,67 @@
+{
+  "CreatedOn": "1732857612",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "332-VT-CNTL-SAUC/332-VT-CNTL-SAUC-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "32 mins",
+    "2": "32 mins",
+    "3": "39 mins",
+    "4": "48 mins"
+  },
+  "averageRating": 0,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1733120338
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#332-VT-CNTL-SAUC",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "48 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "134",
+    "100",
+    "114",
+    "240",
+    "170",
+    "243"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Sauces",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Garlic",
+    "Basil",
+    "Chili flakes",
+    "Pasta seasoning",
+    "Tomato",
+    "Ketchup"
+  ],
+  "TrayImage": "332-VT-CNTL-SAUC/332-VT-CNTL-SAUC-TRY.webp",
+  "isPublished": true,
+  "DishName": "Pizza Pasta Sauce",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "332-VT-CNTL-SAUC",
+  "Flavor1": "Tangy",
+  "Flavor2": "Garlicky",
+  "Category": "Sauces"
+}

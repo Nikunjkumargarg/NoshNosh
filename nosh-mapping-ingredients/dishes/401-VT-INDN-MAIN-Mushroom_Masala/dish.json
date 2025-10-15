@@ -1,0 +1,89 @@
+{
+  "CreatedOn": "1739960084",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "401-VT-INDN-MAIN/401-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "30 mins",
+    "2": "39 mins",
+    "3": "44 mins",
+    "4": "52 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "109",
+    "124",
+    "145",
+    "148",
+    "102",
+    "211",
+    "119",
+    "138"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "401-VT-INDN-MAIN/401-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740982901
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#401-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "401-VT-INDN-MAIN/401-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts"
+  ],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "109",
+    "124",
+    "145",
+    "148",
+    "102",
+    "211",
+    "119",
+    "138"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669644",
+  "Ingredients": [
+    "Tomato",
+    "Cashews",
+    "Coriander stems",
+    "Mushroom",
+    "Onion",
+    "Bay leaf",
+    "Green cardamom",
+    "Cinnamon",
+    "Green chilli"
+  ],
+  "TrayImage": "401-VT-INDN-MAIN/401-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mushroom Masala",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "401-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg"
+}

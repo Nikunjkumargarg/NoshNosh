@@ -1,0 +1,74 @@
+{
+  "CreatedOn": "1742562418",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "447-VT-INDN-MAIN/447-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "15 mins"
+  },
+  "IngredientsIdList": [
+    "138",
+    "134",
+    "412",
+    "148",
+    "128",
+    "202"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "447-VT-INDN-MAIN/447-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742562782
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#447-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "447-VT-INDN-MAIN/447-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "15 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "138",
+    "134",
+    "412",
+    "148",
+    "128",
+    "202"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669645",
+  "Ingredients": [
+    "Green chilli",
+    "Garlic",
+    "Cooked rice",
+    "Onion",
+    "Curry leaves",
+    "Hing"
+  ],
+  "TrayImage": "447-VT-INDN-MAIN/447-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Phodnicha Bhath",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "447-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

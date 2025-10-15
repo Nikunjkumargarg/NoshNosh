@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1748240183",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "479-VT-ONTL-MAIN/479-VT-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "25 mins",
+    "2": "27 mins",
+    "3": "34 mins"
+  },
+  "IngredientsIdList": [
+    "424",
+    "411",
+    "357",
+    "134",
+    "148"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "479-VT-ONTL-MAIN/479-VT-ONTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1748249902
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#479-VT-ONTL-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "479-VT-ONTL-MAIN/479-VT-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "25 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "134",
+    "148",
+    "424",
+    "411",
+    "357"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Garlic",
+    "Onion",
+    "Brussels sprout",
+    "Chilli oil",
+    "Peanut butter"
+  ],
+  "TrayImage": "479-VT-ONTL-MAIN/479-VT-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Spicy Peanut Butter Brussels Sprouts Stir Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "479-VT-ONTL-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Nutty",
+  "Category": "Sauteed Vegetable"
+}

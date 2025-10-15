@@ -1,0 +1,110 @@
+{
+  "CreatedOn": "1757587384",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "557-EG-INDN-MAIN/557-EG-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "46 mins",
+    "2": "47 mins",
+    "3": "52 mins",
+    "4": "54 mins"
+  },
+  "IngredientsIdList": [
+    "198",
+    "138",
+    "136",
+    "154",
+    "166",
+    "170",
+    "186",
+    "119",
+    "102",
+    "211",
+    "120",
+    "148"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "557-EG-INDN-MAIN/557-EG-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757661458
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757663519
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757670234
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#557-EG-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "557-EG-INDN-MAIN/557-EG-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "54 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "198",
+    "138",
+    "136",
+    "154",
+    "166",
+    "170",
+    "186",
+    "119",
+    "102",
+    "211",
+    "120",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757670235",
+  "Ingredients": [
+    "Mustard oil",
+    "Green chilli",
+    "Ginger garlic paste",
+    "Potato",
+    "Sugar",
+    "Tomato",
+    "Eggs",
+    "Cinnamon",
+    "Bay leaf",
+    "Green cardamom",
+    "Cloves",
+    "Onion"
+  ],
+  "TrayImage": "557-EG-INDN-MAIN/557-EG-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dimer Dalna ( Egg and Potato Curry)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "557-EG-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "Grinding",
+    "Boiling"
+  ]
+}

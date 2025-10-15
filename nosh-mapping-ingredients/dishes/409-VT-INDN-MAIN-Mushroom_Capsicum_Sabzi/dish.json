@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1740137060",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "409-VT-INDN-MAIN/409-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "41 mins",
+    "2": "45 mins",
+    "3": "52 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "124",
+    "106",
+    "145",
+    "148",
+    "102",
+    "211",
+    "119"
+  ],
+  "averageRating": 4.33,
+  "LandscapeImage": "409-VT-INDN-MAIN/409-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740992152
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#409-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "409-VT-INDN-MAIN/409-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "41 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "124",
+    "106",
+    "145",
+    "148",
+    "102",
+    "211",
+    "138",
+    "119"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Tomato",
+    "Coriander stems",
+    "Capsicum",
+    "Mushroom",
+    "Onion",
+    "Bay leaf",
+    "Green cardamom",
+    "Green chilli",
+    "Cinnamon"
+  ],
+  "TrayImage": "409-VT-INDN-MAIN/409-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mushroom Capsicum Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "409-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

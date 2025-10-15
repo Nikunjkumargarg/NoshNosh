@@ -1,0 +1,93 @@
+{
+  "CreatedOn": "1739273860",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "396-VT-INDN-MAIN/396-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "19 mins",
+    "3": "24 mins",
+    "4": "26 mins"
+  },
+  "IngredientsIdList": [
+    "145",
+    "167",
+    "128",
+    "135",
+    "353",
+    "216",
+    "127",
+    "168",
+    "109",
+    "134",
+    "137"
+  ],
+  "averageRating": 4.5,
+  "LandscapeImage": "396-VT-INDN-MAIN/396-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1741262277
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#396-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "396-VT-INDN-MAIN/396-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "145",
+    "167",
+    "128",
+    "135",
+    "353",
+    "216",
+    "127",
+    "168",
+    "109",
+    "134",
+    "137"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Mushroom",
+    "Tamarind paste",
+    "Curry leaves",
+    "Ghee",
+    "Dry byadagi chilli",
+    "Black peppercorn",
+    "Cumin",
+    "Coriander seeds",
+    "Cashews",
+    "Garlic",
+    "Ginger"
+  ],
+  "TrayImage": "396-VT-INDN-MAIN/396-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mushroom Ghee Roast",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "396-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

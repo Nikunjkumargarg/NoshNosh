@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 15,
+  "DishImage": "70-VT-INDN-MAIN/70-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "30 mins",
+    "2": "35 mins",
+    "3": "39 mins",
+    "4": "43 mins"
+  },
+  "averageRating": 3.53,
+  "LandscapeImage": "70-VT-INDN-MAIN/70-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1730972887
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1752996810
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#70-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "70-VT-INDN-MAIN/70-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "43 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "194",
+    "170",
+    "122",
+    "134",
+    "138",
+    "102"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Potato",
+    "Cauliflower",
+    "Tomato",
+    "Coriander leaves",
+    "Garlic",
+    "Green chilli",
+    "Bay leaf"
+  ],
+  "TrayImage": "70-VT-INDN-MAIN/70-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Masala Aloo Gobhi",
+  "DishDescription": "A classic North Indian dish that features potatoes (aloo) and cauliflower (gobi) cooked with aromatic spices.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "70-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Spicy",
+  "Category": "Sauteed Vegetable"
+}

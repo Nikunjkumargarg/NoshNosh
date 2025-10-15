@@ -1,0 +1,72 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 9,
+  "DishImage": "171-VT-INDN-DESS/171-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "20 mins",
+    "2": "27 mins",
+    "3": "29 mins",
+    "4": "31 mins"
+  },
+  "averageRating": 4.56,
+  "LandscapeImage": "171-VT-INDN-DESS/171-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#171-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "171-VT-INDN-DESS/171-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts",
+    "Milk"
+  ],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "185",
+    "166",
+    "336",
+    "142",
+    "135",
+    "211",
+    "109",
+    "256"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Dessert",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Bottle gourd",
+    "Sugar",
+    "Condensed milk",
+    "Milk powder",
+    "Ghee",
+    "Green cardamom",
+    "Cashews",
+    "Almonds"
+  ],
+  "TrayImage": "171-VT-INDN-DESS/171-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Lauki Ka Halwa",
+  "DishDescription": "Also known as doodhi halwa or bottle gourd halwa, is a traditional Indian dessert made from grated bottle gourd (lauki), milk, sugar, and ghee, flavored with cardamom and garnished with nuts. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "171-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Dessert"
+}

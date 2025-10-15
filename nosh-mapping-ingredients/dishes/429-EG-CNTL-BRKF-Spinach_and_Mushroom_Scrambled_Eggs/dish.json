@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1741245832",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "429-EG-CNTL-BRKF/429-EG-CNTL-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "9 mins",
+    "2": "12 mins",
+    "3": "14 mins",
+    "4": "18 mins"
+  },
+  "IngredientsIdList": [
+    "145",
+    "205",
+    "186",
+    "148",
+    "134",
+    "104",
+    "240"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "429-EG-CNTL-BRKF/429-EG-CNTL-BRKF-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1741945244
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#429-EG-CNTL-BRKF",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "429-EG-CNTL-BRKF/429-EG-CNTL-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "18 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "145",
+    "104",
+    "240",
+    "205",
+    "186",
+    "148",
+    "134"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669644",
+  "Ingredients": [
+    "Mushroom",
+    "Black pepper",
+    "Pasta seasoning",
+    "Spinach",
+    "Eggs",
+    "Onion",
+    "Garlic"
+  ],
+  "TrayImage": "429-EG-CNTL-BRKF/429-EG-CNTL-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Spinach and Mushroom Scrambled Eggs",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "429-EG-CNTL-BRKF",
+  "Flavor1": "Savoury",
+  "Flavor2": "Creamy",
+  "Category": "Breakfast"
+}

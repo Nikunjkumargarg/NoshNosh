@@ -1,0 +1,72 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 6,
+  "DishImage": "248-EG-INDN-APTR/248-EG-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "19 mins",
+    "2": "29 mins",
+    "3": "38 mins",
+    "4": "50 mins"
+  },
+  "averageRating": 3.67,
+  "LandscapeImage": "248-EG-INDN-APTR/248-EG-INDN-APTR-LND.webp",
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#248-EG-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "248-EG-INDN-APTR/248-EG-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs"
+  ],
+  "CookTime": "50 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "148",
+    "186",
+    "138",
+    "104",
+    "122",
+    "216",
+    "119"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Onion",
+    "Eggs",
+    "Green chilli",
+    "Black pepper",
+    "Coriander leaves",
+    "Black peppercorn",
+    "Cinnamon"
+  ],
+  "TrayImage": "248-EG-INDN-APTR/248-EG-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chettinad Egg Roast",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "248-EG-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer",
+  "PreparationTags": [
+    "boiling"
+  ]
+}

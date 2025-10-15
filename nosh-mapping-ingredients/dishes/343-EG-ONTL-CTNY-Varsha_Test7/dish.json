@@ -1,0 +1,167 @@
+{
+  "CreatedOn": "1733913533",
+  "Creator": "VP",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "343-EG-ONTL-CTNY/343-EG-ONTL-CTNY-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "5 mins",
+    "2": "5 mins",
+    "3": "5 mins",
+    "4": "5 mins"
+  },
+  "IngredientsIdList": [
+    "213",
+    "307",
+    "150"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "343-EG-ONTL-CTNY/343-EG-ONTL-CTNY-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1733914795
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737622039
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737622707
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737628902
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1737697430
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1737697476
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1740565282
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1745405614
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1745405673
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1745412826
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1745412906
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1745489083
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1745489542
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1745895960
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748254558
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748257028
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748258953
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748349145
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1750834562
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756123121
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#343-EG-ONTL-CTNY",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "343-EG-ONTL-CTNY/343-EG-ONTL-CTNY-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "5 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "150",
+    "213",
+    "307"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Chutneys",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Paneer",
+    "Yellow bellpepper",
+    "Japanese curry mix"
+  ],
+  "TrayImage": "343-EG-ONTL-CTNY/343-EG-ONTL-CTNY-TRY.webp",
+  "isPublished": false,
+  "DishName": "Varsha_Test7",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "343-EG-ONTL-CTNY",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Earthy",
+  "Category": "Snacks",
+  "PreparationTags": []
+}

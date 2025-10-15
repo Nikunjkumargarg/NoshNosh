@@ -1,0 +1,46 @@
+.device-row {
+    transition: background-color 0.3s ease;
+}
+
+/* .device-row:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+} */
+
+/* .device-online {
+    background-color: rgba(0, 255, 0, 0.05);
+}
+
+.device-offline {
+    background-color: rgba(255, 0, 0, 0.05);
+} */
+
+.active-cooking {
+    background-color: rgb(138, 233, 138)!important;
+}
+
+.device-cell {
+    border: 1px solid #e2e8f0;
+    padding: 0.75rem 0.5rem;
+    font-size: 15px;
+}
+
+.device-status {
+    font-weight: bold;
+}
+
+.status-online {
+    color: #059669;
+}
+
+.status-offline {
+    color: #dc2626;
+}
+
+.timestamp {
+    font-size: 0.875rem;
+    color: #4b5563;
+}
+
+.error-message {
+    color: #dc2626;
+}

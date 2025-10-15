@@ -1,0 +1,86 @@
+{
+  "CreatedOn": "1745559213",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "460-NV-CNTL-MAIN/460-NV-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "49 mins",
+    "3": "49 mins",
+    "4": "38 mins"
+  },
+  "IngredientsIdList": [
+    "147",
+    "396",
+    "313",
+    "104",
+    "149",
+    "148",
+    "180",
+    "134"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "460-NV-CNTL-MAIN/460-NV-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1745578829
+    }
+  ],
+  "MainIngredient": "Red-meat",
+  "Tag": "INFO",
+  "SK": "INFO#460-NV-CNTL-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "460-NV-CNTL-MAIN/460-NV-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "38 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "147",
+    "396",
+    "313",
+    "104",
+    "149",
+    "148",
+    "180",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669645",
+  "Ingredients": [
+    "Mutton keema",
+    "Canned peeled tomatoes",
+    "Magic cube (chicken)",
+    "Black pepper",
+    "Oregano",
+    "Onion",
+    "Celery stem",
+    "Garlic"
+  ],
+  "TrayImage": "460-NV-CNTL-MAIN/460-NV-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Lamb Ragout",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "460-NV-CNTL-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Savoury",
+  "Category": "Continental"
+}

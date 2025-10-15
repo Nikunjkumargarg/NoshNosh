@@ -1,0 +1,78 @@
+{
+  "CreatedOn": "1726663318",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 5,
+  "DishImage": "281-VT-INDN-MAIN/281-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "55 mins",
+    "2": "69 mins",
+    "3": "78 mins",
+    "4": "80 mins"
+  },
+  "averageRating": 4,
+  "LandscapeImage": "281-VT-INDN-MAIN/281-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#281-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "5196bd0d-2726-4a96-9469-5f208d5a3c66"
+  ],
+  "PortraitImage": "281-VT-INDN-MAIN/281-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "80 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "138",
+    "101",
+    "122",
+    "144",
+    "210",
+    "135",
+    "120",
+    "211",
+    "119",
+    "109"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Onion",
+    "Green chilli",
+    "Basmati rice",
+    "Coriander leaves",
+    "Mint leaves",
+    "Coconut milk",
+    "Ghee",
+    "Cloves",
+    "Green cardamom",
+    "Cinnamon",
+    "Cashews"
+  ],
+  "TrayImage": "281-VT-INDN-MAIN/281-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dr Nithya's Tamil Ghee Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "281-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Spicy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

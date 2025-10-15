@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1755773652",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "534-VT-INDN-MAIN/534-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "60 mins",
+    "2": "63 mins",
+    "3": "82 mins",
+    "4": "95 mins"
+  },
+  "IngredientsIdList": [
+    "136",
+    "170",
+    "203",
+    "122",
+    "109",
+    "148",
+    "128",
+    "138"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "534-VT-INDN-MAIN/534-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1755862975
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#534-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "534-VT-INDN-MAIN/534-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "95 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "109",
+    "148",
+    "128",
+    "138",
+    "136",
+    "170",
+    "203",
+    "122"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Cashews",
+    "Onion",
+    "Curry leaves",
+    "Green chilli",
+    "Ginger garlic paste",
+    "Tomato",
+    "Brinjal",
+    "Coriander leaves"
+  ],
+  "TrayImage": "534-VT-INDN-MAIN/534-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Nikitha Umesh's Vankaya Jeedipappu Curry (Andhra Style Brinjal Cashew Curry)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "534-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg",
+  "PreparationTags": []
+}

@@ -1,0 +1,93 @@
+{
+  "CreatedOn": "1734073371",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "345-VT-INDN-MAIN/345-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "56 mins",
+    "2": "57 mins",
+    "3": "69 mins",
+    "4": "76 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "345-VT-INDN-MAIN/345-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1738903768
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#345-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "170",
+    "387",
+    "148",
+    "134",
+    "137",
+    "122",
+    "403",
+    "401",
+    "270",
+    "128",
+    "202"
+  ],
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "345-VT-INDN-MAIN/345-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "56 mins",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "387",
+    "148",
+    "134",
+    "137",
+    "122",
+    "403",
+    "401",
+    "270",
+    "128",
+    "202"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Tomato",
+    "Dry coconut",
+    "Onion",
+    "Garlic",
+    "Ginger",
+    "Coriander leaves",
+    "Misal masala",
+    "Moth beans",
+    "Jaggery",
+    "Curry leaves",
+    "Hing"
+  ],
+  "TrayImage": "345-VT-INDN-MAIN/345-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Misal",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "345-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

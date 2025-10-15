@@ -1,0 +1,68 @@
+{
+  "CreatedOn": "1757058289",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "552-VT-CNTL-MAIN/552-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "76 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "552-VT-CNTL-MAIN/552-VT-CNTL-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#552-VT-CNTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "552-VT-CNTL-MAIN/552-VT-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "76 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "108",
+    "180",
+    "104",
+    "169",
+    "308",
+    "396",
+    "178",
+    "102",
+    "134",
+    "164"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Carrot",
+    "Celery stem",
+    "Black pepper",
+    "Thyme",
+    "Magic cubes (vegetarian)",
+    "Canned peeled tomatoes",
+    "Masoor daal",
+    "Bay leaf",
+    "Garlic",
+    "Shallots"
+  ],
+  "TrayImage": "552-VT-CNTL-MAIN/552-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Pearl Onion Lentil Soup",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "552-VT-CNTL-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "Soaking"
+  ]
+}

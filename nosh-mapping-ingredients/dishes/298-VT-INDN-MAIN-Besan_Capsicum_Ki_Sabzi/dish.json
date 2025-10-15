@@ -1,0 +1,70 @@
+{
+  "CreatedOn": "1729854696",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "298-VT-INDN-MAIN/298-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins",
+    "2": "20 mins",
+    "3": "24 mins",
+    "4": "29 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "298-VT-INDN-MAIN/298-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1731315978
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#298-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "298-VT-INDN-MAIN/298-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "16 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "106",
+    "249",
+    "247",
+    "250",
+    "122",
+    "131"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Capsicum",
+    "Amchur powder",
+    "Besan/gram flour",
+    "Lemon juice",
+    "Coriander leaves",
+    "Fennel seeds"
+  ],
+  "TrayImage": "298-VT-INDN-MAIN/298-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Besan Capsicum Ki Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "298-VT-INDN-MAIN",
+  "Flavor1": "Sour",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

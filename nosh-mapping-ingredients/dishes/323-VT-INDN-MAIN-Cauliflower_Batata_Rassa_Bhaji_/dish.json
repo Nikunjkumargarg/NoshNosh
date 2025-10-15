@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1732370089",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "323-VT-INDN-MAIN/323-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "37 mins",
+    "2": "47 mins",
+    "3": "53 mins",
+    "4": "64 mins"
+  },
+  "averageRating": 3,
+  "LandscapeImage": "323-VT-INDN-MAIN/323-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1732431239
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#323-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "323-VT-INDN-MAIN/323-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "64 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "194",
+    "170",
+    "148",
+    "122",
+    "138",
+    "134",
+    "137",
+    "395",
+    "387",
+    "202",
+    "128"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Potato",
+    "Cauliflower",
+    "Tomato",
+    "Onion",
+    "Coriander leaves",
+    "Green chilli",
+    "Garlic",
+    "Ginger",
+    "Kala masala",
+    "Dry coconut",
+    "Hing",
+    "Curry leaves"
+  ],
+  "TrayImage": "323-VT-INDN-MAIN/323-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Cauliflower Batata Rassa Bhaji ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "323-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "grinding"
+  ]
+}

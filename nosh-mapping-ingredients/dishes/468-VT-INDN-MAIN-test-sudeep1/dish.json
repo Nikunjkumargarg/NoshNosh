@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1746771044",
+  "Creator": "sudeep",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "468-VT-INDN-MAIN/468-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "468-VT-INDN-MAIN/468-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1746771107
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1749651626
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1753958196
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1754908288
+    },
+    {
+      "action": "Unpublished",
+      "editor": "partha@euphotic.io",
+      "timestamp": 1755170023
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1756364968
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1756365073
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#468-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "468-VT-INDN-MAIN/468-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "adfs",
+  "Allergens": [],
+  "CookTime": "10",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "468-VT-INDN-MAIN/468-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "test-sudeep1",
+  "DishDescription": "asdf",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "468-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg",
+  "PreparationTags": []
+}

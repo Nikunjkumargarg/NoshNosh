@@ -1,0 +1,73 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "188-VT-INDN-MAIN/188-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins",
+    "2": "19 mins",
+    "3": "24 mins",
+    "4": "26 mins"
+  },
+  "averageRating": 4,
+  "LandscapeImage": "188-VT-INDN-MAIN/188-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#188-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "b09923bc-56fd-409c-af0c-4830d40d60b8"
+  ],
+  "PortraitImage": "188-VT-INDN-MAIN/188-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "178",
+    "249",
+    "166",
+    "122",
+    "334",
+    "128",
+    "130"
+  ],
+  "PrepTime": "5 mins ",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Onion",
+    "Masoor daal",
+    "Amchur powder",
+    "Sugar",
+    "Coriander leaves",
+    "Panch phoron",
+    "Curry leaves",
+    "Dry chili"
+  ],
+  "TrayImage": "188-VT-INDN-MAIN/188-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Panch Phoron Dal",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "188-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "CreatedOn": "1740481590",
+  "Creator": "1",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "415-EG-INDN-BRKF/415-EG-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#415-EG-INDN-BRKF",
+  "Consistency": "Dry",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "14 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "148",
+    "138",
+    "137",
+    "134",
+    "170",
+    "186",
+    "122"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": false,
+  "Course": "Breakfast",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Onion",
+    "Green chilli",
+    "Ginger",
+    "Garlic",
+    "Tomato",
+    "Eggs",
+    "Coriander leaves"
+  ],
+  "TrayImage": "415-EG-INDN-BRKF/415-EG-INDN-BRKF-TRY.webp",
+  "isPublished": false,
+  "DishName": "Egg Bhurji",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "415-EG-INDN-BRKF",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Breakfast"
+}

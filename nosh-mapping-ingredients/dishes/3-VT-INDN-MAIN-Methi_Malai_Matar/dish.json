@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 16,
+  "DishImage": "3-VT-INDN-MAIN/3-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "34 mins",
+    "2": "37 mins",
+    "3": "38 mins",
+    "4": "42 mins"
+  },
+  "averageRating": 4.56,
+  "LandscapeImage": "3-VT-INDN-MAIN/3-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#3-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "3-VT-INDN-MAIN/3-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Methi is believed to aid digestion, promote lactation in nursing mothers, regulate blood sugar levels, and even improve skin health.",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "42 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "192",
+    "152",
+    "148",
+    "109",
+    "166",
+    "126",
+    "140",
+    "136",
+    "138",
+    "119",
+    "102",
+    "211",
+    "120"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Methi",
+    "Green peas",
+    "Onion",
+    "Cashews",
+    "Sugar",
+    "Fresh cream",
+    "Kasuri methi",
+    "Ginger garlic paste",
+    "Green chilli",
+    "Cinnamon",
+    "Bay leaf",
+    "Green cardamom",
+    "Cloves"
+  ],
+  "TrayImage": "3-VT-INDN-MAIN/3-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Methi Malai Matar",
+  "DishDescription": "A creamy and aromatic North Indian dish made with fresh fenugreek leaves (methi), green peas (matar), and a rich gravy flavored with cream and spices.",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "4-1",
+    "1-1"
+  ],
+  "DishID": "3-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

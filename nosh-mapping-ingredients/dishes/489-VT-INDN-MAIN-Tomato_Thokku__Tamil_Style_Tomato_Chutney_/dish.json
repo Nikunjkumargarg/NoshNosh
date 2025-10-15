@@ -1,0 +1,136 @@
+{
+  "CreatedOn": "1751438491",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "489-VT-INDN-MAIN/489-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "42 mins",
+    "3": "45 mins",
+    "4": "50 mins"
+  },
+  "IngredientsIdList": [
+    "",
+    "134",
+    "170",
+    "266",
+    "166",
+    "174",
+    "128",
+    "110"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "489-VT-INDN-MAIN/489-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1751648799
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1751648957
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1751649104
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1751649162
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1751656733
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1751656983
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1751688990
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1751689360
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1751689498
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1751689590
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1752219592
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#489-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "489-VT-INDN-MAIN/489-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "38 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "134",
+    "170",
+    "266",
+    "166",
+    "174",
+    "128",
+    "110"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Onion",
+    "Garlic",
+    "Tomato",
+    "Aachi sambar powder",
+    "Sugar",
+    "Urad dal",
+    "Curry leaves",
+    "Chana dal"
+  ],
+  "TrayImage": "489-VT-INDN-MAIN/489-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tomato Thokku (Tamil Style Tomato Chutney)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "489-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg"
+}

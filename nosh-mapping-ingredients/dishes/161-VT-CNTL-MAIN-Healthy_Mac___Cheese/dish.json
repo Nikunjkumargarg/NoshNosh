@@ -1,0 +1,66 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "161-VT-CNTL-MAIN/161-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "27 mins",
+    "2": "31 mins",
+    "3": "31 mins",
+    "4": "31 mins"
+  },
+  "averageRating": 3,
+  "MainIngredient": "Pasta",
+  "Tag": "INFO",
+  "SK": "INFO#161-VT-CNTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts"
+  ],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "134",
+    "325",
+    "234",
+    "324",
+    "210",
+    "109"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Garlic",
+    "Multigrain macaroni",
+    "Mustard sauce",
+    "Garlic bread seasoning",
+    "Coconut milk",
+    "Cashews"
+  ],
+  "TrayImage": "161-VT-CNTL-MAIN/161-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Healthy Mac & Cheese",
+  "DishDescription": "Macaroni and cheese, often affectionately referred to as \"mac and cheese,\" is a classic comfort food that has been enjoyed by people of all ages for generations",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "161-VT-CNTL-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Garlicky",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

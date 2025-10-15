@@ -1,0 +1,90 @@
+{
+  "CreatedOn": "1733990054",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "344-VT-INDN-MAIN/344-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "32 mins",
+    "2": "33 mins",
+    "3": "41 mins",
+    "4": "52 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "344-VT-INDN-MAIN/344-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1737547415
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#344-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "136",
+    "170",
+    "190",
+    "166",
+    "122",
+    "128",
+    "202",
+    "135",
+    "138",
+    "134"
+  ],
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "344-VT-INDN-MAIN/344-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "128",
+    "202",
+    "135",
+    "138",
+    "134",
+    "136",
+    "170",
+    "190",
+    "166",
+    "122"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669643",
+  "Ingredients": [
+    "Curry leaves",
+    "Hing",
+    "Ghee",
+    "Green chilli",
+    "Garlic",
+    "Ginger garlic paste",
+    "Tomato",
+    "Coconut grated",
+    "Sugar",
+    "Coriander leaves"
+  ],
+  "TrayImage": "344-VT-INDN-MAIN/344-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tomato Saar",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "344-VT-INDN-MAIN",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Sweet",
+  "Category": "Curries Veg"
+}

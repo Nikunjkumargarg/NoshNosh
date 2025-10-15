@@ -1,0 +1,80 @@
+{
+  "CreatedOn": "1747641068",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "474-VT-ONTL-MAIN/474-VT-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "18 mins",
+    "3": "26 mins"
+  },
+  "IngredientsIdList": [
+    "205",
+    "245",
+    "125",
+    "137",
+    "134",
+    "291"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "474-VT-ONTL-MAIN/474-VT-ONTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1747641096
+    }
+  ],
+  "MainIngredient": "Leafy",
+  "Tag": "INFO",
+  "SK": "INFO#474-VT-ONTL-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "f5cbfbad-7b79-4cce-8b8d-e6eb394af4c1"
+  ],
+  "PortraitImage": "474-VT-ONTL-MAIN/474-VT-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Soya"
+  ],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "205",
+    "245",
+    "125",
+    "137",
+    "134",
+    "291"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Spinach",
+    "Dark soya sauce",
+    "Corn flour",
+    "Ginger",
+    "Garlic",
+    "Tofu"
+  ],
+  "TrayImage": "474-VT-ONTL-MAIN/474-VT-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Spinach and Tofu Stir Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "474-VT-ONTL-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

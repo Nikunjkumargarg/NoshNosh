@@ -1,0 +1,70 @@
+{
+  "CreatedOn": "1737121709",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "374-VT-INDN-MAIN/374-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins",
+    "2": "17 mins",
+    "3": "24 mins",
+    "4": "34 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "374-VT-INDN-MAIN/374-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1739860779
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#374-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "374-VT-INDN-MAIN/374-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "16 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "405",
+    "345",
+    "249",
+    "190",
+    "122",
+    "202"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Horse gram sprouts",
+    "Goda masala",
+    "Amchur powder",
+    "Coconut grated",
+    "Coriander leaves",
+    "Hing"
+  ],
+  "TrayImage": "374-VT-INDN-MAIN/374-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kulith Sprouts Bhaji (Horse Gram Sprouts Sabzi)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "374-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Spicy-sour",
+  "Category": "Sauteed Vegetable"
+}

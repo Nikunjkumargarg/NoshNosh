@@ -1,0 +1,277 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "VP",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "131-EG-CNTL-DINN/131-EG-CNTL-DINN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "4 mins",
+    "2": "1 mins",
+    "3": "17 mins",
+    "4": "17 mins"
+  },
+  "IngredientsIdList": [
+    "251",
+    "106",
+    "162",
+    "167",
+    "136",
+    "208",
+    "310",
+    "287"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "131-EG-CNTL-DINN/131-EG-CNTL-DINN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1728891010
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1729596102
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1730202569
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1731064087
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1733484021
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737551409
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737621108
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1738312310
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1743507722
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1744885492
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1744959812
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1744967463
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1746703080
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1749543804
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1751275091
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1751361727
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1751967131
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752574681
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752581911
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752584943
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752650404
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752650718
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752651577
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755000943
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755078622
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755079803
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755084426
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756828157
+    }
+  ],
+  "MainIngredient": "Leafy",
+  "Tag": "INFO",
+  "SK": "INFO#131-EG-CNTL-DINN",
+  "IngredientsIds": [
+    "251",
+    "106",
+    "162",
+    "167",
+    "136",
+    "208",
+    "310",
+    "287"
+  ],
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "b18c38fb-b485-4603-b0d3-7f1ef99760da",
+    "6ededcb1-bc93-40e5-96d1-3961882470c9"
+  ],
+  "PortraitImage": "131-EG-CNTL-DINN/131-EG-CNTL-DINN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "4 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "122",
+    "263",
+    "181",
+    "287",
+    "251",
+    "331",
+    "256",
+    "191",
+    "332",
+    "310",
+    "323",
+    "282",
+    "211",
+    "202",
+    "322",
+    "307",
+    "140",
+    "321",
+    "145",
+    "219",
+    "416",
+    "343",
+    "389",
+    "312",
+    "293",
+    "174",
+    "339",
+    "283",
+    "259",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Chutneys",
+  "LastUpdated": "1757675487",
+  "Ingredients": [
+    "Coriander leaves",
+    "Okra/lady finger",
+    "Shahi garam masala",
+    "Zucchini",
+    "Yam",
+    "Apple",
+    "Almonds",
+    "Black cardamom",
+    "Chicken (breast boneless)",
+    "Dill leaves (soya saag)",
+    "Elbow macaroni",
+    "Flat beans(sem)",
+    "Green cardamom",
+    "Hing",
+    "Idli chutney podi",
+    "Japanese curry mix",
+    "Kasuri methi",
+    "Little millet",
+    "Mushroom",
+    "Nutmeg",
+    "Oyster sauce",
+    "Pineapple (canned)",
+    "Raw jackfruit (kathal)",
+    "Sichuan peppercorn",
+    "Tahini paste ( white sesame seed paste)",
+    "Urad dal",
+    "Vermicelli (thin & roasted)",
+    "White pomfret fish",
+    "Baby corn",
+    "Curry leaves"
+  ],
+  "TrayImage": "131-EG-CNTL-DINN/131-EG-CNTL-DINN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Varsha_TESTING",
+  "DishDescription": "All commands",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "131-EG-CNTL-DINN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg",
+  "PreparationTags": []
+}

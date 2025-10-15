@@ -1,0 +1,61 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 13,
+  "DishImage": "132-VT-INDN-MAIN/132-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "34 mins",
+    "2": "37 mins",
+    "3": "45 mins",
+    "4": "49 mins"
+  },
+  "averageRating": 4,
+  "LandscapeImage": "132-VT-INDN-MAIN/132-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#132-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "132-VT-INDN-MAIN/132-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "34 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "203",
+    "170",
+    "136",
+    "166",
+    "154"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Brinjal",
+    "Tomato",
+    "Ginger garlic paste",
+    "Sugar",
+    "Potato"
+  ],
+  "TrayImage": "132-VT-INDN-MAIN/132-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Baigan Aloo Ki Sabzi",
+  "DishDescription": "A basic yet flavorful Indian style sabzi that is made by cooking potatoes and eggplant with tomato and common Indian spices.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "132-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg"
+}

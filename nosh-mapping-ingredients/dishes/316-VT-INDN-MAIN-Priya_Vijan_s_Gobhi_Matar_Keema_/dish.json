@@ -1,0 +1,82 @@
+{
+  "CreatedOn": "1732256696",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "316-VT-INDN-MAIN/316-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "32 mins",
+    "2": "36 mins",
+    "3": "46 mins",
+    "4": "56 mins"
+  },
+  "averageRating": 0,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1732260802
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#316-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "56 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "102",
+    "119",
+    "120",
+    "148",
+    "170",
+    "134",
+    "137",
+    "138",
+    "152",
+    "194",
+    "250",
+    "122"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Bay leaf",
+    "Cinnamon",
+    "Cloves",
+    "Onion",
+    "Tomato",
+    "Garlic",
+    "Ginger",
+    "Green chilli",
+    "Green peas",
+    "Cauliflower",
+    "Lemon juice",
+    "Coriander leaves"
+  ],
+  "TrayImage": "316-VT-INDN-MAIN/316-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Priya Vijan's Gobhi Matar Keema ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "316-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Sauteed Vegetable",
+  "PreparationTags": [
+    "grinding"
+  ]
+}

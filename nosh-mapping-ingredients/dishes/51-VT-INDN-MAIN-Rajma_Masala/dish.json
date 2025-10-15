@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 21,
+  "DishImage": "51-VT-INDN-MAIN/51-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "49 mins",
+    "2": "51 mins",
+    "3": "50 mins",
+    "4": "55 mins"
+  },
+  "averageRating": 3.81,
+  "LandscapeImage": "51-VT-INDN-MAIN/51-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#51-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "51-VT-INDN-MAIN/51-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Rajma masala showcases the versatility of legumes like red kidney beans and the rich flavors of Indian spices without the need for meat.",
+  "Allergens": [],
+  "CookTime": "55 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "157",
+    "122",
+    "140",
+    "191",
+    "102",
+    "202",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Rajma",
+    "Coriander leaves",
+    "Kasuri methi",
+    "Black cardamom",
+    "Bay leaf",
+    "Hing",
+    "Onion"
+  ],
+  "TrayImage": "51-VT-INDN-MAIN/51-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Rajma Masala",
+  "DishDescription": "A popular Punjabi dish made with red kidney beans (rajma) cooked in a rich and flavorful tomato-based gravy.",
+  "Recipes": [
+    "2-1",
+    "1-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "51-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "1",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "65-VT-INDN-MAIN/65-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "2": "43 mins"
+  },
+  "averageRating": 0,
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#65-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "43 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "152",
+    "154"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669660",
+  "Ingredients": [
+    "Green peas",
+    "Potato"
+  ],
+  "TrayImage": "65-VT-INDN-MAIN/65-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "testing - edit bug",
+  "DishDescription": "",
+  "Recipes": [
+    "2-1"
+  ],
+  "DishID": "65-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Buttery",
+  "Category": "Sauteed Vegetable"
+}

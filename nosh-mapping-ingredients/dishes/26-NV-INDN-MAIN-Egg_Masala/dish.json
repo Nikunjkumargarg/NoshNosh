@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 27,
+  "DishImage": "26-NV-INDN-MAIN/26-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "41 mins",
+    "2": "42 mins",
+    "3": "43 mins",
+    "4": "45 mins"
+  },
+  "averageRating": 4.3,
+  "LandscapeImage": "26-NV-INDN-MAIN/26-NV-INDN-MAIN-LND.webp",
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#26-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "26-NV-INDN-MAIN/26-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs"
+  ],
+  "CookTime": "41 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "148",
+    "134",
+    "170",
+    "186",
+    "122",
+    "130",
+    "211",
+    "102",
+    "119"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Onion",
+    "Garlic",
+    "Tomato",
+    "Eggs",
+    "Coriander leaves",
+    "Dry chili",
+    "Green cardamom",
+    "Bay leaf",
+    "Cinnamon"
+  ],
+  "TrayImage": "26-NV-INDN-MAIN/26-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Egg Masala",
+  "DishDescription": "Egg Masala is a popular Indian dish made with boiled eggs cooked in a flavorful and aromatic gravy.The masala (spice mix) for Egg Masala typically includes a blend of onions, tomatoes, ginger, garlic, and a variety of spices.",
+  "Recipes": [
+    "2-1",
+    "2-1",
+    "3-1",
+    "4-1",
+    "1-1"
+  ],
+  "DishID": "26-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "boiling"
+  ]
+}

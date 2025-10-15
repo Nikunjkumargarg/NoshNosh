@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1740396715",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "412-VT-INDN-MAIN/412-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "42 mins",
+    "2": "44 mins",
+    "3": "46 mins",
+    "4": "47 mins"
+  },
+  "IngredientsIdList": [
+    "152",
+    "122",
+    "137",
+    "134",
+    "138",
+    "249",
+    "154"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "412-VT-INDN-MAIN/412-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1740479303
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#412-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "412-VT-INDN-MAIN/412-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "46 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "152",
+    "122",
+    "137",
+    "134",
+    "138",
+    "249",
+    "154"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Green peas",
+    "Coriander leaves",
+    "Ginger",
+    "Garlic",
+    "Green chilli",
+    "Amchur powder",
+    "Potato"
+  ],
+  "TrayImage": "412-VT-INDN-MAIN/412-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Matar Ka Nimona",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "412-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "43-VT-INDN-MAIN/43-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "18 mins",
+    "2": "27 mins",
+    "3": "33 mins"
+  },
+  "IngredientsIdList": [
+    "154",
+    "128",
+    "137",
+    "134",
+    "138",
+    "192",
+    "170"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "43-VT-INDN-MAIN/43-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#43-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "154",
+    "128",
+    "137",
+    "134",
+    "138",
+    "192",
+    "170"
+  ],
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "43-VT-INDN-MAIN/43-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "33 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "128",
+    "137",
+    "134",
+    "138",
+    "192",
+    "170"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Potato",
+    "Curry leaves",
+    "Ginger",
+    "Garlic",
+    "Green chilli",
+    "Methi",
+    "Tomato"
+  ],
+  "TrayImage": "43-VT-INDN-MAIN/43-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Methi Aloo",
+  "DishDescription": "A flavorful and nutritious Indian dish made with fenugreek leaves (methi) and potatoes (aloo) cooked with aromatic spices",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "1-1"
+  ],
+  "DishID": "43-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Garlicky",
+  "Category": "Sauteed Vegetable"
+}

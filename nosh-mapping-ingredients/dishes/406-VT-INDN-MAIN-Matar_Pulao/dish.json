@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1740129458",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "406-VT-INDN-MAIN/406-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "55 mins",
+    "2": "57 mins",
+    "3": "67 mins",
+    "4": "70 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "138",
+    "152",
+    "136",
+    "101",
+    "119",
+    "218",
+    "102",
+    "211"
+  ],
+  "averageRating": 3.75,
+  "LandscapeImage": "406-VT-INDN-MAIN/406-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742802324
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#406-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "406-VT-INDN-MAIN/406-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "70 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "138",
+    "152",
+    "136",
+    "101",
+    "119",
+    "218",
+    "102",
+    "211"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Onion",
+    "Green chilli",
+    "Green peas",
+    "Ginger garlic paste",
+    "Basmati rice",
+    "Cinnamon",
+    "Star anise",
+    "Bay leaf",
+    "Green cardamom"
+  ],
+  "TrayImage": "406-VT-INDN-MAIN/406-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Matar Pulao",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "406-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Wholemeal"
+}

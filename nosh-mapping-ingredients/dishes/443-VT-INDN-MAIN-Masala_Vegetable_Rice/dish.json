@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1742553636",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "443-VT-INDN-MAIN/443-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "19 mins",
+    "2": "21 mins"
+  },
+  "IngredientsIdList": [
+    "136",
+    "108",
+    "152",
+    "103",
+    "412",
+    "128",
+    "138"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "443-VT-INDN-MAIN/443-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742553928
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#443-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "443-VT-INDN-MAIN/443-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "21 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "108",
+    "152",
+    "103",
+    "412",
+    "128",
+    "138"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Carrot",
+    "Green peas",
+    "Beans",
+    "Cooked rice",
+    "Curry leaves",
+    "Green chilli"
+  ],
+  "TrayImage": "443-VT-INDN-MAIN/443-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Masala Vegetable Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "443-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

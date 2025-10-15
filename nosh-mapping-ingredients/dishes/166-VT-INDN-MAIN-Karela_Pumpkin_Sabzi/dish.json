@@ -1,0 +1,62 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "166-VT-INDN-MAIN/166-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "26 mins",
+    "3": "27 mins",
+    "4": "29 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "166-VT-INDN-MAIN/166-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#166-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "166-VT-INDN-MAIN/166-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "14 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "375",
+    "138",
+    "156",
+    "166",
+    "130",
+    "333"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Bitter gourd ( small )",
+    "Green chilli",
+    "Pumpkin",
+    "Sugar",
+    "Dry chili",
+    "Kalonji (nigella seeds)"
+  ],
+  "TrayImage": "166-VT-INDN-MAIN/166-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Karela Pumpkin Sabzi",
+  "DishDescription": "A delicious and nutritious Indian vegetable dish that combines the unique bitter taste of karela (bitter gourd) with the subtle sweetness of pumpkin. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "166-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

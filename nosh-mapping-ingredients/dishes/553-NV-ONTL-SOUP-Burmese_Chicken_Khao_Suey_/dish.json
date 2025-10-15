@@ -1,0 +1,101 @@
+{
+  "CreatedOn": "1757070351",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "553-NV-ONTL-SOUP/553-NV-ONTL-SOUP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "28 mins",
+    "2": "31 mins",
+    "3": "40 mins",
+    "4": "52 mins"
+  },
+  "IngredientsIdList": [
+    "313",
+    "207",
+    "108",
+    "183",
+    "166",
+    "210",
+    "138",
+    "137",
+    "134",
+    "124",
+    "247",
+    "148"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "553-NV-ONTL-SOUP/553-NV-ONTL-SOUP-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1757140467
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#553-NV-ONTL-SOUP",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "553-NV-ONTL-SOUP/553-NV-ONTL-SOUP-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "313",
+    "207",
+    "108",
+    "183",
+    "166",
+    "210",
+    "138",
+    "137",
+    "134",
+    "124",
+    "247",
+    "148"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Soup",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Magic cube (chicken)",
+    "Chicken (thigh boneless)",
+    "Carrot",
+    "Broccoli",
+    "Sugar",
+    "Coconut milk",
+    "Green chilli",
+    "Ginger",
+    "Garlic",
+    "Coriander stems",
+    "Besan(gram flour)",
+    "Onion"
+  ],
+  "TrayImage": "553-NV-ONTL-SOUP/553-NV-ONTL-SOUP-TRY.webp",
+  "isPublished": true,
+  "DishName": "Burmese Chicken Khao Suey ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "553-NV-ONTL-SOUP",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer",
+  "PreparationTags": [
+    "Grinding"
+  ]
+}

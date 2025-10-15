@@ -1,0 +1,164 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "VP",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "274-EG-ONTL-APTR/274-EG-ONTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "5 mins",
+    "2": "5 mins",
+    "3": "5 mins",
+    "4": "5 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "274-EG-ONTL-APTR/274-EG-ONTL-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1728891019
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737628915
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1747998752
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1747998862
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1747999498
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748000389
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748421891
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748424867
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748520939
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748598714
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1749461733
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1749540440
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1751276148
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1751277690
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752584930
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756472900
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756826360
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756827071
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756976421
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756990059
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1757056038
+    }
+  ],
+  "MainIngredient": "Milk",
+  "Tag": "INFO",
+  "SK": "INFO#274-EG-ONTL-APTR",
+  "IngredientsIds": [
+    "287"
+  ],
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "274-EG-ONTL-APTR/274-EG-ONTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "5 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "287"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Appetizer",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Zuchinni"
+  ],
+  "TrayImage": "274-EG-ONTL-APTR/274-EG-ONTL-APTR-TRY.webp",
+  "isPublished": false,
+  "DishName": "VaRsHa_Test4",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "274-EG-ONTL-APTR",
+  "Flavor1": "Sour",
+  "Flavor2": "Savoury",
+  "Category": "Continental",
+  "PreparationTags": []
+}

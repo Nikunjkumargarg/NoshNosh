@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1742549372",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "440-EG-ONTL-MAIN/440-EG-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "13 mins"
+  },
+  "IngredientsIdList": [
+    "186",
+    "245",
+    "104",
+    "412",
+    "165",
+    "134",
+    "137"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "440-EG-ONTL-MAIN/440-EG-ONTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742550407
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#440-EG-ONTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "440-EG-ONTL-MAIN/440-EG-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs",
+    "Wheat",
+    "Soya"
+  ],
+  "CookTime": "13 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "186",
+    "245",
+    "104",
+    "412",
+    "165",
+    "134",
+    "137"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Eggs",
+    "Dark soya sauce",
+    "Black pepper",
+    "Cooked rice",
+    "Spring onion",
+    "Garlic",
+    "Ginger"
+  ],
+  "TrayImage": "440-EG-ONTL-MAIN/440-EG-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Egg Fried Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "440-EG-ONTL-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Garlicky",
+  "Category": "Wholemeal"
+}

@@ -1,0 +1,88 @@
+{
+  "CreatedOn": "1734515432",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "346-VT-INDN-MAIN/346-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "32 mins",
+    "2": "33 mins",
+    "3": "43 mins",
+    "4": "56 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "346-VT-INDN-MAIN/346-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1736512322
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#346-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "346-VT-INDN-MAIN/346-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "56 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "211",
+    "148",
+    "102",
+    "119",
+    "120",
+    "168",
+    "122",
+    "182",
+    "205",
+    "136",
+    "138",
+    "140",
+    "250",
+    "150"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Green cardamom",
+    "Onion",
+    "Bay leaf",
+    "Cinnamon",
+    "Cloves",
+    "Coriander seeds",
+    "Coriander leaves",
+    "Fresh curd",
+    "Spinach",
+    "Ginger garlic paste",
+    "Green chilli",
+    "Kasuri methi",
+    "Lemon juice",
+    "Paneer"
+  ],
+  "TrayImage": "346-VT-INDN-MAIN/346-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dhaniya Hari Mirch Paneer",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "346-VT-INDN-MAIN",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

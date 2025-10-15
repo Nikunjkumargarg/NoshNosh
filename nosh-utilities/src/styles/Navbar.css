@@ -1,0 +1,77 @@
+/* .navbar {
+    background-color: white; 
+    z-index: 1000;
+    width: 100%;
+    position: fixed; 
+    top: 0;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.version {
+    font-size: 17px;
+    font-weight: bold;
+    color: #ff5827;
+    margin-left: 10px;
+}
+
+.logoutButton {
+    font-size: 15px;
+    font-weight: bold;
+    margin-inline-end: 20px;
+} */
+
+
+.navbar {
+    /* background: linear-gradient(45deg, #ff5827, #f06595); */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    margin:  auto;    
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.logo-img {
+    width: 50px;
+    height: auto;
+}
+
+.calligraphy {
+    font-family: 'Great Vibes', 'sans-serif';
+    font-size: 50px;
+    font-weight: bold;
+    color: #000;
+    margin: 15px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+/* 
+.markButton {
+    background-color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.markButton:hover {
+    background-color: #f06595;
+    color: #fff;
+}
+
+.logoutButton i {
+    margin-right: 5px;
+} */

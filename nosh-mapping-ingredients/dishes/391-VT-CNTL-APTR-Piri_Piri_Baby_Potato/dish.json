@@ -1,0 +1,82 @@
+{
+  "CreatedOn": "1738759841",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "391-VT-CNTL-APTR/391-VT-CNTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "32 mins",
+    "2": "35 mins",
+    "3": "37 mins",
+    "4": "38 mins"
+  },
+  "IngredientsIdList": [
+    "392",
+    "134",
+    "319"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "391-VT-CNTL-APTR/391-VT-CNTL-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1739954160
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1748418528
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757047854
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#391-VT-CNTL-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "391-VT-CNTL-APTR/391-VT-CNTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "38 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "392",
+    "134",
+    "319"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Appetizer",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Baby potato",
+    "Garlic",
+    "Piri piri"
+  ],
+  "TrayImage": "391-VT-CNTL-APTR/391-VT-CNTL-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Piri Piri Baby Potato",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "391-VT-CNTL-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Garlicky",
+  "Category": "Appetizer",
+  "PreparationTags": []
+}

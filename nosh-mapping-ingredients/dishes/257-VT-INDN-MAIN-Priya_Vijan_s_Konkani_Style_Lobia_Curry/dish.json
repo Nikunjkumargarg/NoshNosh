@@ -1,0 +1,69 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "257-VT-INDN-MAIN/257-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "31 mins",
+    "2": "35 mins",
+    "3": "45 mins",
+    "4": "52 mins"
+  },
+  "averageRating": 0,
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#257-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "128",
+    "202",
+    "251",
+    "168",
+    "353",
+    "167",
+    "190",
+    "300"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Curry leaves",
+    "Hing",
+    "Yam",
+    "Coriander seeds",
+    "Dry byadagi chilli",
+    "Tamarind paste",
+    "Coconut grated",
+    "Black-eyed pea (lobia)"
+  ],
+  "TrayImage": "257-VT-INDN-MAIN/257-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Priya Vijan's Konkani Style Lobia Curry",
+  "DishDescription": "Also known as \"ghaati masala chanya\" in Konkani cuisine, is a delicious and aromatic dish made with black-eyed peas (lobia) cooked in a flavorful coconut-based gravy.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "257-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "grinding",
+    "soaking",
+    "pressure cooking"
+  ]
+}

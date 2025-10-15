@@ -1,0 +1,63 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "238-VT-INDN-MAIN/238-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "17 mins",
+    "2": "22 mins",
+    "3": "25 mins",
+    "4": "34 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "238-VT-INDN-MAIN/238-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#238-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "238-VT-INDN-MAIN/238-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "34 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "201",
+    "104",
+    "202",
+    "174",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Raw banana",
+    "Black pepper",
+    "Hing",
+    "Urad dal",
+    "Curry leaves"
+  ],
+  "TrayImage": "238-VT-INDN-MAIN/238-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Vazhakkai Poriyal",
+  "DishDescription": "A popular South Indian dish made with raw banana (vazhakai or plantain) as the main ingredient.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "238-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

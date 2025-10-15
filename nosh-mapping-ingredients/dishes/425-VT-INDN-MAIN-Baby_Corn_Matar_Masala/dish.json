@@ -1,0 +1,102 @@
+{
+  "CreatedOn": "1740924755",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "425-VT-INDN-MAIN/425-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "46 mins",
+    "2": "61 mins",
+    "3": "61 mins",
+    "4": "79 mins"
+  },
+  "IngredientsIdList": [
+    "119",
+    "170",
+    "109",
+    "124",
+    "152",
+    "259",
+    "148",
+    "102",
+    "211",
+    "138"
+  ],
+  "averageRating": 4.5,
+  "LandscapeImage": "425-VT-INDN-MAIN/425-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740989516
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740989589
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740990275
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#425-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "425-VT-INDN-MAIN/425-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts"
+  ],
+  "CookTime": "79 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "109",
+    "124",
+    "152",
+    "259",
+    "119",
+    "148",
+    "102",
+    "211",
+    "138"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Tomato",
+    "Cashews",
+    "Coriander stems",
+    "Green peas",
+    "Baby corn",
+    "Cinnamon",
+    "Onion",
+    "Bay leaf",
+    "Green cardamom",
+    "Green chilli"
+  ],
+  "TrayImage": "425-VT-INDN-MAIN/425-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Baby Corn Matar Masala",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "425-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

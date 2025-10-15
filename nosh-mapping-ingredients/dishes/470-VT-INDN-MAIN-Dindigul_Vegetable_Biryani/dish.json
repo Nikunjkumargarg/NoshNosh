@@ -1,0 +1,111 @@
+{
+  "CreatedOn": "1747138339",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "470-VT-INDN-MAIN/470-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "66 mins",
+    "2": "74 mins",
+    "3": "85 mins",
+    "4": "93 mins"
+  },
+  "IngredientsIdList": [
+    "138",
+    "136",
+    "170",
+    "144",
+    "122",
+    "108",
+    "103",
+    "152",
+    "194",
+    "250",
+    "182",
+    "294",
+    "135",
+    "102",
+    "148"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "470-VT-INDN-MAIN/470-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1747232834
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#470-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "04dfdcd7-7a0d-4e8f-88f0-d0a9840bc125"
+  ],
+  "PortraitImage": "470-VT-INDN-MAIN/470-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "93 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "138",
+    "136",
+    "170",
+    "144",
+    "122",
+    "108",
+    "103",
+    "152",
+    "194",
+    "250",
+    "182",
+    "423",
+    "294",
+    "135",
+    "102",
+    "148"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "Green chilli",
+    "Ginger garlic paste",
+    "Tomato",
+    "Mint leaves",
+    "Coriander leaves",
+    "Carrot",
+    "Beans",
+    "Green peas",
+    "Cauliflower",
+    "Lemon juice",
+    "Fresh curd",
+    "Dindigul biryani masala",
+    "Rice (sona masoori)",
+    "Ghee",
+    "Bay leaf",
+    "Onion"
+  ],
+  "TrayImage": "470-VT-INDN-MAIN/470-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dindigul Vegetable Biryani",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "470-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Wholemeal"
+}

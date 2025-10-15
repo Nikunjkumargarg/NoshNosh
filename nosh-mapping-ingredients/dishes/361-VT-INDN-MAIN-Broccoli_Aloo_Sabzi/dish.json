@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1736330902",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "361-VT-INDN-MAIN/361-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "44 mins",
+    "3": "46 mins",
+    "4": "52 mins"
+  },
+  "averageRating": 4.33,
+  "LandscapeImage": "361-VT-INDN-MAIN/361-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1737624903
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1737625047
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1737627826
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#361-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "183",
+    "333",
+    "154"
+  ],
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "361-VT-INDN-MAIN/361-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "38 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "183",
+    "333",
+    "154"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Broccoli",
+    "Kalonji (nigella seeds)",
+    "Potato"
+  ],
+  "TrayImage": "361-VT-INDN-MAIN/361-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Broccoli Aloo Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "361-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

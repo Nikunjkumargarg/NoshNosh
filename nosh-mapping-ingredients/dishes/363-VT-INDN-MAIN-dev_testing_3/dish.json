@@ -1,0 +1,67 @@
+{
+  "CreatedOn": "1736415686",
+  "Creator": "sanjog",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "363-VT-INDN-MAIN/363-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "252 mins",
+    "2": "22 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "363-VT-INDN-MAIN/363-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748240466
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748254546
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1757575770
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#363-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "363-VT-INDN-MAIN/363-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "lknlkn",
+  "Allergens": [],
+  "CookTime": "252 mins",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "331"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Apple"
+  ],
+  "TrayImage": "363-VT-INDN-MAIN/363-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "dev_testing_3",
+  "DishDescription": "lknlkn",
+  "Recipes": [
+    "2-1",
+    "1-1"
+  ],
+  "DishID": "363-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Spicy",
+  "Category": "Breakfast",
+  "PreparationTags": []
+}

@@ -1,0 +1,68 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 16,
+  "DishImage": "170-VT-INDN-DESS/170-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "37 mins",
+    "2": "39 mins",
+    "3": "39 mins",
+    "4": "40 mins"
+  },
+  "averageRating": 4,
+  "LandscapeImage": "170-VT-INDN-DESS/170-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#170-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "170-VT-INDN-DESS/170-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Wheat",
+    "Tree nuts"
+  ],
+  "CookTime": "40 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "200",
+    "109",
+    "256",
+    "166",
+    "211",
+    "135"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Atta",
+    "Cashews",
+    "Almonds",
+    "Sugar",
+    "Green cardamom",
+    "Ghee"
+  ],
+  "TrayImage": "170-VT-INDN-DESS/170-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Atta halwa",
+  "DishDescription": "A popular dessert across various regions of India and is often prepared during festivals, celebrations, and religious ceremonies.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "170-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Nutty",
+  "Category": "Dessert"
+}

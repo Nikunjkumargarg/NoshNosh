@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 5,
+  "DishImage": "187-VT-INDN-MAIN/187-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "20 mins",
+    "2": "25 mins",
+    "3": "31 mins",
+    "4": "33 mins"
+  },
+  "averageRating": 3.4,
+  "LandscapeImage": "187-VT-INDN-MAIN/187-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#187-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "b09923bc-56fd-409c-af0c-4830d40d60b8"
+  ],
+  "PortraitImage": "187-VT-INDN-MAIN/187-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "33 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "167",
+    "172",
+    "135",
+    "122",
+    "134",
+    "130",
+    "138",
+    "128",
+    "174",
+    "110"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Tomato",
+    "Tamarind paste",
+    "Toor daal",
+    "Ghee",
+    "Coriander leaves",
+    "Garlic",
+    "Dry chili",
+    "Green chilli",
+    "Curry leaves",
+    "Urad dal",
+    "Chana dal"
+  ],
+  "TrayImage": "187-VT-INDN-MAIN/187-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Andhra Tomato Pappu",
+  "DishDescription": "A traditional lentil-based dish from the cuisine of Andhra Pradesh, a southern state in India",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "187-VT-INDN-MAIN",
+  "Flavor1": "Sour",
+  "Flavor2": "Spicy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

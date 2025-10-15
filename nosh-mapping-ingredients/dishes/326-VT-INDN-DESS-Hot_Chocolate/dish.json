@@ -1,0 +1,61 @@
+{
+  "CreatedOn": "1732513987",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "326-VT-INDN-DESS/326-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "7 mins",
+    "2": "12 mins",
+    "3": "15 mins",
+    "4": "17 mins"
+  },
+  "averageRating": 3.75,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732515923
+    }
+  ],
+  "MainIngredient": "Chocolate",
+  "Tag": "INFO",
+  "SK": "INFO#326-VT-INDN-DESS",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "17 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "166",
+    "399",
+    "335"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Dessert",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Sugar",
+    "Cocoa powder ( unsweetened )",
+    "Dark chocolate"
+  ],
+  "TrayImage": "326-VT-INDN-DESS/326-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Hot Chocolate",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "326-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Dessert"
+}

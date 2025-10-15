@@ -1,0 +1,61 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "210-NV-ONTL-DESS/210-NV-ONTL-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "5 mins",
+    "2": "8 mins",
+    "3": "8 mins",
+    "4": "8 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "210-NV-ONTL-DESS/210-NV-ONTL-DESS-LND.webp",
+  "MainIngredient": "Coconut",
+  "Tag": "INFO",
+  "SK": "INFO#210-NV-ONTL-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "e49813da-ccc6-4e1e-9951-927bc6407d29"
+  ],
+  "PortraitImage": "210-NV-ONTL-DESS/210-NV-ONTL-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "8 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "351",
+    "360",
+    "270"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Gelatin",
+    "Tender coconut pulp",
+    "Jaggery"
+  ],
+  "TrayImage": "210-NV-ONTL-DESS/210-NV-ONTL-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Thai Coconut & Jaggery Pudding",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "210-NV-ONTL-DESS",
+  "Flavor1": "Creamy",
+  "Flavor2": "Sweet",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

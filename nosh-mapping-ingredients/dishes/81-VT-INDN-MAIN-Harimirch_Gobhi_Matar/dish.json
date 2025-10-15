@@ -1,0 +1,69 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 8,
+  "DishImage": "81-VT-INDN-MAIN/81-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "24 mins",
+    "2": "37 mins",
+    "3": "48 mins",
+    "4": "40 mins"
+  },
+  "averageRating": 4.25,
+  "LandscapeImage": "81-VT-INDN-MAIN/81-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#81-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "81-VT-INDN-MAIN/81-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "24 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "194",
+    "152",
+    "122",
+    "254",
+    "216",
+    "250",
+    "137",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Cauliflower",
+    "Green peas",
+    "Coriander leaves",
+    "Chat masala",
+    "Black peppercorn",
+    "Lemon juice",
+    "Ginger",
+    "Green chilli"
+  ],
+  "TrayImage": "81-VT-INDN-MAIN/81-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Harimirch Gobhi Matar",
+  "DishDescription": "A delicious North Indian dish made with cauliflower (gobhi), green peas (matar), and green chilies (harimirch), among other spices and ingredients",
+  "Recipes": [
+    "2-1",
+    "1-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "81-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

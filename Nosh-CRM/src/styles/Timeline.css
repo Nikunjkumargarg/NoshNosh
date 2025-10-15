@@ -1,0 +1,58 @@
+.linechart-container {
+    position: relative;
+    width: 100%;
+}
+
+.linechart { 
+    max-height: 200px;
+    margin: 0 100px;
+    /* padding: 100px; */
+}
+
+.button-tray {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.reset-zoom {
+    background-color: #ff5827;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 20px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.reset-zoom:hover {
+    transform: scale(1.05);
+}
+
+/* 
+.linechart-info-bar {
+    bottom: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 10px;
+    border-radius: 3px;
+    z-index: 1000;
+    width: 30%;
+}
+
+.linechart-info-bar button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.linechart-info-bar button:hover {
+    background-color: #0056b3;
+} */

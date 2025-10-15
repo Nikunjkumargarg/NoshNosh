@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1732269331",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "320-VT-INDN-MAIN/320-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "36 mins",
+    "2": "44 mins",
+    "3": "52 mins",
+    "4": "62 mins"
+  },
+  "averageRating": 0,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1732275805
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#320-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "62 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "128",
+    "151",
+    "248",
+    "261",
+    "387",
+    "257",
+    "134",
+    "137",
+    "394",
+    "270",
+    "122",
+    "209"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Onion",
+    "Curry leaves",
+    "Peanuts",
+    "White sesame",
+    "Poppy seeds",
+    "Dry coconut",
+    "Methi seeds",
+    "Garlic",
+    "Ginger",
+    "Bajji chilli",
+    "Jaggery",
+    "Coriander leaves",
+    "Tamarind"
+  ],
+  "TrayImage": "320-VT-INDN-MAIN/320-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Priya Vijan's Mirchi ka Salan",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "320-VT-INDN-MAIN",
+  "Flavor1": "Nutty",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

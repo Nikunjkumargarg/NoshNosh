@@ -1,0 +1,144 @@
+{
+  "CreatedOn": "1733312593",
+  "Creator": "VP",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "338-NV-CNTL-SAUC/338-NV-CNTL-SAUC-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "30 mins",
+    "2": "30 mins",
+    "3": "30 mins",
+    "4": "30 mins"
+  },
+  "IngredientsIdList": [
+    "259",
+    "220",
+    "323",
+    "234",
+    "301"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "338-NV-CNTL-SAUC/338-NV-CNTL-SAUC-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1733313669
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1733314595
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737629098
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1740564416
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1741849831
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1741852085
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1747827322
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1747828438
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1749465732
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1749721643
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1749721674
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1749731177
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1751459111
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1754917924
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1754918027
+    }
+  ],
+  "MainIngredient": "Milk",
+  "Tag": "INFO",
+  "SK": "INFO#338-NV-CNTL-SAUC",
+  "IngredientsIds": [
+    "162"
+  ],
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "1b3afe92-432d-4122-b9fb-90568ed74d4d"
+  ],
+  "PortraitImage": "338-NV-CNTL-SAUC/338-NV-CNTL-SAUC-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "30 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "259",
+    "220"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Sauces",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Baby corn",
+    "Regular milk"
+  ],
+  "TrayImage": "338-NV-CNTL-SAUC/338-NV-CNTL-SAUC-TRY.webp",
+  "isPublished": false,
+  "DishName": "Varsha_Test8",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "4-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "338-NV-CNTL-SAUC",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Garlicky",
+  "Category": "Appetizer"
+}

@@ -1,0 +1,61 @@
+.image-block {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.image-container {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.prep-style-select, input[type="file"], .selected-image {
+    margin-bottom: 10px;
+}
+
+.prep-style-select {
+    width: 100%;
+    height: 35px;
+    border-radius: 5px; 
+    padding: 5px;
+}
+
+.selected-image {
+    width: auto; /* Allow image to adjust its width */
+    max-height: 50%; /* Maximum height for the image */
+}
+
+.selected-image img {
+    display: block;
+    margin: 0 auto; /* Center the image horizontally */
+    max-width: 50%; /* Prevent image from overflowing */
+    max-height: 50%; /* Prevent image from overflowing */
+    object-fit: contain; /* Maintain aspect ratio and fit inside container */
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.button-container button {
+    margin-right: 10px;
+}
+
+.button-container button {
+    margin-right: 10px;
+    padding: 4px 16px;
+    border: 2px solid #ff5827; 
+    border-radius: 5px;
+    background-color: #ff5827;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.button-container button:hover {
+    transform: scale(1.05);
+}

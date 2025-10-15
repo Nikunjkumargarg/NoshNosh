@@ -1,0 +1,73 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "185-VT-CNTL-DESS/185-VT-CNTL-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "4 mins",
+    "2": "5 mins",
+    "3": "6 mins",
+    "4": "7 mins"
+  },
+  "averageRating": 4.33,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1745392118
+    },
+    {
+      "action": "Published",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1746770876
+    }
+  ],
+  "MainIngredient": "Chocolate",
+  "Tag": "INFO",
+  "SK": "INFO#185-VT-CNTL-DESS",
+  "Consistency": "Whole-meal",
+  "DishTrivia": "Fudge, in general, is believed to have originated in the United States during the late 19th century.",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "7 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "336",
+    "342",
+    "105",
+    "344",
+    "341"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Dessert",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Condensed milk",
+    "White chocolate",
+    "Butter",
+    "Orange zest",
+    "Pistachio"
+  ],
+  "TrayImage": "185-VT-CNTL-DESS/185-VT-CNTL-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "White Chocolate Orange Pistachio Fudge",
+  "DishDescription": "A delightful treat that combines the creamy sweetness of white chocolate with the nutty flavor of pistachios.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "185-VT-CNTL-DESS",
+  "Flavor1": "Creamy",
+  "Flavor2": "Nutty",
+  "Category": "Dessert"
+}

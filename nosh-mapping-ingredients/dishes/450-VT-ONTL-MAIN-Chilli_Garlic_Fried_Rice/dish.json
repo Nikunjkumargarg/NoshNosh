@@ -1,0 +1,71 @@
+{
+  "CreatedOn": "1742800809",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "450-VT-ONTL-MAIN/450-VT-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "13 mins"
+  },
+  "IngredientsIdList": [
+    "412",
+    "165",
+    "114",
+    "134",
+    "137"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "450-VT-ONTL-MAIN/450-VT-ONTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742801968
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#450-VT-ONTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "450-VT-ONTL-MAIN/450-VT-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "13 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "412",
+    "165",
+    "114",
+    "134",
+    "137"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Cooked rice",
+    "Spring onion",
+    "Chili flakes",
+    "Garlic",
+    "Ginger"
+  ],
+  "TrayImage": "450-VT-ONTL-MAIN/450-VT-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chilli Garlic Fried Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "450-VT-ONTL-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Garlicky",
+  "Category": "Wholemeal"
+}

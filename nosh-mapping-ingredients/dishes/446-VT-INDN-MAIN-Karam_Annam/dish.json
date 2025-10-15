@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1742560609",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "446-VT-INDN-MAIN/446-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "15 mins"
+  },
+  "IngredientsIdList": [
+    "136",
+    "148",
+    "138",
+    "298",
+    "412",
+    "128",
+    "151"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "446-VT-INDN-MAIN/446-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742561313
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#446-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "446-VT-INDN-MAIN/446-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "15 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "148",
+    "138",
+    "298",
+    "412",
+    "128",
+    "151"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669644",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Onion",
+    "Green chilli",
+    "Sambar masala",
+    "Cooked rice",
+    "Curry leaves",
+    "Peanuts"
+  ],
+  "TrayImage": "446-VT-INDN-MAIN/446-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Karam Annam",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "446-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

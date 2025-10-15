@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1739193766",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "395-VT-INDN-MAIN/395-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "46 mins",
+    "2": "46 mins",
+    "3": "67 mins",
+    "4": "68 mins"
+  },
+  "IngredientsIdList": [
+    "392",
+    "148",
+    "119",
+    "136",
+    "211",
+    "102",
+    "170",
+    "109",
+    "182"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "395-VT-INDN-MAIN/395-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#395-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "395-VT-INDN-MAIN/395-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "46 mins",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "392",
+    "148",
+    "119",
+    "136",
+    "211",
+    "102",
+    "170",
+    "109",
+    "182"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "Baby potato",
+    "Onion",
+    "Cinnamon",
+    "Ginger garlic paste",
+    "Green cardamom",
+    "Bay leaf",
+    "Tomato",
+    "Cashews",
+    "Fresh curd"
+  ],
+  "TrayImage": "395-VT-INDN-MAIN/395-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Dum Aloo",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "395-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg"
+}

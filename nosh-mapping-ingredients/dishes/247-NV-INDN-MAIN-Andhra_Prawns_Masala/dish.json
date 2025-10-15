@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "247-NV-INDN-MAIN/247-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "17 mins",
+    "2": "39 mins",
+    "3": "45 mins",
+    "4": "48 mins"
+  },
+  "averageRating": 5,
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740056384
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1746770932
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1753952558
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#247-NV-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishTrivia": "",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "48 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "128",
+    "130",
+    "148",
+    "170",
+    "155",
+    "190"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Curry leaves",
+    "Dry chili",
+    "Onion",
+    "Tomato",
+    "Prawns",
+    "Coconut grated"
+  ],
+  "TrayImage": "247-NV-INDN-MAIN/247-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Andhra Prawns Masala",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "247-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Non-Veg"
+}

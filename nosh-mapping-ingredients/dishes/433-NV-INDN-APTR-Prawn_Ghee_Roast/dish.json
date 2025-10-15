@@ -1,0 +1,101 @@
+{
+  "CreatedOn": "1742276736",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "433-NV-INDN-APTR/433-NV-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "13 mins",
+    "2": "14 mins",
+    "3": "13 mins",
+    "4": "16 mins"
+  },
+  "IngredientsIdList": [
+    "155",
+    "162",
+    "173",
+    "209",
+    "135",
+    "128",
+    "353",
+    "216",
+    "127",
+    "168",
+    "109",
+    "137",
+    "134"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "433-NV-INDN-APTR/433-NV-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742295554
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#433-NV-INDN-APTR",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "433-NV-INDN-APTR/433-NV-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "13 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "155",
+    "162",
+    "173",
+    "209",
+    "135",
+    "128",
+    "353",
+    "216",
+    "127",
+    "168",
+    "109",
+    "137",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Prawns",
+    "Salt",
+    "Turmeric",
+    "Tamarind",
+    "Ghee",
+    "Curry leaves",
+    "Dry byadagi chilli",
+    "Black peppercorn",
+    "Cumin",
+    "Coriander seeds",
+    "Cashews",
+    "Ginger",
+    "Garlic"
+  ],
+  "TrayImage": "433-NV-INDN-APTR/433-NV-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Prawn Ghee Roast",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "433-NV-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer"
+}

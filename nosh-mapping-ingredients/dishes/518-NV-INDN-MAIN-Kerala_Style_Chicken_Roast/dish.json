@@ -1,0 +1,95 @@
+{
+  "CreatedOn": "1753961848",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "518-NV-INDN-MAIN/518-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "31 mins",
+    "2": "35 mins",
+    "3": "39 mins",
+    "4": "42 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "112",
+    "136",
+    "162",
+    "104",
+    "122",
+    "144",
+    "128",
+    "148",
+    "131",
+    "138"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "518-NV-INDN-MAIN/518-NV-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1754042897
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#518-NV-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "518-NV-INDN-MAIN/518-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "42 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "170",
+    "112",
+    "136",
+    "162",
+    "104",
+    "122",
+    "144",
+    "128",
+    "148",
+    "131",
+    "138"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Tomato",
+    "Chicken (curry cut)",
+    "Ginger garlic paste",
+    "Salt",
+    "Black pepper",
+    "Coriander leaves",
+    "Mint leaves",
+    "Curry leaves",
+    "Onion",
+    "Fennel seeds",
+    "Green chilli"
+  ],
+  "TrayImage": "518-NV-INDN-MAIN/518-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kerala Style Chicken Roast",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "518-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Non-Veg"
+}

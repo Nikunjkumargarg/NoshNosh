@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1733051539",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "334-NV-INDN-MAIN/334-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "24 mins",
+    "2": "30 mins",
+    "3": "41 mins",
+    "4": "46 mins"
+  },
+  "averageRating": 0,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1733123732
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#334-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "46 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "148",
+    "128",
+    "170",
+    "134",
+    "137",
+    "122",
+    "190",
+    "400",
+    "155",
+    "173",
+    "162",
+    "250",
+    "387"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669643",
+  "Ingredients": [
+    "Onion",
+    "Curry leaves",
+    "Tomato",
+    "Garlic",
+    "Ginger",
+    "Coriander leaves",
+    "Coconut grated",
+    "Malvani masala",
+    "Prawns",
+    "Turmeric",
+    "Salt",
+    "Lemon juice",
+    "Dry coconut"
+  ],
+  "TrayImage": "334-NV-INDN-MAIN/334-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kolambi Masala",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "334-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "marination",
+    "grinding"
+  ]
+}

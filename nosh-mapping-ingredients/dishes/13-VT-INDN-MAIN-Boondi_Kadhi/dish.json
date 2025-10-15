@@ -1,0 +1,78 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 10,
+  "DishImage": "13-VT-INDN-MAIN/13-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "15 mins",
+    "3": "17 mins",
+    "4": "18 mins"
+  },
+  "averageRating": 4.8,
+  "LandscapeImage": "13-VT-INDN-MAIN/13-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1749706145
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#13-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "13-VT-INDN-MAIN/13-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "18 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "182",
+    "247",
+    "122",
+    "242",
+    "137",
+    "134",
+    "128",
+    "130"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669660",
+  "Ingredients": [
+    "Fresh curd",
+    "Besan/gram flour",
+    "Coriander leaves",
+    "Unsalted boondi",
+    "Ginger",
+    "Garlic",
+    "Curry leaves",
+    "Dry chili"
+  ],
+  "TrayImage": "13-VT-INDN-MAIN/13-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Boondi Kadhi",
+  "DishDescription": "Boondi kadhi is a traditional North Indian dish consisting of fried chickpea flour(besan) dumplings(boondi) cooked in a savory yogurt-based gravy(kadhi). ",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "1-1",
+    "4-1"
+  ],
+  "DishID": "13-VT-INDN-MAIN",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

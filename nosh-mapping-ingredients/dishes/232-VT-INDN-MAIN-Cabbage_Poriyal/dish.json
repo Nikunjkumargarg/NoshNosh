@@ -1,0 +1,67 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 9,
+  "DishImage": "232-VT-INDN-MAIN/232-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "18 mins",
+    "2": "26 mins",
+    "3": "31 mins"
+  },
+  "averageRating": 4.22,
+  "LandscapeImage": "232-VT-INDN-MAIN/232-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#232-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "232-VT-INDN-MAIN/232-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "189",
+    "190",
+    "122",
+    "110",
+    "174",
+    "128",
+    "138",
+    "164"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Cabbage",
+    "Coconut grated",
+    "Coriander leaves",
+    "Chana dal",
+    "Urad dal",
+    "Curry leaves",
+    "Green chilli",
+    "Shallots"
+  ],
+  "TrayImage": "232-VT-INDN-MAIN/232-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Cabbage Poriyal",
+  "DishDescription": "A classic South Indian dish made with cabbage, tempered with spices, and garnished with grated coconut.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "232-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

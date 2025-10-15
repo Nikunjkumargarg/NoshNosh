@@ -1,0 +1,67 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 6,
+  "DishImage": "57-NV-INDN-MAIN/57-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "23 mins",
+    "3": "26 mins",
+    "4": "27 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "57-NV-INDN-MAIN/57-NV-INDN-MAIN-LND.webp",
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#57-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "57-NV-INDN-MAIN/57-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "27 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "207",
+    "106",
+    "214",
+    "213",
+    "121",
+    "100",
+    "284"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Chicken (thigh boneless)",
+    "Capsicum",
+    "Red bellpepper",
+    "Yellow bellpepper",
+    "Coconut milk powder",
+    "Basil",
+    "Thai red curry paste"
+  ],
+  "TrayImage": "57-NV-INDN-MAIN/57-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Thai Red Chicken Curry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "57-NV-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Non-Veg"
+}

@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1739943407",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "399-VT-INDN-MAIN/399-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "13 mins",
+    "2": "16 mins",
+    "3": "17 mins",
+    "4": "18 mins"
+  },
+  "IngredientsIdList": [
+    "157",
+    "182",
+    "391",
+    "257",
+    "388",
+    "202",
+    "120",
+    "119",
+    "211"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "399-VT-INDN-MAIN/399-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739949455
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#399-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "399-VT-INDN-MAIN/399-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "18 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "157",
+    "182",
+    "391",
+    "257",
+    "388",
+    "202",
+    "120",
+    "119",
+    "211"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Rajma",
+    "Fresh curd",
+    "Rice flour",
+    "Methi seeds",
+    "Fennel powder",
+    "Hing",
+    "Cloves",
+    "Cinnamon",
+    "Green cardamom"
+  ],
+  "TrayImage": "399-VT-INDN-MAIN/399-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Rajma Madra",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "399-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg"
+}

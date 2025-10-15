@@ -1,0 +1,90 @@
+{
+  "CreatedOn": "1736422349",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 22,
+  "DishImage": "365-VT-INDN-MAIN/365-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "29 mins",
+    "2": "30 mins",
+    "3": "31 mins",
+    "4": "32 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "109",
+    "150",
+    "122",
+    "140",
+    "126",
+    "138",
+    "136"
+  ],
+  "averageRating": 4.86,
+  "LandscapeImage": "365-VT-INDN-MAIN/365-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737113868
+    },
+    {
+      "action": "Published",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1742386723
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#365-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "365-VT-INDN-MAIN/365-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "32 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "109",
+    "150",
+    "122",
+    "140",
+    "126",
+    "138",
+    "136"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669662",
+  "Ingredients": [
+    "Tomato",
+    "Cashews",
+    "Paneer",
+    "Coriander leaves",
+    "Kasuri methi",
+    "Fresh cream",
+    "Green chilli",
+    "Ginger garlic paste"
+  ],
+  "TrayImage": "365-VT-INDN-MAIN/365-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Shahi Paneer",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "365-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg",
+  "PreparationTags": []
+}

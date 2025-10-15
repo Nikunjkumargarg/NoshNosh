@@ -1,0 +1,71 @@
+{
+  "CreatedOn": "1729233540",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "294-VT-INDN-MAIN/294-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "49 mins",
+    "2": "56 mins",
+    "3": "74 mins",
+    "4": "92 mins"
+  },
+  "averageRating": 0,
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1729671999
+    }
+  ],
+  "MainIngredient": "Leafy",
+  "Tag": "INFO",
+  "SK": "INFO#294-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "92 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "130",
+    "148",
+    "134",
+    "378",
+    "170",
+    "136",
+    "138",
+    "150"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Dry chili",
+    "Onion",
+    "Garlic",
+    "Gongura",
+    "Tomato",
+    "Ginger garlic paste",
+    "Green chilli",
+    "Paneer"
+  ],
+  "TrayImage": "294-VT-INDN-MAIN/294-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kenny's Gongura Paneer",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "294-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Sour",
+  "Category": "Curries Veg"
+}

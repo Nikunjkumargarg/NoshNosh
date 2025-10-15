@@ -1,0 +1,82 @@
+{
+  "CreatedOn": "1736937937",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "370-VT-INDN-APTR/370-VT-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "15 mins",
+    "3": "15 mins",
+    "4": "16 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "370-VT-INDN-APTR/370-VT-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1738820185
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#370-VT-INDN-APTR",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "370-VT-INDN-APTR/370-VT-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "16 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "106",
+    "104",
+    "182",
+    "250",
+    "125",
+    "150",
+    "122",
+    "138",
+    "137",
+    "134",
+    "128"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Onion",
+    "Capsicum",
+    "Black pepper",
+    "Fresh curd",
+    "Lemon juice",
+    "Corn flour",
+    "Paneer",
+    "Coriander leaves",
+    "Green chilli",
+    "Ginger",
+    "Garlic",
+    "Curry leaves"
+  ],
+  "TrayImage": "370-VT-INDN-APTR/370-VT-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Lemon Paneer",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "370-VT-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Sour",
+  "Category": "Appetizer"
+}

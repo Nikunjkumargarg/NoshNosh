@@ -1,0 +1,101 @@
+{
+  "CreatedOn": "1739168374",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "392-VT-INDN-APTR/392-VT-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "9 mins",
+    "2": "10 mins",
+    "3": "13 mins",
+    "4": "13 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "106",
+    "126",
+    "111",
+    "140",
+    "211",
+    "138",
+    "109",
+    "150",
+    "136"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "392-VT-INDN-APTR/392-VT-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739863916
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739863997
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739864264
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#392-VT-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "392-VT-INDN-APTR/392-VT-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "13 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "148",
+    "106",
+    "126",
+    "111",
+    "140",
+    "211",
+    "138",
+    "109",
+    "150"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757674291",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Onion",
+    "Capsicum",
+    "Fresh cream",
+    "Processed cheese",
+    "Kasuri methi",
+    "Green cardamom",
+    "Green chilli",
+    "Cashews",
+    "Paneer"
+  ],
+  "TrayImage": "392-VT-INDN-APTR/392-VT-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Malai Paneer Tikka",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "392-VT-INDN-APTR",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer",
+  "PreparationTags": []
+}

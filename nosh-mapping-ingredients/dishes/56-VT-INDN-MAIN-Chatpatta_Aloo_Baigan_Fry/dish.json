@@ -1,0 +1,65 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 31,
+  "DishImage": "56-VT-INDN-MAIN/56-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "13 mins",
+    "2": "19 mins",
+    "3": "24 mins",
+    "4": "33 mins"
+  },
+  "averageRating": 4.23,
+  "LandscapeImage": "56-VT-INDN-MAIN/56-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#56-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "56-VT-INDN-MAIN/56-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "24 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "203",
+    "254",
+    "122",
+    "249",
+    "250",
+    "154"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "Brinjal",
+    "Chat masala",
+    "Coriander leaves",
+    "Amchur powder",
+    "Lemon juice",
+    "Potato"
+  ],
+  "TrayImage": "56-VT-INDN-MAIN/56-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chatpatta Aloo Baigan Fry",
+  "DishDescription": "The dish is called \"chatpatta\" due to the tangy and spicy flavor profile achieved by the combination of spices used in the recipe. It's a favorite among Indian food enthusiasts for its delightful taste and simplicity in preparation.\n\n\n",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "56-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

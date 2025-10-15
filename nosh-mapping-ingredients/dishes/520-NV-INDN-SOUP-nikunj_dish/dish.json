@@ -1,0 +1,46 @@
+{
+  "CreatedOn": "1755170796",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "520-NV-INDN-SOUP/520-NV-INDN-SOUP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "20 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#520-NV-INDN-SOUP",
+  "Consistency": "Gravy",
+  "PortraitImage": null,
+  "DishTrivia": "aaaaaaaaaaaaaa",
+  "Allergens": [],
+  "CookTime": "20 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": false,
+  "Course": "Soup",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "520-NV-INDN-SOUP/520-NV-INDN-SOUP-TRY.webp",
+  "isPublished": false,
+  "DishName": "nikunj dish",
+  "DishDescription": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "520-NV-INDN-SOUP",
+  "Flavor1": "Sweet",
+  "Flavor2": "Garlicky",
+  "Category": "Appetizer"
+}

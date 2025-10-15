@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1752212355",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "495-VT-INDN-DESS/495-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "21 mins",
+    "2": "22 mins",
+    "3": "24 mins",
+    "4": "27 mins"
+  },
+  "IngredientsIdList": [
+    "175",
+    "109",
+    "159",
+    "337",
+    "166",
+    "135",
+    "120"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "495-VT-INDN-DESS/495-VT-INDN-DESS-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1752229034
+    }
+  ],
+  "MainIngredient": "Ghee-based",
+  "Tag": "INFO",
+  "SK": "INFO#495-VT-INDN-DESS",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "495-VT-INDN-DESS/495-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Wheat",
+    "Tree nuts"
+  ],
+  "CookTime": "21 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "175",
+    "109",
+    "159",
+    "337",
+    "166",
+    "135",
+    "120"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Vermicelli",
+    "Cashews",
+    "Raisins",
+    "Cardamom powder",
+    "Sugar",
+    "Ghee",
+    "Cloves"
+  ],
+  "TrayImage": "495-VT-INDN-DESS/495-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Semiya Kesari",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "495-VT-INDN-DESS",
+  "Flavor1": "Nutty",
+  "Flavor2": "Sweet",
+  "Category": "Dessert"
+}

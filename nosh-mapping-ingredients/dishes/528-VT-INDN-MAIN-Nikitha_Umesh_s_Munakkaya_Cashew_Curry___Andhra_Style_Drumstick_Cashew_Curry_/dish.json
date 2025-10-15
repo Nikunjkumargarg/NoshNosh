@@ -1,0 +1,65 @@
+{
+  "CreatedOn": "1755286510",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "528-VT-INDN-MAIN/528-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "42 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#528-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts"
+  ],
+  "CookTime": "42 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "138",
+    "128",
+    "148",
+    "170",
+    "136",
+    "129",
+    "109",
+    "122"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Green chilli",
+    "Curry leaves",
+    "Onion",
+    "Tomato",
+    "Ginger garlic paste",
+    "Drumstick",
+    "Cashews",
+    "Coriander leaves"
+  ],
+  "TrayImage": "528-VT-INDN-MAIN/528-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Nikitha Umesh's Munakkaya Cashew Curry ( Andhra Style Drumstick Cashew Curry)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "528-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "Grinding"
+  ]
+}

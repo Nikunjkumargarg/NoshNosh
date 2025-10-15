@@ -1,0 +1,82 @@
+{
+  "CreatedOn": "1757052341",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "551-NV-CNTL-MAIN/551-NV-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "4": "15 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "551-NV-CNTL-MAIN/551-NV-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1757140416
+    },
+    {
+      "action": "Unpublished",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1757140453
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#551-NV-CNTL-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "551-NV-CNTL-MAIN/551-NV-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "15 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "313",
+    "149",
+    "332",
+    "104",
+    "444",
+    "100",
+    "365",
+    "126",
+    "134"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669643",
+  "Ingredients": [
+    "Magic cube (chicken)",
+    "Oregano",
+    "Chicken (breast boneless)",
+    "Black pepper",
+    "Sun dried tomato",
+    "Basil",
+    "Parmesan cheese",
+    "Fresh cream",
+    "Garlic"
+  ],
+  "TrayImage": "551-NV-CNTL-MAIN/551-NV-CNTL-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Italian Chicken",
+  "DishDescription": "",
+  "Recipes": [
+    "4-1"
+  ],
+  "DishID": "551-NV-CNTL-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Continental",
+  "PreparationTags": [
+    "Grating"
+  ]
+}

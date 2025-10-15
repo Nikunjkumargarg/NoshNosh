@@ -1,0 +1,194 @@
+.scripts-page {
+    background: #dae6f2;
+    height: 100vh;
+    width: 100%;
+    overflow: auto;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.content {
+    margin-left: 250px;
+    width: calc(100% - 200px);
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.container {
+    position: relative;
+    flex: 1;
+}
+
+.assets {
+    position: relative;
+    padding-top: 30px;
+}
+
+.scripts-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-left: 30px;
+}
+
+.script-name {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.script-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    height: 200px;
+    width: 200px;
+}
+
+.script-box:hover {
+    background-color: #f0f0f0;
+    scale: 1.05;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.disabled {
+    background-color: #f0f0f0;
+    cursor: not-allowed;
+}
+
+.disabled .script-name {
+    cursor: not-allowed;
+    font-style: italic;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.modal-content input {
+    margin-bottom: 10px;
+    padding: 8px;
+    width: 70%;
+    border-radius: 8px;
+}
+
+.modal-button {
+    margin: 5px;
+    padding: 8px 16px;
+    background-color: #a3c1e3;
+    color: #000000 !important;
+    border-color: #7baedc !important;
+    border-radius: 8px;
+}
+
+.modal-button:hover {
+    background-color: #7baedc;
+    color: #000000 !important;
+    border-color: #7baedc !important;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+
+.info-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group label {
+    font-weight: bold;
+    min-width: 150px;
+}
+
+.form-group input[type="text"] {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.form-group input[type="checkbox"] {
+    transform: scale(1.2);
+}
+
+.toggle-buttons {
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    margin: 0 auto;
+    border-radius: 20px;
+    border: 5px solid #a3c1e3;
+    background-color: #a3c1e3;
+    margin-bottom: 10px;
+}
+
+.toggle-button {
+    border: none;
+    background-color: #a3c1e3;
+    padding: 10px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.toggle-button.active {
+    background-color: #ffffff;
+    color: #000000 !important;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.input-field {
+    padding: 10px;
+    width: 50%;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.submit-button {
+    background-color: #a3c1e3;
+    color: #000000 !important;
+    border: none;
+    transition: all 0.3s ease;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.submit-button:hover {
+    cursor: pointer;
+    scale: 1.05;
+    transition: all 0.3s ease;
+}

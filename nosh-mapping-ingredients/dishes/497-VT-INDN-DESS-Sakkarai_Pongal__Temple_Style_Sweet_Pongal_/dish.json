@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1752568933",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "497-VT-INDN-DESS/497-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "60 mins",
+    "2": "65 mins",
+    "3": "66 mins",
+    "4": "66 mins"
+  },
+  "IngredientsIdList": [
+    "217",
+    "161",
+    "270",
+    "337",
+    "135",
+    "109",
+    "159"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "497-VT-INDN-DESS/497-VT-INDN-DESS-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1752841048
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#497-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "497-VT-INDN-DESS/497-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "66 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "217",
+    "161",
+    "270",
+    "337",
+    "135",
+    "109",
+    "159"
+  ],
+  "PrepTime": "20 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Moong dal",
+    "Rice",
+    "Jaggery",
+    "Cardamom powder",
+    "Ghee",
+    "Cashews",
+    "Raisins"
+  ],
+  "TrayImage": "497-VT-INDN-DESS/497-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Sakkarai Pongal (Temple Style Sweet Pongal)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "497-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Dessert"
+}

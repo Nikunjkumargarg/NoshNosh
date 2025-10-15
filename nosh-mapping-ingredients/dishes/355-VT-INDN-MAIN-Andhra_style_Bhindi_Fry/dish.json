@@ -1,0 +1,64 @@
+{
+  "CreatedOn": "1735034245",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "355-VT-INDN-MAIN/355-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "41 mins",
+    "3": "53 mins"
+  },
+  "averageRating": 3.75,
+  "LandscapeImage": "355-VT-INDN-MAIN/355-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1741945161
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#355-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "355-VT-INDN-MAIN/355-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "53 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "263",
+    "151",
+    "104",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Okra/lady finger",
+    "Peanuts",
+    "Black pepper",
+    "Curry leaves"
+  ],
+  "TrayImage": "355-VT-INDN-MAIN/355-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Andhra style Bhindi Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "355-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Nutty",
+  "Category": "Sauteed Vegetable"
+}

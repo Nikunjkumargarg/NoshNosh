@@ -1,0 +1,50 @@
+{
+  "CreatedOn": "1752824470",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "505-VT-INDN-DESS/505-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "8 min"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#505-VT-INDN-DESS",
+  "Consistency": "Dry",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "8 min",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "270",
+    "337",
+    "219"
+  ],
+  "PrepTime": "40",
+  "IngredientDependent": false,
+  "Course": "Dessert",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Jaggery",
+    "Cardamom powder",
+    "Nutmeg"
+  ],
+  "TrayImage": "505-VT-INDN-DESS/505-VT-INDN-DESS-TRY.webp",
+  "isPublished": false,
+  "DishName": "Puran Poli Filling",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "505-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Savoury",
+  "Category": "Dessert"
+}

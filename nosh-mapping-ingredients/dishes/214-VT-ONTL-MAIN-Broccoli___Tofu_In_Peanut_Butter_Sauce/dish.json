@@ -1,0 +1,76 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 10,
+  "DishImage": "214-VT-ONTL-MAIN/214-VT-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins",
+    "2": "18 mins",
+    "3": "19 mins",
+    "4": "20 mins"
+  },
+  "averageRating": 4.8,
+  "LandscapeImage": "214-VT-ONTL-MAIN/214-VT-ONTL-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#214-VT-ONTL-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "214-VT-ONTL-MAIN/214-VT-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "20 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "183",
+    "106",
+    "291",
+    "122",
+    "245",
+    "248",
+    "166",
+    "357",
+    "138",
+    "134",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Broccoli",
+    "Capsicum",
+    "Tofu",
+    "Coriander leaves",
+    "Dark soya sauce",
+    "White sesame",
+    "Sugar",
+    "Peanut butter",
+    "Green chilli",
+    "Garlic",
+    "Onion"
+  ],
+  "TrayImage": "214-VT-ONTL-MAIN/214-VT-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Broccoli & Tofu In Peanut Butter Sauce",
+  "DishDescription": "A delightful and nutritious dish that combines the goodness of vegetables, protein-rich tofu, and the rich flavors of peanut butter sauce. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "214-VT-ONTL-MAIN",
+  "Flavor1": "Buttery",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

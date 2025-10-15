@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1756442212",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "541-VT-INDN-MAIN/541-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "71 mins",
+    "2": "73 mins",
+    "3": "75 mins",
+    "4": "75 mins"
+  },
+  "IngredientsIdList": [
+    "202",
+    "138",
+    "217",
+    "135",
+    "122",
+    "134",
+    "130"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "541-VT-INDN-MAIN/541-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#541-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "541-VT-INDN-MAIN/541-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "71 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "202",
+    "138",
+    "217",
+    "135",
+    "122",
+    "134",
+    "130"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Hing",
+    "Green chilli",
+    "Moong dal",
+    "Ghee",
+    "Coriander leaves",
+    "Garlic",
+    "Dry chili"
+  ],
+  "TrayImage": "541-VT-INDN-MAIN/541-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Garlic Moong Dal Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "541-VT-INDN-MAIN",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "Soaking"
+  ]
+}

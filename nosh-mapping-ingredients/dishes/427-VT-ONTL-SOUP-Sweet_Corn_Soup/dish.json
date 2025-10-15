@@ -1,0 +1,90 @@
+{
+  "CreatedOn": "1741086643",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "427-VT-ONTL-SOUP/427-VT-ONTL-SOUP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "27 mins",
+    "2": "32 mins",
+    "3": "45 mins",
+    "4": "52 mins"
+  },
+  "IngredientsIdList": [
+    "184",
+    "125",
+    "308",
+    "104",
+    "166",
+    "165",
+    "134",
+    "137",
+    "138",
+    "124"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "427-VT-ONTL-SOUP/427-VT-ONTL-SOUP-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1741587337
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#427-VT-ONTL-SOUP",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "427-VT-ONTL-SOUP/427-VT-ONTL-SOUP-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "184",
+    "125",
+    "308",
+    "104",
+    "166",
+    "165",
+    "134",
+    "137",
+    "138",
+    "124"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Soup",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Sweet corn",
+    "Corn flour",
+    "Magic cubes (vegetarian)",
+    "Black pepper",
+    "Sugar",
+    "Spring onion",
+    "Garlic",
+    "Ginger",
+    "Green chilli",
+    "Coriander stems"
+  ],
+  "TrayImage": "427-VT-ONTL-SOUP/427-VT-ONTL-SOUP-TRY.webp",
+  "isPublished": true,
+  "DishName": "Sweet Corn Soup",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "427-VT-ONTL-SOUP",
+  "Flavor1": "Savoury",
+  "Flavor2": "Buttery",
+  "Category": "Appetizer"
+}

@@ -1,0 +1,73 @@
+{
+  "CreatedOn": "1733902068",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "342-VT-INDN-CTNY/342-VT-INDN-CTNY-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "13 mins",
+    "2": "14 mins",
+    "3": "24 mins",
+    "4": "25 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "342-VT-INDN-CTNY/342-VT-INDN-CTNY-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1736509302
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#342-VT-INDN-CTNY",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "1b3afe92-432d-4122-b9fb-90568ed74d4d"
+  ],
+  "PortraitImage": "342-VT-INDN-CTNY/342-VT-INDN-CTNY-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "25 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "138",
+    "134",
+    "122",
+    "151"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Chutneys",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Green chilli",
+    "Garlic",
+    "Coriander leaves",
+    "Peanuts"
+  ],
+  "TrayImage": "342-VT-INDN-CTNY/342-VT-INDN-CTNY-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mirchi Thecha",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "342-VT-INDN-CTNY",
+  "Flavor1": "Spicy",
+  "Flavor2": "Nutty",
+  "Category": "Chutneys",
+  "PreparationTags": [
+    "grinding"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "CreatedOn": "1757677915",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": "0",
+  "Region": [],
+  "ReviewCount": "0",
+  "DishImage": "563-VT-CNTL-MAIN/563-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "4": "29 mins"
+  },
+  "LandscapeImage": null,
+  "MainIngredient": "Pasta",
+  "Tag": "INFO",
+  "SK": "INFO#563-VT-CNTL-MAIN",
+  "Consistency": "Whole-meal",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "29 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "105",
+    "448",
+    "104",
+    "290",
+    "365",
+    "134"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757677919",
+  "Ingredients": [
+    "Butter",
+    "Orzo",
+    "Black pepper",
+    "Whole milk",
+    "Parmesan cheese",
+    "Garlic"
+  ],
+  "TrayImage": "563-VT-CNTL-MAIN/563-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Garlic Parmesan Orzo ",
+  "DishDescription": "For best results: Use Orzo with 7 minutes cook time. ",
+  "Recipes": [
+    "4-1"
+  ],
+  "DishID": "563-VT-CNTL-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Garlicky",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "Grating"
+  ]
+}

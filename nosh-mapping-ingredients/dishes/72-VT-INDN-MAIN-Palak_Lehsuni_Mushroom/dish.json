@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 12,
+  "DishImage": "72-VT-INDN-MAIN/72-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "21 mins",
+    "2": "26 mins",
+    "3": "27 mins",
+    "4": "28 mins"
+  },
+  "averageRating": 4.75,
+  "LandscapeImage": "72-VT-INDN-MAIN/72-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#72-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "72-VT-INDN-MAIN/72-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "28 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "145",
+    "205",
+    "170",
+    "124",
+    "109",
+    "140",
+    "138",
+    "134",
+    "211",
+    "119"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Mushroom",
+    "Spinach",
+    "Tomato",
+    "Coriander stems",
+    "Cashews",
+    "Kasuri methi",
+    "Green chilli",
+    "Garlic",
+    "Green cardamom",
+    "Cinnamon"
+  ],
+  "TrayImage": "72-VT-INDN-MAIN/72-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Palak Lehsuni Mushroom",
+  "DishDescription": "A flavorful and aromatic Indian dish that combines spinach (palak), garlic (lehsun), and mushrooms. ",
+  "Recipes": [
+    "2-1",
+    "1-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "72-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Garlicky",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

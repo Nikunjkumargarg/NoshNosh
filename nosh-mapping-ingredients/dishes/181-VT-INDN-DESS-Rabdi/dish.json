@@ -1,0 +1,66 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 21,
+  "DishImage": "181-VT-INDN-DESS/181-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "24 mins",
+    "2": "52 mins",
+    "3": "66 mins",
+    "4": "69 mins"
+  },
+  "averageRating": 4.29,
+  "LandscapeImage": "181-VT-INDN-DESS/181-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Milk",
+  "Tag": "INFO",
+  "SK": "INFO#181-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "181-VT-INDN-DESS/181-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts",
+    "Milk"
+  ],
+  "CookTime": "69 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "256",
+    "109",
+    "341",
+    "337",
+    "166"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669644",
+  "Ingredients": [
+    "Almonds",
+    "Cashews",
+    "Pistachio",
+    "Cardamom powder",
+    "Sugar"
+  ],
+  "TrayImage": "181-VT-INDN-DESS/181-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Rabdi",
+  "DishDescription": "A rich and creamy Indian dessert made by reducing milk until it becomes thick and creamy, then sweetened with sugar and flavored with cardamom, saffron, and nuts",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "181-VT-INDN-DESS",
+  "Flavor1": "Creamy",
+  "Flavor2": "Sweet",
+  "Category": "Dessert"
+}

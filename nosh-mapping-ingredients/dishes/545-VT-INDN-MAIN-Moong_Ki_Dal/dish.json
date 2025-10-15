@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1756458238",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "545-VT-INDN-MAIN/545-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "85 mins",
+    "2": "87 mins",
+    "3": "87 mins",
+    "4": "89 mins"
+  },
+  "IngredientsIdList": [
+    "217",
+    "250",
+    "135",
+    "122",
+    "202",
+    "138",
+    "134"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "545-VT-INDN-MAIN/545-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#545-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "545-VT-INDN-MAIN/545-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "85 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "217",
+    "250",
+    "135",
+    "122",
+    "202",
+    "138",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669660",
+  "Ingredients": [
+    "Moong dal",
+    "Lemon juice",
+    "Ghee",
+    "Coriander leaves",
+    "Hing",
+    "Green chilli",
+    "Garlic"
+  ],
+  "TrayImage": "545-VT-INDN-MAIN/545-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Moong Ki Dal",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "545-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Tangy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "Soaking"
+  ]
+}

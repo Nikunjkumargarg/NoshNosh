@@ -1,0 +1,102 @@
+{
+  "CreatedOn": "1737363034",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "377-VT-ONTL-APTR/377-VT-ONTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "14 mins",
+    "3": "14 mins",
+    "4": "15 mins"
+  },
+  "averageRating": 3.33,
+  "LandscapeImage": "377-VT-ONTL-APTR/377-VT-ONTL-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737686251
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737686287
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737696685
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737696859
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1737707774
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#377-VT-ONTL-APTR",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "377-VT-ONTL-APTR/377-VT-ONTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "15 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "106",
+    "104",
+    "165",
+    "244",
+    "243",
+    "245",
+    "125",
+    "150",
+    "138",
+    "137",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Onion",
+    "Capsicum",
+    "Black pepper",
+    "Spring onion",
+    "Red chilli sauce",
+    "Ketchup",
+    "Dark soya sauce",
+    "Corn flour",
+    "Paneer",
+    "Green chilli",
+    "Ginger",
+    "Garlic"
+  ],
+  "TrayImage": "377-VT-ONTL-APTR/377-VT-ONTL-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chilli Paneer",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "377-VT-ONTL-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Garlicky",
+  "Category": "Appetizer"
+}

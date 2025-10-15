@@ -1,0 +1,82 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 16,
+  "DishImage": "48-VT-INDN-MAIN/48-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "59 mins",
+    "2": "72 mins",
+    "3": "81 mins",
+    "4": "90 mins"
+  },
+  "averageRating": 3.75,
+  "LandscapeImage": "48-VT-INDN-MAIN/48-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#48-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "5196bd0d-2726-4a96-9469-5f208d5a3c66"
+  ],
+  "PortraitImage": "48-VT-INDN-MAIN/48-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "72 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "120",
+    "119",
+    "134",
+    "137",
+    "353",
+    "161",
+    "122",
+    "211",
+    "128",
+    "218",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669660",
+  "Ingredients": [
+    "Tomato",
+    "Cloves",
+    "Cinnamon",
+    "Garlic",
+    "Ginger",
+    "Dry byadagi chilli",
+    "Rice",
+    "Coriander leaves",
+    "Green cardamom",
+    "Curry leaves",
+    "Star anise",
+    "Onion"
+  ],
+  "TrayImage": "48-VT-INDN-MAIN/48-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tomato Rice",
+  "DishDescription": "A flavorful and aromatic South Indian dish made with cooked rice, tomatoes, and a blend of spices. ",
+  "Recipes": [
+    "1-1",
+    "1-1",
+    "3-1",
+    "4-1",
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "48-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Spicy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

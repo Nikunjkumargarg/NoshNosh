@@ -1,0 +1,76 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 11,
+  "DishImage": "20-VT-INDN-MAIN/20-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "55 mins",
+    "2": "67 mins",
+    "3": "76 mins",
+    "4": "86 mins"
+  },
+  "averageRating": 3.73,
+  "LandscapeImage": "20-VT-INDN-MAIN/20-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#20-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "5196bd0d-2726-4a96-9469-5f208d5a3c66"
+  ],
+  "PortraitImage": "20-VT-INDN-MAIN/20-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "76 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "161",
+    "122",
+    "250",
+    "128",
+    "137",
+    "110",
+    "174",
+    "138",
+    "151"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Rice",
+    "Coriander leaves",
+    "Lemon juice",
+    "Curry leaves",
+    "Ginger",
+    "Chana dal",
+    "Urad dal",
+    "Green chilli",
+    "Peanuts"
+  ],
+  "TrayImage": "20-VT-INDN-MAIN/20-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Lemon Rice",
+  "DishDescription": "A popular South Indian dish known for its vibrant flavors and simplicity. It's a delightful combination of cooked rice, tangy lemon juice, and a blend of aromatic spices.",
+  "Recipes": [
+    "2-1",
+    "1-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "20-VT-INDN-MAIN",
+  "Flavor1": "Sour",
+  "Flavor2": "Tangy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

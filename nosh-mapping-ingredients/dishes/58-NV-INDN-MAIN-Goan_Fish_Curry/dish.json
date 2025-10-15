@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 7,
+  "DishImage": "58-NV-INDN-MAIN/58-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "23 mins",
+    "2": "33 mins",
+    "3": "35 mins",
+    "4": "42 mins"
+  },
+  "averageRating": 3.86,
+  "LandscapeImage": "58-NV-INDN-MAIN/58-NV-INDN-MAIN-LND.webp",
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#58-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "58-NV-INDN-MAIN/58-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Goan fish curry reflects the culinary influence of Portuguese colonization in Goa. The use of ingredients like coconut milk and tamarind/kokum in the curry paste is reminiscent of Portuguese and Goan fusion cooking.",
+  "Allergens": [
+    "Fish"
+  ],
+  "CookTime": "23 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "128",
+    "132",
+    "162",
+    "121",
+    "208",
+    "190",
+    "166",
+    "170",
+    "209",
+    "119",
+    "168",
+    "216",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Curry leaves",
+    "Fish",
+    "Salt",
+    "Coconut milk powder",
+    "Kashmiri chilli",
+    "Coconut grated",
+    "Sugar",
+    "Tomato",
+    "Tamarind",
+    "Cinnamon",
+    "Coriander seeds",
+    "Black peppercorn",
+    "Garlic"
+  ],
+  "TrayImage": "58-NV-INDN-MAIN/58-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Goan Fish Curry",
+  "DishDescription": " Goan fish curry is made with fresh fish (such as kingfish, pomfret or mackerel), coconut milk, tamarind paste or kokum (a souring agent), and a blend of spices. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "58-NV-INDN-MAIN",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Creamy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "marination",
+    "grinding"
+  ]
+}

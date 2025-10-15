@@ -1,0 +1,97 @@
+{
+  "CreatedOn": "1752827391",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "506-VT-INDN-MAIN/506-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "26 mins",
+    "3": "32 mins",
+    "4": "37 mins"
+  },
+  "IngredientsIdList": [
+    "263",
+    "148",
+    "353",
+    "128",
+    "138",
+    "190",
+    "127",
+    "137",
+    "172",
+    "182",
+    "122"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "506-VT-INDN-MAIN/506-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1752843364
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#506-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "506-VT-INDN-MAIN/506-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "263",
+    "148",
+    "353",
+    "128",
+    "138",
+    "190",
+    "127",
+    "137",
+    "172",
+    "182",
+    "122"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Okra/lady finger",
+    "Onion",
+    "Dry byadagi chilli",
+    "Curry leaves",
+    "Green chilli",
+    "Coconut grated",
+    "Cumin",
+    "Ginger",
+    "Toor daal",
+    "Fresh curd",
+    "Coriander leaves"
+  ],
+  "TrayImage": "506-VT-INDN-MAIN/506-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Nikitha Umesh's Majjiga Pulusu (Spiced Buttermilk Okra Curry)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "506-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

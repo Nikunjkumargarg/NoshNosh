@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1742555217",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "444-EG-ONTL-MAIN/444-EG-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "13 mins",
+    "2": "16 mins"
+  },
+  "IngredientsIdList": [
+    "108",
+    "103",
+    "245",
+    "104",
+    "412",
+    "165",
+    "134",
+    "137"
+  ],
+  "averageRating": 3,
+  "LandscapeImage": "444-EG-ONTL-MAIN/444-EG-ONTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742556431
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#444-EG-ONTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "444-EG-ONTL-MAIN/444-EG-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Wheat",
+    "Soya"
+  ],
+  "CookTime": "16 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "108",
+    "103",
+    "245",
+    "104",
+    "412",
+    "165",
+    "134",
+    "137"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Carrot",
+    "Beans",
+    "Dark soya sauce",
+    "Black pepper",
+    "Cooked rice",
+    "Spring onion",
+    "Garlic",
+    "Ginger"
+  ],
+  "TrayImage": "444-EG-ONTL-MAIN/444-EG-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Vegetable Fried Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "444-EG-ONTL-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Garlicky",
+  "Category": "Wholemeal"
+}

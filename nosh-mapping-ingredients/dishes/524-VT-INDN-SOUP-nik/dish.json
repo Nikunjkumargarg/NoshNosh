@@ -1,0 +1,46 @@
+{
+  "CreatedOn": "1755171028",
+  "Creator": "VP",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "524-VT-INDN-SOUP/524-VT-INDN-SOUP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "32 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Leafy",
+  "Tag": "INFO",
+  "SK": "INFO#524-VT-INDN-SOUP",
+  "Consistency": "Semi-gravy",
+  "PortraitImage": null,
+  "DishTrivia": "aaaaaaaaaaaa",
+  "Allergens": [],
+  "CookTime": "32 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "108"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Soup",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Carrot"
+  ],
+  "TrayImage": "524-VT-INDN-SOUP/524-VT-INDN-SOUP-TRY.webp",
+  "isPublished": false,
+  "DishName": "nik",
+  "DishDescription": "aaaaaaaaaaaaa",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "524-VT-INDN-SOUP",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Savoury",
+  "Category": "Continental"
+}

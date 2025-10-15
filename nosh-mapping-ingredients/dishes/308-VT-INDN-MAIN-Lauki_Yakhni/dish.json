@@ -1,0 +1,80 @@
+{
+  "CreatedOn": "1731324520",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "308-VT-INDN-MAIN/308-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "25 mins",
+    "2": "31 mins",
+    "3": "32 mins",
+    "4": "34 mins"
+  },
+  "averageRating": 3.33,
+  "LandscapeImage": "308-VT-INDN-MAIN/308-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732098789
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#308-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "308-VT-INDN-MAIN/308-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "185",
+    "137",
+    "182",
+    "247",
+    "211",
+    "120",
+    "102",
+    "119",
+    "191",
+    "131"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Bottle gourd",
+    "Ginger",
+    "Fresh curd",
+    "Besan/gram flour",
+    "Green cardamom",
+    "Cloves",
+    "Bay leaf",
+    "Cinnamon",
+    "Black cardamom",
+    "Fennel seeds"
+  ],
+  "TrayImage": "308-VT-INDN-MAIN/308-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Lauki Yakhni",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "308-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Sour",
+  "Category": "Curries Veg"
+}

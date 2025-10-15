@@ -1,0 +1,110 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 7,
+  "DishImage": "53-VT-INDN-MAIN/53-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "37 mins",
+    "2": "37 mins",
+    "3": "42 mins",
+    "4": "45 mins"
+  },
+  "averageRating": 4.29,
+  "LandscapeImage": "53-VT-INDN-MAIN/53-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1745324002
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1745324662
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1746697829
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#53-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "53-VT-INDN-MAIN/53-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts",
+    "Milk"
+  ],
+  "CookTime": "45 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "130",
+    "137",
+    "108",
+    "103",
+    "194",
+    "334",
+    "145",
+    "152",
+    "184",
+    "148",
+    "106",
+    "170",
+    "109",
+    "208",
+    "122",
+    "198",
+    "126"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757675324",
+  "Ingredients": [
+    "Dry chili",
+    "Ginger",
+    "Carrot",
+    "Beans",
+    "Cauliflower",
+    "Panch phoron",
+    "Mushroom",
+    "Green peas",
+    "Sweet corn",
+    "Onion",
+    "Capsicum",
+    "Tomato",
+    "Cashews",
+    "Kashmiri chilli",
+    "Coriander leaves",
+    "Mustard oil",
+    "Fresh cream"
+  ],
+  "TrayImage": "53-VT-INDN-MAIN/53-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Achari Mix Vegetables",
+  "DishDescription": "A flavorful North Indian dish that combines a variety of vegetables with achari (pickle) spices to create a tangy and aromatic dish",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "53-VT-INDN-MAIN",
+  "Flavor1": "Sour",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "grinding"
+  ]
+}

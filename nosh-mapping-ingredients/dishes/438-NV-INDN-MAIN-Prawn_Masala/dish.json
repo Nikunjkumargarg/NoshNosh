@@ -1,0 +1,94 @@
+{
+  "CreatedOn": "1742540962",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "438-NV-INDN-MAIN/438-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "41 mins",
+    "2": "44 mins",
+    "3": "47 mins",
+    "4": "48 mins"
+  },
+  "IngredientsIdList": [
+    "136",
+    "170",
+    "155",
+    "122",
+    "148",
+    "138"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "438-NV-INDN-MAIN/438-NV-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742803490
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742803716
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742806931
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#438-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "438-NV-INDN-MAIN/438-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "48 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "136",
+    "170",
+    "155",
+    "162",
+    "173",
+    "122",
+    "148",
+    "138"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Tomato",
+    "Prawns",
+    "Salt",
+    "Turmeric",
+    "Coriander leaves",
+    "Onion",
+    "Green chilli"
+  ],
+  "TrayImage": "438-NV-INDN-MAIN/438-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Prawn Masala",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "438-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Non-Veg"
+}

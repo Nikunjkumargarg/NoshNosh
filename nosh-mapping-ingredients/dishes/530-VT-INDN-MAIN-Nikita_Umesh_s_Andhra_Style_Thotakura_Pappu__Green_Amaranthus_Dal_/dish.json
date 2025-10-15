@@ -1,0 +1,88 @@
+{
+  "CreatedOn": "1755765335",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "530-VT-INDN-MAIN/530-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "24 mins",
+    "3": "33 mins",
+    "4": "39 mins"
+  },
+  "IngredientsIdList": [
+    "443",
+    "172",
+    "135",
+    "128",
+    "202",
+    "134",
+    "138",
+    "130"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "530-VT-INDN-MAIN/530-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1755862102
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#530-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "530-VT-INDN-MAIN/530-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "22 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "128",
+    "202",
+    "134",
+    "138",
+    "130",
+    "443",
+    "172",
+    "135"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Curry leaves",
+    "Hing",
+    "Garlic",
+    "Green chilli",
+    "Dry chili",
+    "Green amaranthus ",
+    "Toor daal",
+    "Ghee"
+  ],
+  "TrayImage": "530-VT-INDN-MAIN/530-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Nikita Umesh's Andhra Style Thotakura Pappu (Green Amaranthus Dal)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "530-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "Soaking",
+    "Pressure Cooking"
+  ]
+}

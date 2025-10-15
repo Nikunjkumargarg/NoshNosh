@@ -1,0 +1,61 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 19,
+  "DishImage": "24-NV-INDN-MAIN/24-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "6 mins",
+    "2": "9 mins",
+    "3": "10 mins",
+    "4": "10 mins"
+  },
+  "averageRating": 4.11,
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#24-NV-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishTrivia": " Butter garlic prawns have roots in European and Mediterranean cuisines, they have become a favorite seafood dish worldwide, adapted to local tastes and ingredients.",
+  "Allergens": [],
+  "CookTime": "10 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "134",
+    "105",
+    "155",
+    "104",
+    "114",
+    "206"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Garlic",
+    "Butter",
+    "Prawns",
+    "Black pepper",
+    "Chili flakes",
+    "Parsley"
+  ],
+  "TrayImage": "24-NV-INDN-MAIN/24-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Butter Garlic Prawns",
+  "DishDescription": "Butter Garlic Prawns typically consists of prawns (or shrimp) cooked in a flavourful sauce made from butter, garlic, herbs (such as parsley or cilantro), lemon juice.",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "2-1",
+    "1-1",
+    "4-1"
+  ],
+  "DishID": "24-NV-INDN-MAIN",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Buttery",
+  "Category": "Appetizer"
+}

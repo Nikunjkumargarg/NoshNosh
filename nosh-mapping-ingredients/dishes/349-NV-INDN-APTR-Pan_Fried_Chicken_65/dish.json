@@ -1,0 +1,88 @@
+{
+  "CreatedOn": "1734598385",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 10,
+  "DishImage": "349-NV-INDN-APTR/349-NV-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "13 mins",
+    "2": "15 mins",
+    "3": "19 mins",
+    "4": "23 mins"
+  },
+  "averageRating": 4.5,
+  "LandscapeImage": "349-NV-INDN-APTR/349-NV-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1734600194
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1734600350
+    },
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1736747273
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#349-NV-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "349-NV-INDN-APTR/349-NV-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "23 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "207",
+    "136",
+    "250",
+    "104",
+    "162",
+    "208",
+    "134",
+    "138",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Chicken (thigh boneless)",
+    "Ginger garlic paste",
+    "Lemon juice",
+    "Black pepper",
+    "Salt",
+    "Kashmiri chilli",
+    "Garlic",
+    "Green chilli",
+    "Curry leaves"
+  ],
+  "TrayImage": "349-NV-INDN-APTR/349-NV-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Pan Fried Chicken 65",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "349-NV-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer"
+}

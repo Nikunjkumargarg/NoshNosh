@@ -1,0 +1,74 @@
+{
+  "CreatedOn": "1742798139",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "449-VT-INDN-MAIN/449-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "12 mins"
+  },
+  "IngredientsIdList": [
+    "322",
+    "412",
+    "174",
+    "130",
+    "128",
+    "135"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "449-VT-INDN-MAIN/449-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742798579
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#449-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "449-VT-INDN-MAIN/449-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "12 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "322",
+    "412",
+    "174",
+    "130",
+    "128",
+    "135"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Idli chutney podi",
+    "Cooked rice",
+    "Urad dal",
+    "Dry chili",
+    "Curry leaves",
+    "Ghee"
+  ],
+  "TrayImage": "449-VT-INDN-MAIN/449-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Ghee Podi Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "449-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

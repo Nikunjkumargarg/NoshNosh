@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1737969490",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "383-VT-INDN-MAIN/383-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "37 mins",
+    "2": "40 mins",
+    "3": "41 mins",
+    "4": "42 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "136",
+    "117",
+    "210",
+    "148",
+    "138",
+    "128"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "383-VT-INDN-MAIN/383-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739861614
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#383-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "383-VT-INDN-MAIN/383-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "42 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "117",
+    "210",
+    "148",
+    "138",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Chole",
+    "Coconut milk",
+    "Onion",
+    "Green chilli",
+    "Curry leaves"
+  ],
+  "TrayImage": "383-VT-INDN-MAIN/383-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chole Kurma",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "383-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg"
+}

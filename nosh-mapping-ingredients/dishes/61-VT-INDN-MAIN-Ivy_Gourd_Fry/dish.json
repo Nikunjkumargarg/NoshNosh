@@ -1,0 +1,64 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "61-VT-INDN-MAIN/61-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "30 mins",
+    "2": "37 mins",
+    "3": "39 mins",
+    "4": "52 mins"
+  },
+  "IngredientsIdList": [
+    "253",
+    "128",
+    "130"
+  ],
+  "averageRating": 4.5,
+  "LandscapeImage": "61-VT-INDN-MAIN/61-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#61-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "61-VT-INDN-MAIN/61-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "253",
+    "128",
+    "130"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Tendli(ivy gourd)",
+    "Curry leaves",
+    "Dry chili"
+  ],
+  "TrayImage": "61-VT-INDN-MAIN/61-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Ivy Gourd Fry",
+  "DishDescription": "Also known as \"Tindora fry\" or \"Kovakkai fry\" in South Indian cuisine, is a tasty and simple dish made with ivy gourd (also called tindora or kovakkai), spices, and herbs. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "61-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

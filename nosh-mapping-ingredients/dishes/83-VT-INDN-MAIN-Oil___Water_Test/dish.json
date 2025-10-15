@@ -1,0 +1,48 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "83-VT-INDN-MAIN/83-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "13 mins",
+    "2": "48 mins"
+  },
+  "averageRating": 0,
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1746705356
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#83-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "Allergens": [],
+  "CookTime": "48 mins",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170"
+  ],
+  "PrepTime": "15 mins",
+  "Course": "Main",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Tomato"
+  ],
+  "TrayImage": "83-VT-INDN-MAIN/83-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Oil & Water Test",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "83-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Tangy"
+}

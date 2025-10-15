@@ -1,0 +1,136 @@
+.analyze-recipe-page {
+  margin: 0 auto;
+  padding: 20px;
+  margin-top: 100px;
+}
+
+.recipe-preview{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.file-input {
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  resize: none;
+}
+
+button {
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+.user-recipe-column, .analyzed-recipe {
+  background-color: rgb(255, 248, 237, 1);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-block, .analysis-box {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-block h3, .analysis-box h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.recipe-block pre, .analysis-box pre {
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+.non-block-line {
+  color: black;
+  margin: 5px 0;
+}
+
+.analyze-btn {
+  padding: 10px 20px;
+  font-size: 15px;
+  background-color: #ff5827;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.adjust-time-btn-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.adjust-time-btn {
+  padding: 5px 15px;
+  font-size: 16px;
+  background-color: white;
+  border: 1px solid #ff5827;
+  color: #ff5827;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.adjust-time-btn:hover {
+  scale: 1.1;
+  transition: 0.s;
+}
+
+.analysis-content {
+  width: 100%;
+}
+
+.analysis-box {
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.analyzed-recipe {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 2;
+}
+
+.scrollable {
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+.recipe-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.user-recipe-column, .original-column, .edited-machine-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+.edited-machine-block {
+  background-color: #64ef64d7;  
+}

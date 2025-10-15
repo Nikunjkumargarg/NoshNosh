@@ -1,0 +1,78 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 9,
+  "DishImage": "96-VT-INDN-BRKF/96-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "11 mins",
+    "2": "11 mins",
+    "3": "13 mins",
+    "4": "15 mins"
+  },
+  "averageRating": 3.89,
+  "LandscapeImage": "96-VT-INDN-BRKF/96-VT-INDN-BRKF-LND.webp",
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#96-VT-INDN-BRKF",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "f049f59d-04a3-48a6-b366-17bd4ae25625"
+  ],
+  "PortraitImage": "96-VT-INDN-BRKF/96-VT-INDN-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts",
+    "Peanut"
+  ],
+  "CookTime": "15 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "128",
+    "138",
+    "153",
+    "166",
+    "122",
+    "250",
+    "190",
+    "151",
+    "109",
+    "135"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Onion",
+    "Curry leaves",
+    "Green chilli",
+    "Poha (medium)",
+    "Sugar",
+    "Coriander leaves",
+    "Lemon juice",
+    "Coconut grated",
+    "Peanuts",
+    "Cashews",
+    "Ghee"
+  ],
+  "TrayImage": "96-VT-INDN-BRKF/96-VT-INDN-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Thuppada Avalakki (Ghee poha)",
+  "DishDescription": "Also known as Oggarane Avalakki, is a popular South Indian dish made from flattened rice (also known as poha or avalakki) seasoned with a flavorful tempering of spices.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "96-VT-INDN-BRKF",
+  "Flavor1": "Sweet",
+  "Flavor2": "Sour",
+  "Category": "Breakfast"
+}

@@ -1,0 +1,57 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "139-VT-INDN-MAIN/139-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "19 mins",
+    "2": "27 mins",
+    "3": "29 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "139-VT-INDN-MAIN/139-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#139-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "139-VT-INDN-MAIN/139-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "19 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "134",
+    "138",
+    "310"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Potato",
+    "Garlic",
+    "Green chilli",
+    "Dill leaves (soya saag)"
+  ],
+  "TrayImage": "139-VT-INDN-MAIN/139-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Soya Saag aur Aloo Ki Sabzi",
+  "DishDescription": "A delightful combination that brings together the earthiness of potatoes with the fresh, aromatic flavor of dill leaves.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "139-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Garlicky",
+  "Category": "Sauteed Vegetable"
+}

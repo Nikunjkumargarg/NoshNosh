@@ -1,0 +1,89 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 18,
+  "DishImage": "124-VT-INDN-DESS/124-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "36 mins",
+    "2": "44 mins",
+    "3": "58 mins",
+    "4": "77 mins"
+  },
+  "averageRating": 4.83,
+  "LandscapeImage": "124-VT-INDN-DESS/124-VT-INDN-DESS-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1734944759
+    }
+  ],
+  "MainIngredient": "Ghee-based",
+  "Tag": "INFO",
+  "SK": "INFO#124-VT-INDN-DESS",
+  "IngredientsIds": [
+    "108",
+    "166",
+    "142",
+    "141",
+    "211",
+    "109",
+    "135",
+    "159"
+  ],
+  "Consistency": "Dry",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "124-VT-INDN-DESS/124-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "Gajar halwa has been a part of Indian culinary traditions for centuries and is believed to have been introduced during the Mughal era.",
+  "Allergens": [
+    "Tree nuts",
+    "Milk"
+  ],
+  "CookTime": "77 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "108",
+    "166",
+    "142",
+    "336",
+    "211",
+    "109",
+    "135",
+    "159"
+  ],
+  "PrepTime": "25 mins",
+  "IngredientDependent": "true",
+  "Course": "Dessert",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Carrot",
+    "Sugar",
+    "Milk powder",
+    "Condensed milk",
+    "Green cardamom",
+    "Cashews",
+    "Ghee",
+    "Raisins"
+  ],
+  "TrayImage": "124-VT-INDN-DESS/124-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Red Gajar Halwa",
+  "DishDescription": "A rich and indulgent dessert that is enjoyed during festive occasions, celebrations, and special gatherings.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "124-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Nutty",
+  "Category": "Dessert"
+}

@@ -1,0 +1,71 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 14,
+  "DishImage": "198-VT-INDN-DESS/198-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "11 mins",
+    "2": "15 mins",
+    "3": "20 mins",
+    "4": "22 mins"
+  },
+  "averageRating": 3.93,
+  "LandscapeImage": "198-VT-INDN-DESS/198-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Milk",
+  "Tag": "INFO",
+  "SK": "INFO#198-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "198-VT-INDN-DESS/198-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "22 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "166",
+    "256",
+    "109",
+    "159",
+    "337",
+    "175"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "Sugar",
+    "Almonds",
+    "Cashews",
+    "Raisins",
+    "Cardamom powder",
+    "Vermicelli"
+  ],
+  "TrayImage": "198-VT-INDN-DESS/198-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Semiya Payasam",
+  "DishDescription": "Also known as Vermicelli Kheer, is a popular South Indian dessert made with vermicelli (thin noodles) cooked in milk, sweetened with sugar, flavored with cardamom, and garnished with nuts like cashews and raisins. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "198-VT-INDN-DESS",
+  "Flavor1": "Creamy",
+  "Flavor2": "Sweet",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "frying"
+  ]
+}

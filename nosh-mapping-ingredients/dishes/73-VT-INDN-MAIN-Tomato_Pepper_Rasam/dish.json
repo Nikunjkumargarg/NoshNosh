@@ -1,0 +1,63 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Anamika",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 20,
+  "DishImage": "73-VT-INDN-MAIN/73-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "28 mins",
+    "2": "29 mins",
+    "3": "33 mins",
+    "4": "37 mins"
+  },
+  "averageRating": 4.3,
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#73-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "Rasam is often served to individuals recovering from illness or as a remedy for colds and coughs due to its warming and soothing effects.",
+  "Allergens": [],
+  "CookTime": "37 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "128",
+    "216",
+    "202",
+    "134",
+    "170",
+    "167",
+    "122",
+    "104"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Curry leaves",
+    "Black peppercorn",
+    "Hing",
+    "Garlic",
+    "Tomato",
+    "Tamarind paste",
+    "Coriander leaves",
+    "Black pepper"
+  ],
+  "TrayImage": "73-VT-INDN-MAIN/73-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tomato Pepper Rasam",
+  "DishDescription": "A tangy and flavorful South Indian soup or stew made with tomatoes, tamarind, spices, and herbs. It's often served as a comforting accompaniment to rice or enjoyed on its own as a soothing soup.",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "1-1"
+  ],
+  "DishID": "73-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Spicy",
+  "Category": "Curries Veg"
+}

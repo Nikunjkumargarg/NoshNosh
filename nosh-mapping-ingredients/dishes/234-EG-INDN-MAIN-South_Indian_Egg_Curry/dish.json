@@ -1,0 +1,72 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 5,
+  "DishImage": "234-EG-INDN-MAIN/234-EG-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "26 mins",
+    "2": "42 mins",
+    "3": "48 mins",
+    "4": "49 mins"
+  },
+  "averageRating": 4.8,
+  "LandscapeImage": "234-EG-INDN-MAIN/234-EG-INDN-MAIN-LND.webp",
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#234-EG-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "234-EG-INDN-MAIN/234-EG-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "49 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "136",
+    "170",
+    "186",
+    "210",
+    "122",
+    "130",
+    "128",
+    "148"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Tomato",
+    "Eggs",
+    "Coconut milk",
+    "Coriander leaves",
+    "Dry chili",
+    "Curry leaves",
+    "Onion"
+  ],
+  "TrayImage": "234-EG-INDN-MAIN/234-EG-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "South Indian Egg Curry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "234-EG-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Spicy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "boiling"
+  ]
+}

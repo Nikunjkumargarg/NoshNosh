@@ -1,0 +1,102 @@
+{
+  "CreatedOn": "1738135424",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 6,
+  "DishImage": "386-VT-INDN-APTR/386-VT-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "13 mins",
+    "3": "14 mins",
+    "4": "18 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "106",
+    "182",
+    "247",
+    "140",
+    "122",
+    "150",
+    "138",
+    "136",
+    "198"
+  ],
+  "averageRating": 4.5,
+  "LandscapeImage": "386-VT-INDN-APTR/386-VT-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739863922
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739864004
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739864276
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#386-VT-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "386-VT-INDN-APTR/386-VT-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "10 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "106",
+    "182",
+    "247",
+    "140",
+    "122",
+    "150",
+    "138",
+    "136",
+    "198"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Onion",
+    "Capsicum",
+    "Fresh curd",
+    "Besan/gram flour",
+    "Kasuri methi",
+    "Coriander leaves",
+    "Paneer",
+    "Green chilli",
+    "Ginger garlic paste",
+    "Mustard oil"
+  ],
+  "TrayImage": "386-VT-INDN-APTR/386-VT-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Pan Fried Paneer Tikka",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "386-VT-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Appetizer"
+}

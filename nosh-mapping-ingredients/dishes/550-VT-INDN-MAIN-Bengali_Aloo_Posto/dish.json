@@ -1,0 +1,90 @@
+{
+  "CreatedOn": "1756981473",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "550-VT-INDN-MAIN/550-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "29 mins",
+    "2": "39 mins",
+    "3": "42 mins",
+    "4": "45 mins"
+  },
+  "IngredientsIdList": [
+    "154",
+    "148",
+    "138",
+    "166",
+    "261",
+    "198",
+    "130",
+    "333"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "550-VT-INDN-MAIN/550-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757071444
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#550-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "550-VT-INDN-MAIN/550-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "29 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "148",
+    "138",
+    "166",
+    "261",
+    "198",
+    "130",
+    "333"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669662",
+  "Ingredients": [
+    "Potato",
+    "Onion",
+    "Green chilli",
+    "Sugar",
+    "Poppy seeds",
+    "Mustard oil",
+    "Dry chili",
+    "Kalonji (nigella seeds)"
+  ],
+  "TrayImage": "550-VT-INDN-MAIN/550-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Bengali Aloo Posto",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "550-VT-INDN-MAIN",
+  "Flavor1": "Nutty",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "Soaking",
+    "Grinding"
+  ]
+}

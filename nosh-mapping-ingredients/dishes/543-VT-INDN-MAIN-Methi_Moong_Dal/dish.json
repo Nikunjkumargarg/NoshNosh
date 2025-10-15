@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1756448704",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "543-VT-INDN-MAIN/543-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "76 mins",
+    "2": "80 mins",
+    "3": "83 mins",
+    "4": "86 mins"
+  },
+  "IngredientsIdList": [
+    "192",
+    "136",
+    "170",
+    "217",
+    "138",
+    "148",
+    "130"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "543-VT-INDN-MAIN/543-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#543-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "543-VT-INDN-MAIN/543-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "76 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "192",
+    "136",
+    "170",
+    "217",
+    "138",
+    "148",
+    "130"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669645",
+  "Ingredients": [
+    "Methi",
+    "Ginger garlic paste",
+    "Tomato",
+    "Moong dal",
+    "Green chilli",
+    "Onion",
+    "Dry chili"
+  ],
+  "TrayImage": "543-VT-INDN-MAIN/543-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Methi Moong Dal",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "543-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "Soaking"
+  ]
+}

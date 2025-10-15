@@ -1,0 +1,74 @@
+{
+  "CreatedOn": "1732352202",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "322-VT-INDN-MAIN/322-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "35 mins",
+    "2": "45 mins",
+    "3": "50 mins",
+    "4": "58 mins"
+  },
+  "averageRating": 3.67,
+  "LandscapeImage": "322-VT-INDN-MAIN/322-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1732357212
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#322-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "322-VT-INDN-MAIN/322-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "35 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "304",
+    "151",
+    "122",
+    "270",
+    "134",
+    "202",
+    "345"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669647",
+  "Ingredients": [
+    "Cluster beans (gavar fali)",
+    "Peanuts",
+    "Coriander leaves",
+    "Jaggery",
+    "Garlic",
+    "Hing",
+    "Goda masala"
+  ],
+  "TrayImage": "322-VT-INDN-MAIN/322-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Gavarichi Bhaji (Maharashtrian Style Cluster Beans  Sabzi) ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "322-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Nutty",
+  "Category": "Sauteed Vegetable"
+}

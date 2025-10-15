@@ -1,0 +1,71 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "134-VT-INDN-MAIN/134-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "52 mins",
+    "2": "57 mins",
+    "3": "60 mins",
+    "4": "64 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "134-VT-INDN-MAIN/134-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1735120915
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#134-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "134-VT-INDN-MAIN/134-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "52 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "305",
+    "122",
+    "270",
+    "136",
+    "202",
+    "306"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669660",
+  "Ingredients": [
+    "Potato",
+    "Broad beans (papdi)",
+    "Coriander leaves",
+    "Jaggery",
+    "Ginger garlic paste",
+    "Hing",
+    "Ajwain (carom seeds)"
+  ],
+  "TrayImage": "134-VT-INDN-MAIN/134-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Papdi Ki Sabzi",
+  "DishDescription": "Also known as Papdi Nu Shaak, is a flavorful and comforting Gujurati dish made with papdi, which are small, flat, and tender beans.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "134-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg"
+}

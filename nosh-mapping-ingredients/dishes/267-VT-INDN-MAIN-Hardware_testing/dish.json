@@ -1,0 +1,59 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Mahesh",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "267-VT-INDN-MAIN/267-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "1200 mins"
+  },
+  "averageRating": 4.67,
+  "LandscapeImage": "267-VT-INDN-MAIN/267-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1754560864
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1754649970
+    }
+  ],
+  "MainIngredient": "Pasta",
+  "Tag": "INFO",
+  "SK": "INFO#267-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "267-VT-INDN-MAIN/267-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "1200 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "267-VT-INDN-MAIN/267-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Hardware_testing",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "267-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Wholemeal"
+}

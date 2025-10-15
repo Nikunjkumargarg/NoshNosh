@@ -1,0 +1,69 @@
+{
+  "CreatedOn": "1741336814",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "430-EG-CNTL-BRKF/430-EG-CNTL-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "6 mins",
+    "2": "7 mins",
+    "3": "8 mins",
+    "4": "10 mins"
+  },
+  "IngredientsIdList": [
+    "165",
+    "186",
+    "411"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "430-EG-CNTL-BRKF/430-EG-CNTL-BRKF-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1741944578
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#430-EG-CNTL-BRKF",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "430-EG-CNTL-BRKF/430-EG-CNTL-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "6 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "165",
+    "186",
+    "411"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Spring onion",
+    "Eggs",
+    "Chilli oil"
+  ],
+  "TrayImage": "430-EG-CNTL-BRKF/430-EG-CNTL-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chilli Oil Scrambled Eggs",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "430-EG-CNTL-BRKF",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Breakfast"
+}

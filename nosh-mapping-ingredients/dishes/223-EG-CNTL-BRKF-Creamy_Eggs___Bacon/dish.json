@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "223-EG-CNTL-BRKF/223-EG-CNTL-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "7 mins",
+    "2": "11 mins",
+    "3": "12 mins",
+    "4": "14 mins"
+  },
+  "IngredientsIdList": [
+    "126",
+    "186",
+    "324",
+    "104",
+    "361"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "223-EG-CNTL-BRKF/223-EG-CNTL-BRKF-LND.webp",
+  "MainIngredient": "Red-meat",
+  "Tag": "INFO",
+  "SK": "INFO#223-EG-CNTL-BRKF",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [
+    "f049f59d-04a3-48a6-b366-17bd4ae25625"
+  ],
+  "PortraitImage": "223-EG-CNTL-BRKF/223-EG-CNTL-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs"
+  ],
+  "CookTime": "7 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "361",
+    "126",
+    "186",
+    "324",
+    "104"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Bacon",
+    "Fresh cream",
+    "Eggs",
+    "Garlic bread seasoning",
+    "Black pepper"
+  ],
+  "TrayImage": "223-EG-CNTL-BRKF/223-EG-CNTL-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Creamy Eggs & Bacon",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "223-EG-CNTL-BRKF",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Breakfast",
+  "PreparationTags": [
+    "boiling"
+  ]
+}

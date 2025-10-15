@@ -1,0 +1,94 @@
+{
+  "CreatedOn": "1751608542",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "491-NV-CNTL-MAIN/491-NV-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "12 mins",
+    "3": "16 mins",
+    "4": "20 mins"
+  },
+  "IngredientsIdList": [
+    "183",
+    "145",
+    "332",
+    "104",
+    "313",
+    "234",
+    "126",
+    "134",
+    "148",
+    "105"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "491-NV-CNTL-MAIN/491-NV-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1751655482
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#491-NV-CNTL-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "491-NV-CNTL-MAIN/491-NV-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "12 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "183",
+    "145",
+    "332",
+    "104",
+    "313",
+    "234",
+    "126",
+    "134",
+    "148",
+    "105"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Broccoli",
+    "Mushroom",
+    "Chicken (breast boneless)",
+    "Black pepper",
+    "Magic cube (chicken)",
+    "Mustard sauce",
+    "Fresh cream",
+    "Garlic",
+    "Onion",
+    "Butter"
+  ],
+  "TrayImage": "491-NV-CNTL-MAIN/491-NV-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mike's Chicken Diane ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "491-NV-CNTL-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Continental"
+}

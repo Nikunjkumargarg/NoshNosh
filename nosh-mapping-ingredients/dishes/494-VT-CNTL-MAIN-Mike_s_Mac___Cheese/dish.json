@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1752144991",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "494-VT-CNTL-MAIN/494-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "36 mins",
+    "2": "38 mins",
+    "3": "39 mins",
+    "4": "40 mins"
+  },
+  "IngredientsIdList": [
+    "323",
+    "415",
+    "290",
+    "365",
+    "111",
+    "105",
+    "104",
+    "219"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "494-VT-CNTL-MAIN/494-VT-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1752234826
+    }
+  ],
+  "MainIngredient": "Pasta",
+  "Tag": "INFO",
+  "SK": "INFO#494-VT-CNTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "494-VT-CNTL-MAIN/494-VT-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "40 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "323",
+    "415",
+    "290",
+    "365",
+    "111",
+    "105",
+    "104",
+    "219"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Elbow macaroni",
+    "Cheddar cheese",
+    "Whole milk",
+    "Parmesan cheese",
+    "Processed cheese",
+    "Butter",
+    "Black pepper",
+    "Nutmeg"
+  ],
+  "TrayImage": "494-VT-CNTL-MAIN/494-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mike's Mac & Cheese",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "494-VT-CNTL-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Creamy",
+  "Category": "Wholemeal"
+}

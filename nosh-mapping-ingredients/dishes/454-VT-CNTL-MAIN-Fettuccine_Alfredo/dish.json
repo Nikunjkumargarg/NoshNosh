@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1744961095",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "454-VT-CNTL-MAIN/454-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "26 mins",
+    "2": "29 mins",
+    "3": "29 mins",
+    "4": "31 mins"
+  },
+  "IngredientsIdList": [
+    "419",
+    "365",
+    "126",
+    "206",
+    "134",
+    "148",
+    "105"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "454-VT-CNTL-MAIN/454-VT-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1745401880
+    }
+  ],
+  "MainIngredient": "Pasta",
+  "Tag": "INFO",
+  "SK": "INFO#454-VT-CNTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "454-VT-CNTL-MAIN/454-VT-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "419",
+    "365",
+    "126",
+    "206",
+    "134",
+    "148",
+    "105"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669652",
+  "Ingredients": [
+    "Fettuccine a nino",
+    "Parmesan cheese",
+    "Fresh cream",
+    "Parsley",
+    "Garlic",
+    "Onion",
+    "Butter"
+  ],
+  "TrayImage": "454-VT-CNTL-MAIN/454-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Fettuccine Alfredo",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "454-VT-CNTL-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

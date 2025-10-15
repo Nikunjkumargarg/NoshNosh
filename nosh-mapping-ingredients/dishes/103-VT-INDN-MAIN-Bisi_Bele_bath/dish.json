@@ -1,0 +1,112 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 25,
+  "DishImage": "103-VT-INDN-MAIN/103-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "49 mins",
+    "2": "51 mins",
+    "3": "52 mins",
+    "4": "53 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "170",
+    "108",
+    "152",
+    "217",
+    "167",
+    "274",
+    "161",
+    "122",
+    "135",
+    "280",
+    "130",
+    "128",
+    "202"
+  ],
+  "averageRating": 4.08,
+  "LandscapeImage": "103-VT-INDN-MAIN/103-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1744789687
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1744795660
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#103-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ff006897-556e-4c65-80a6-6babcc9963b1"
+  ],
+  "PortraitImage": "103-VT-INDN-MAIN/103-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "The name \"Bisibele Bath\" literally translates to \"hot lentil rice\" in Kannada, the language spoken in Karnataka. \"Bisi\" means hot, \"bele\" means lentil, and \"bath\" refers to rice. ",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "53 mins",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "170",
+    "108",
+    "152",
+    "172",
+    "209",
+    "274",
+    "161",
+    "122",
+    "280",
+    "130",
+    "128",
+    "202"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Onion",
+    "Tomato",
+    "Carrot",
+    "Green peas",
+    "Toor daal",
+    "Tamarind",
+    "Bisibele bath masala",
+    "Rice",
+    "Coriander leaves",
+    "Roasted peanuts",
+    "Dry chili",
+    "Curry leaves",
+    "Hing"
+  ],
+  "TrayImage": "103-VT-INDN-MAIN/103-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Bisi Bele bath",
+  "DishDescription": "Bisibele Bath is a traditional South Indian rice dish that hails from the state of Karnataka. It's a flavorful and aromatic one-pot meal that combines rice, lentils, assorted vegetables, and a blend of spices and often served with curd or raita.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "103-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

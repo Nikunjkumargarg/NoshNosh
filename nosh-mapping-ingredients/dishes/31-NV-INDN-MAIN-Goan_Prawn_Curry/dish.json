@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 11,
+  "DishImage": "31-NV-INDN-MAIN/31-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "31 mins",
+    "3": "35 mins",
+    "4": "41 mins"
+  },
+  "averageRating": 4.64,
+  "LandscapeImage": "31-NV-INDN-MAIN/31-NV-INDN-MAIN-LND.webp",
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#31-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "31-NV-INDN-MAIN/31-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Goan prawn curry bears significant Portuguese influence due to centuries of colonial rule.",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "22 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "128",
+    "155",
+    "162",
+    "121",
+    "208",
+    "190",
+    "166",
+    "134",
+    "170",
+    "167",
+    "119",
+    "168",
+    "216"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "Curry leaves",
+    "Prawns",
+    "Salt",
+    "Coconut milk powder",
+    "Kashmiri chilli",
+    "Coconut grated",
+    "Sugar",
+    "Garlic",
+    "Tomato",
+    "Tamarind paste",
+    "Cinnamon",
+    "Coriander seeds",
+    "Black peppercorn"
+  ],
+  "TrayImage": "31-NV-INDN-MAIN/31-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Goan Prawn Curry",
+  "DishDescription": "Goan prawn curry, also known as \"Ambot Tik,\" is a flavorful and spicy curry which combines fresh prawns with a rich and aromatic sauce made from a blend of traditional Indian spices and coconut milk. ",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "2-1",
+    "2-1",
+    "1-1",
+    "4-1"
+  ],
+  "DishID": "31-NV-INDN-MAIN",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Creamy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "marination",
+    "grinding"
+  ]
+}

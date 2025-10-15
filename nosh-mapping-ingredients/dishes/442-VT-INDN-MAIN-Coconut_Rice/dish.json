@@ -1,0 +1,78 @@
+{
+  "CreatedOn": "1742552054",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "442-VT-INDN-MAIN/442-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "11 mins",
+    "2": "13 mins"
+  },
+  "IngredientsIdList": [
+    "412",
+    "190",
+    "166",
+    "109",
+    "128",
+    "135"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "442-VT-INDN-MAIN/442-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742552302
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#442-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "b1770a30-1ea6-4a6f-9cca-ee673b5ca41c"
+  ],
+  "PortraitImage": "442-VT-INDN-MAIN/442-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "13 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "412",
+    "190",
+    "166",
+    "109",
+    "128",
+    "135",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Cooked rice",
+    "Coconut grated",
+    "Sugar",
+    "Cashews",
+    "Curry leaves",
+    "Ghee",
+    "Green chilli"
+  ],
+  "TrayImage": "442-VT-INDN-MAIN/442-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Coconut Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "442-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

@@ -1,0 +1,64 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "1",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "135-VT-INDN-MAIN/135-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "55 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "135-VT-INDN-MAIN/135-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748502692
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748503182
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#135-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "135-VT-INDN-MAIN/135-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "55 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "148",
+    "171"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Tomato",
+    "Onion",
+    "Tomato sauce"
+  ],
+  "TrayImage": "135-VT-INDN-MAIN/135-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "dev_testing_2",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "135-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Spicy",
+  "Category": "Breakfast",
+  "PreparationTags": []
+}

@@ -1,0 +1,66 @@
+{
+  "CreatedOn": "1735201395",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "357-VT-INDN-MAIN/357-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "40 mins",
+    "2": "40 mins",
+    "3": "41 mins",
+    "4": "46 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "357-VT-INDN-MAIN/357-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1738565568
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#357-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "357-VT-INDN-MAIN/357-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "46 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "376",
+    "305",
+    "298",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Sweet potato ",
+    "Broad beans (papdi)",
+    "Sambar masala",
+    "Curry leaves"
+  ],
+  "TrayImage": "357-VT-INDN-MAIN/357-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Avarakkai & Sweet Potato Curry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "357-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

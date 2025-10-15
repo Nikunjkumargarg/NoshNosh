@@ -1,0 +1,51 @@
+{
+  "CreatedOn": "1752824465",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "504-VT-INDN-DESS/504-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "8 min"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "504-VT-INDN-DESS/504-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#504-VT-INDN-DESS",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "504-VT-INDN-DESS/504-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "8 min",
+  "PrepDifficulty": "Hard",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "270",
+    "337",
+    "219"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Jaggery",
+    "Cardamom powder",
+    "Nutmeg"
+  ],
+  "TrayImage": "504-VT-INDN-DESS/504-VT-INDN-DESS-TRY.webp",
+  "isPublished": false,
+  "DishName": "Puran (Filling For Puran Poli)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "504-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Savoury",
+  "Category": "Dessert"
+}

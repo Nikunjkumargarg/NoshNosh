@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "10-VT-INDN-MAIN/10-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "45 mins",
+    "2": "47 mins",
+    "3": "49 mins",
+    "4": "50 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "10-VT-INDN-MAIN/10-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Leafy",
+  "Tag": "INFO",
+  "SK": "INFO#10-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "10-VT-INDN-MAIN/10-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "50 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "170",
+    "184",
+    "373",
+    "148",
+    "134",
+    "138",
+    "119",
+    "211",
+    "102"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Tomato",
+    "Sweet corn",
+    "Blanched spinach puree",
+    "Onion",
+    "Garlic",
+    "Green chilli",
+    "Cinnamon",
+    "Green cardamom",
+    "Bay leaf"
+  ],
+  "TrayImage": "10-VT-INDN-MAIN/10-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Palak Corn",
+  "DishDescription": "A delightful variation of the classic Indian dish Palak Paneer. Instead of paneer (Indian cottage cheese), sweet corn kernels are used as the primary ingredient along with spinach (palak) to create a delicious and nutritious dish.",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "1-1",
+    "4-1"
+  ],
+  "DishID": "10-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "blanching",
+    "grinding"
+  ]
+}

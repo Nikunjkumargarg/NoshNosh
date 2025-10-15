@@ -1,0 +1,67 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 8,
+  "DishImage": "180-VT-INDN-DESS/180-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "24 mins",
+    "2": "25 mins",
+    "3": "40 mins",
+    "4": "46 mins"
+  },
+  "averageRating": 4.5,
+  "MainIngredient": "Milk",
+  "Tag": "INFO",
+  "SK": "INFO#180-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "46 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "289",
+    "290",
+    "166",
+    "256",
+    "109",
+    "341",
+    "337"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Saffron",
+    "Whole milk",
+    "Sugar",
+    "Almonds",
+    "Cashews",
+    "Pistachio",
+    "Cardamom powder"
+  ],
+  "TrayImage": "180-VT-INDN-DESS/180-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Basundi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "180-VT-INDN-DESS",
+  "Flavor1": "Creamy",
+  "Flavor2": "Sweet",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

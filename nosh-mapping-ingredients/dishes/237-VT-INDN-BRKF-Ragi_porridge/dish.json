@@ -1,0 +1,63 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 4,
+  "DishImage": "237-VT-INDN-BRKF/237-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "17 mins",
+    "2": "17 mins",
+    "3": "18 mins",
+    "4": "22 mins"
+  },
+  "averageRating": 4.5,
+  "LandscapeImage": "237-VT-INDN-BRKF/237-VT-INDN-BRKF-LND.webp",
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#237-VT-INDN-BRKF",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "237-VT-INDN-BRKF/237-VT-INDN-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts"
+  ],
+  "CookTime": "22 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "290",
+    "270",
+    "256",
+    "337",
+    "363"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Whole milk",
+    "Jaggery",
+    "Almonds",
+    "Cardamom powder",
+    "Ragi flour"
+  ],
+  "TrayImage": "237-VT-INDN-BRKF/237-VT-INDN-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Ragi porridge",
+  "DishDescription": "Also known as ragi malt or ragi kanji, is a nutritious and wholesome dish popular in South India, particularly in Karnataka and Tamil Nadu.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "237-VT-INDN-BRKF",
+  "Flavor1": "Sweet",
+  "Flavor2": "Creamy",
+  "Category": "Breakfast"
+}

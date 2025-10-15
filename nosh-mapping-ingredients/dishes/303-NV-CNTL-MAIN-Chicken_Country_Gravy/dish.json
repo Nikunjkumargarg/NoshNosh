@@ -1,0 +1,78 @@
+{
+  "CreatedOn": "1730811674",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "303-NV-CNTL-MAIN/303-NV-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "15 mins",
+    "2": "17 mins",
+    "3": "22 mins",
+    "4": "27 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "303-NV-CNTL-MAIN/303-NV-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1730972071
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#303-NV-CNTL-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "303-NV-CNTL-MAIN/303-NV-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "27 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "381",
+    "104",
+    "382",
+    "317",
+    "126",
+    "111",
+    "105",
+    "134"
+  ],
+  "PrepTime": "5  mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Chicken mince",
+    "Black pepper",
+    "Spicy chicken sausage ",
+    "Refined flour (maida)",
+    "Fresh cream",
+    "Processed cheese",
+    "Butter",
+    "Garlic"
+  ],
+  "TrayImage": "303-NV-CNTL-MAIN/303-NV-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chicken Country Gravy",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "303-NV-CNTL-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Non-Veg"
+}

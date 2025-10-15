@@ -1,0 +1,90 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 10,
+  "DishImage": "27-VT-INDN-MAIN/27-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "22 mins",
+    "2": "24 mins",
+    "3": "26 mins",
+    "4": "27 mins"
+  },
+  "averageRating": 4.5,
+  "LandscapeImage": "27-VT-INDN-MAIN/27-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737632091
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#27-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "148",
+    "134",
+    "150",
+    "104",
+    "122",
+    "138",
+    "131",
+    "119",
+    "128"
+  ],
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "27-VT-INDN-MAIN/27-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "134",
+    "150",
+    "104",
+    "122",
+    "138",
+    "131",
+    "119",
+    "128"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Onion",
+    "Garlic",
+    "Paneer",
+    "Black pepper",
+    "Coriander leaves",
+    "Green chilli",
+    "Fennel seeds",
+    "Cinnamon",
+    "Curry leaves"
+  ],
+  "TrayImage": "27-VT-INDN-MAIN/27-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Pepper Paneer Fry",
+  "DishDescription": "A flavorful and aromatic dish inspired by the cuisine of the Chettinad region in Tamil Nadu, South India. ",
+  "Recipes": [
+    "2-1",
+    "2-1",
+    "4-1",
+    "1-1",
+    "3-1"
+  ],
+  "DishID": "27-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Appetizer"
+}

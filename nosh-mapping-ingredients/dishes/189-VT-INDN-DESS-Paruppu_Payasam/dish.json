@@ -1,0 +1,73 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "189-VT-INDN-DESS/189-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "16 mins",
+    "2": "18 mins",
+    "3": "22 mins",
+    "4": "36 mins"
+  },
+  "averageRating": 3.5,
+  "LandscapeImage": "189-VT-INDN-DESS/189-VT-INDN-DESS-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#189-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "189-VT-INDN-DESS/189-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "Parappu Payasam is commonly associated with Kerala and Tamil Nadu, similar desserts are prepared in other parts of South India and beyond.",
+  "Allergens": [
+    "Tree nuts"
+  ],
+  "CookTime": "36 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "217",
+    "270",
+    "210",
+    "109",
+    "159",
+    "267",
+    "337"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Moong dal",
+    "Jaggery",
+    "Coconut milk",
+    "Cashews",
+    "Raisins",
+    "Coconut chunks",
+    "Cardamom powder"
+  ],
+  "TrayImage": "189-VT-INDN-DESS/189-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Paruppu Payasam",
+  "DishDescription": "A traditional South Indian dessert made with moong dal (split yellow lentils), jaggery (unrefined cane sugar), coconut milk, and flavored with cardamom and garnished with nuts.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "189-VT-INDN-DESS",
+  "Flavor1": "Creamy",
+  "Flavor2": "Sweet",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

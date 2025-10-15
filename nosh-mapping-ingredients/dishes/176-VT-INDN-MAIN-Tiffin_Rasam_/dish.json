@@ -1,0 +1,77 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh -Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "176-VT-INDN-MAIN/176-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "19 mins",
+    "2": "22 mins",
+    "3": "26 mins",
+    "4": "32 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "176-VT-INDN-MAIN/176-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#176-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "237c71a1-2d70-4512-9f22-389d2ecde7f9"
+  ],
+  "PortraitImage": "176-VT-INDN-MAIN/176-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "32 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "340",
+    "167",
+    "172",
+    "122",
+    "104",
+    "128",
+    "134",
+    "202",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Tomato",
+    "Rasam powder",
+    "Tamarind paste",
+    "Toor daal",
+    "Coriander leaves",
+    "Black pepper",
+    "Curry leaves",
+    "Garlic",
+    "Hing",
+    "Green chilli"
+  ],
+  "TrayImage": "176-VT-INDN-MAIN/176-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tiffin Rasam ",
+  "DishDescription": "A flavorful and aromatic South Indian dish typically served as an accompaniment to breakfast or tiffin items like idli, dosa, vada, or pongal.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "176-VT-INDN-MAIN",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Tangy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "203-VT-INDN-MAIN/203-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "21 mins",
+    "2": "30 mins",
+    "3": "39 mins"
+  },
+  "averageRating": 4.33,
+  "LandscapeImage": "203-VT-INDN-MAIN/203-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#203-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "203-VT-INDN-MAIN/203-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "21 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "189",
+    "152",
+    "249",
+    "170",
+    "122",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669643",
+  "Ingredients": [
+    "Cabbage",
+    "Green peas",
+    "Amchur powder",
+    "Tomato",
+    "Coriander leaves",
+    "Green chilli"
+  ],
+  "TrayImage": "203-VT-INDN-MAIN/203-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Charmi's Cabbage Matar Sabzi",
+  "DishDescription": "A delicious and nutritious vegetable dish from the Gujarati cuisine of India made with finely shredded cabbage, green peas (matar), and a blend of aromatic spices. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "203-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Spicy",
+  "Category": "Sauteed Vegetable"
+}

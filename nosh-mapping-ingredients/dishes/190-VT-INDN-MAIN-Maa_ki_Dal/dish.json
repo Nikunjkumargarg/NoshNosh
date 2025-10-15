@@ -1,0 +1,75 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "190-VT-INDN-MAIN/190-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "21 mins",
+    "2": "24 mins",
+    "3": "30 mins",
+    "4": "33 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "190-VT-INDN-MAIN/190-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#190-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "b09923bc-56fd-409c-af0c-4830d40d60b8"
+  ],
+  "PortraitImage": "190-VT-INDN-MAIN/190-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Traditionally, maa ki dal is cooked slowly over a low flame for several hours, sometimes overnight, to achieve its rich and creamy texture. ",
+  "Allergens": [],
+  "CookTime": "33 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "301",
+    "135",
+    "140",
+    "102",
+    "138",
+    "134",
+    "137",
+    "148"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Tomato",
+    "Whole black urad dal",
+    "Ghee",
+    "Kasuri methi",
+    "Bay leaf",
+    "Green chilli",
+    "Garlic",
+    "Ginger",
+    "Onion"
+  ],
+  "TrayImage": "190-VT-INDN-MAIN/190-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Maa ki Dal",
+  "DishDescription": "Also known as Kaali Dal, is a rich and creamy lentil dish popular in North Indian cuisine. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "190-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Creamy",
+  "Category": "Wholemeal",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

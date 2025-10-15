@@ -1,0 +1,80 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 16,
+  "DishImage": "97-VT-INDN-BRKF/97-VT-INDN-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "13 mins",
+    "2": "13 mins",
+    "3": "14 mins",
+    "4": "15 mins"
+  },
+  "averageRating": 4.25,
+  "LandscapeImage": "97-VT-INDN-BRKF/97-VT-INDN-BRKF-LND.webp",
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#97-VT-INDN-BRKF",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "f049f59d-04a3-48a6-b366-17bd4ae25625"
+  ],
+  "PortraitImage": "97-VT-INDN-BRKF/97-VT-INDN-BRKF-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "15 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "167",
+    "190",
+    "146",
+    "127",
+    "130",
+    "270",
+    "153",
+    "122",
+    "110",
+    "174",
+    "151",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Tamarind paste",
+    "Coconut grated",
+    "Mustard",
+    "Cumin",
+    "Dry chili",
+    "Jaggery",
+    "Poha (medium)",
+    "Coriander leaves",
+    "Chana dal",
+    "Urad dal",
+    "Peanuts",
+    "Curry leaves"
+  ],
+  "TrayImage": "97-VT-INDN-BRKF/97-VT-INDN-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Gojju Avalakki",
+  "DishDescription": "Also known as tamarind-flavored flattened rice, is a traditional South Indian dish that originates from the state of Karnataka. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "97-VT-INDN-BRKF",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Breakfast",
+  "PreparationTags": [
+    "grinding"
+  ]
+}

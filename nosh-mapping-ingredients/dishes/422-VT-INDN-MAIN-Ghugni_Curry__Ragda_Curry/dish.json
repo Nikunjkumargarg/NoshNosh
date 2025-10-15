@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1740567527",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "422-VT-INDN-MAIN/422-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "43 mins",
+    "2": "45 mins",
+    "3": "46 mins",
+    "4": "48 mins"
+  },
+  "IngredientsIdList": [
+    "136",
+    "170",
+    "410",
+    "148",
+    "138",
+    "102",
+    "120"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "422-VT-INDN-MAIN/422-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1740568629
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#422-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "422-VT-INDN-MAIN/422-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "43 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "136",
+    "170",
+    "410",
+    "148",
+    "138",
+    "102",
+    "120"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Tomato",
+    "Dried white peas",
+    "Onion",
+    "Green chilli",
+    "Bay leaf",
+    "Cloves"
+  ],
+  "TrayImage": "422-VT-INDN-MAIN/422-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Ghugni Curry/ Ragda Curry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "422-VT-INDN-MAIN",
+  "Flavor1": "Tangy",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

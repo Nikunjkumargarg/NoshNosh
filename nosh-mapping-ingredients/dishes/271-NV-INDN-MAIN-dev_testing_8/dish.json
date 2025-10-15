@@ -1,0 +1,48 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "nosh",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "271-NV-INDN-MAIN/271-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "30 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "271-NV-INDN-MAIN/271-NV-INDN-MAIN-LND.webp",
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#271-NV-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "271-NV-INDN-MAIN/271-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "30 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "271-NV-INDN-MAIN/271-NV-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "dev_testing_8",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "271-NV-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Veg",
+  "PreparationTags": []
+}

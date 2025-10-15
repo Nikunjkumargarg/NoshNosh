@@ -1,0 +1,79 @@
+{
+  "CreatedOn": "1742803839",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "451-NV-ONTL-MAIN/451-NV-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "18 mins"
+  },
+  "IngredientsIdList": [
+    "332",
+    "245",
+    "104",
+    "412",
+    "134",
+    "137"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "451-NV-ONTL-MAIN/451-NV-ONTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742807129
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#451-NV-ONTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "451-NV-ONTL-MAIN/451-NV-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Wheat",
+    "Soya"
+  ],
+  "CookTime": "14 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "332",
+    "245",
+    "104",
+    "412",
+    "165",
+    "134",
+    "137"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Chicken (breast boneless)",
+    "Dark soya sauce",
+    "Black pepper",
+    "Cooked rice",
+    "Spring onion",
+    "Garlic",
+    "Ginger"
+  ],
+  "TrayImage": "451-NV-ONTL-MAIN/451-NV-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Chicken Fried Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "451-NV-ONTL-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Wholemeal"
+}

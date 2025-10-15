@@ -1,0 +1,93 @@
+{
+  "CreatedOn": "1756380750",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "539-VT-INDN-DESS/539-VT-INDN-DESS-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "26 mins",
+    "2": "39 mins",
+    "3": "55 mins",
+    "4": "61 mins"
+  },
+  "IngredientsIdList": [
+    "166",
+    "290",
+    "289",
+    "109",
+    "159",
+    "256",
+    "337",
+    "425"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "539-VT-INDN-DESS/539-VT-INDN-DESS-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1756527166
+    }
+  ],
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#539-VT-INDN-DESS",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "ca9871ce-2dde-4d3e-9fec-24f4250c15cb"
+  ],
+  "PortraitImage": "539-VT-INDN-DESS/539-VT-INDN-DESS-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk",
+    "Tree nuts"
+  ],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "166",
+    "290",
+    "289",
+    "109",
+    "159",
+    "256",
+    "337",
+    "425"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Dessert",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Sugar",
+    "Whole milk",
+    "Saffron",
+    "Cashews",
+    "Raisins",
+    "Almonds",
+    "Cardamom powder",
+    "Makhana/foxnuts (big)"
+  ],
+  "TrayImage": "539-VT-INDN-DESS/539-VT-INDN-DESS-TRY.webp",
+  "isPublished": true,
+  "DishName": "Makhana Kheer",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "539-VT-INDN-DESS",
+  "Flavor1": "Sweet",
+  "Flavor2": "Nutty",
+  "Category": "Dessert",
+  "PreparationTags": [
+    "Roasting",
+    "Soaking"
+  ]
+}

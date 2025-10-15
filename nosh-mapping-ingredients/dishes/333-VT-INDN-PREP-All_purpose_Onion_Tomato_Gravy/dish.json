@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1732872717",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "333-VT-INDN-PREP/333-VT-INDN-PREP-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "39 mins",
+    "2": "41 mins",
+    "3": "46 mins",
+    "4": "56 mins"
+  },
+  "averageRating": 3,
+  "LandscapeImage": "333-VT-INDN-PREP/333-VT-INDN-PREP-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1733120329
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#333-VT-INDN-PREP",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "b62238e3-aebc-4dcb-b526-b296f6de68da"
+  ],
+  "PortraitImage": "333-VT-INDN-PREP/333-VT-INDN-PREP-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "56 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "136",
+    "170",
+    "208",
+    "109",
+    "122",
+    "126",
+    "119",
+    "102",
+    "211"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Preparations",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Onion",
+    "Ginger garlic paste",
+    "Tomato",
+    "Kashmiri chilli",
+    "Cashews",
+    "Coriander leaves",
+    "Fresh cream",
+    "Cinnamon",
+    "Bay leaf",
+    "Green cardamom"
+  ],
+  "TrayImage": "333-VT-INDN-PREP/333-VT-INDN-PREP-TRY.webp",
+  "isPublished": true,
+  "DishName": "All purpose Onion Tomato Gravy",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "333-VT-INDN-PREP",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Preparations",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

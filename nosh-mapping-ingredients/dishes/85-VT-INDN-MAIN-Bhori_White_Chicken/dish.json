@@ -1,0 +1,90 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 5,
+  "DishImage": "85-VT-INDN-MAIN/85-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "19 mins",
+    "2": "21 mins",
+    "3": "37 mins",
+    "4": "37 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "85-VT-INDN-MAIN/85-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#85-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "5765fb50-f16c-412d-b24d-0f019c25075c"
+  ],
+  "PortraitImage": "85-VT-INDN-MAIN/85-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "37 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "112",
+    "168",
+    "162",
+    "136",
+    "127",
+    "120",
+    "211",
+    "216",
+    "119",
+    "148",
+    "109",
+    "126",
+    "140",
+    "166",
+    "138"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669643",
+  "Ingredients": [
+    "Chicken (curry cut)",
+    "Coriander seeds",
+    "Salt",
+    "Ginger garlic paste",
+    "Cumin",
+    "Cloves",
+    "Green cardamom",
+    "Black peppercorn",
+    "Cinnamon",
+    "Onion",
+    "Cashews",
+    "Fresh cream",
+    "Kasuri methi",
+    "Sugar",
+    "Green chilli"
+  ],
+  "TrayImage": "85-VT-INDN-MAIN/85-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Bhori White Chicken",
+  "DishDescription": "",
+  "Recipes": [
+    "2-1",
+    "1-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "85-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Creamy",
+  "Category": "Curries Non-Veg",
+  "PreparationTags": [
+    "soaking",
+    "grinding",
+    "marination"
+  ]
+}

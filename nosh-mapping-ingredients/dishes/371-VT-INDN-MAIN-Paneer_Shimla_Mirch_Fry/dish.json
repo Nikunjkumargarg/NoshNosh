@@ -1,0 +1,140 @@
+{
+  "CreatedOn": "1737019854",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "371-VT-INDN-MAIN/371-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "18 mins",
+    "2": "23 mins",
+    "3": "24 mins",
+    "4": "31 mins"
+  },
+  "IngredientsIdList": [
+    "106",
+    "170",
+    "150",
+    "122",
+    "138",
+    "134",
+    "148"
+  ],
+  "averageRating": 5,
+  "LandscapeImage": "371-VT-INDN-MAIN/371-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737636019
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737686062
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737686131
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737686155
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737694577
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737696463
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737696494
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1737699868
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1737699896
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737718821
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1737954411
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#371-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "106",
+    "170",
+    "150",
+    "122",
+    "138",
+    "134",
+    "148"
+  ],
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "371-VT-INDN-MAIN/371-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "106",
+    "170",
+    "150",
+    "122",
+    "138",
+    "134",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669658",
+  "Ingredients": [
+    "Capsicum",
+    "Tomato",
+    "Paneer",
+    "Coriander leaves",
+    "Green chilli",
+    "Garlic",
+    "Onion"
+  ],
+  "TrayImage": "371-VT-INDN-MAIN/371-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Paneer Shimla Mirch Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "371-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Sauteed Vegetable"
+}

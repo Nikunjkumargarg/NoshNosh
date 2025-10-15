@@ -1,0 +1,73 @@
+{
+  "CreatedOn": "1757663371",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": "0",
+  "Region": [],
+  "ReviewCount": "0",
+  "DishImage": "559-EG-ONTL-SAUC/559-EG-ONTL-SAUC-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "30 mins",
+    "2": "31 mins",
+    "3": "43 mins"
+  },
+  "IngredientsIdList": [
+    "447",
+    "352",
+    "417",
+    "366"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "559-EG-ONTL-SAUC/559-EG-ONTL-SAUC-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1757671622
+    }
+  ],
+  "MainIngredient": "Coconut",
+  "Tag": "INFO",
+  "SK": "INFO#559-EG-ONTL-SAUC",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "559-EG-ONTL-SAUC/559-EG-ONTL-SAUC-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Eggs"
+  ],
+  "CookTime": "30 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Eggetarian",
+  "IngredientIds": [
+    "447",
+    "352",
+    "417",
+    "366"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Sauces",
+  "LastUpdated": "1757674682",
+  "Ingredients": [
+    "Pandan leaf",
+    "Vanilla extract",
+    "Palm sugar",
+    "Egg yolk"
+  ],
+  "TrayImage": "559-EG-ONTL-SAUC/559-EG-ONTL-SAUC-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kaya Jam ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1"
+  ],
+  "DishID": "559-EG-ONTL-SAUC",
+  "Flavor1": "Creamy",
+  "Flavor2": "Earthy",
+  "Category": "Sauces",
+  "PreparationTags": []
+}

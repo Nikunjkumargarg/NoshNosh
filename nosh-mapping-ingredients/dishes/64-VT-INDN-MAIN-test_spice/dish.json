@@ -1,0 +1,86 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 21,
+  "DishImage": "64-VT-INDN-MAIN/64-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "1 mins"
+  },
+  "averageRating": 4.86,
+  "LandscapeImage": "64-VT-INDN-MAIN/64-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1730110869
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1731064081
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1739520643
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1739520764
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1746705416
+    },
+    {
+      "action": "Published",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748508829
+    },
+    {
+      "action": "Unpublished",
+      "editor": "jayrajsinh@euphotic.io",
+      "timestamp": 1748509489
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#64-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "64-VT-INDN-MAIN/64-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "1 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Tomato",
+    "Onion"
+  ],
+  "TrayImage": "64-VT-INDN-MAIN/64-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "test spice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "64-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Spicy",
+  "Category": "Breakfast"
+}

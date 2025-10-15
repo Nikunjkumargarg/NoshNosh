@@ -1,0 +1,86 @@
+{
+  "CreatedOn": "1757585925",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "556-VT-INDN-MAIN/556-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "29 mins",
+    "2": "32 mins",
+    "3": "34 mins",
+    "4": "37 mins"
+  },
+  "IngredientsIdList": [
+    "154",
+    "138",
+    "166",
+    "198",
+    "333"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "556-VT-INDN-MAIN/556-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757661598
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757663528
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757670221
+    }
+  ],
+  "MainIngredient": "Potato",
+  "Tag": "INFO",
+  "SK": "INFO#556-VT-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "556-VT-INDN-MAIN/556-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "29 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "154",
+    "138",
+    "166",
+    "198",
+    "333"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757670222",
+  "Ingredients": [
+    "Potato",
+    "Green chilli",
+    "Sugar",
+    "Mustard oil",
+    "Kalonji (nigella seeds)"
+  ],
+  "TrayImage": "556-VT-INDN-MAIN/556-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Aloo Chorchori",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "556-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg",
+  "PreparationTags": []
+}

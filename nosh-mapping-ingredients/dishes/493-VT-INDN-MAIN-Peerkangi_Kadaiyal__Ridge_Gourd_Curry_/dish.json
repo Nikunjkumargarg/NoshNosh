@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1752138939",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "493-VT-INDN-MAIN/493-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "59 mins",
+    "3": "60 mins",
+    "4": "61 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "299",
+    "298",
+    "148",
+    "128"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "493-VT-INDN-MAIN/493-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1752219603
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1752220389
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1752221433
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#493-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "493-VT-INDN-MAIN/493-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "61 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "299",
+    "298",
+    "148",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Tomato",
+    "Ridge gourd (turai)",
+    "Sambar masala",
+    "Onion",
+    "Curry leaves"
+  ],
+  "TrayImage": "493-VT-INDN-MAIN/493-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Peerkangi Kadaiyal (Ridge Gourd Curry)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "493-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Tangy",
+  "Category": "Curries Veg"
+}

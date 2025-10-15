@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1740317790",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "411-VT-INDN-APTR/411-VT-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "23 mins",
+    "2": "30 mins",
+    "3": "37 mins",
+    "4": "43 mins"
+  },
+  "IngredientsIdList": [
+    "259",
+    "243",
+    "254",
+    "122",
+    "104",
+    "168",
+    "134",
+    "148"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "411-VT-INDN-APTR/411-VT-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1740986074
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#411-VT-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "411-VT-INDN-APTR/411-VT-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "43 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "259",
+    "243",
+    "254",
+    "122",
+    "104",
+    "168",
+    "134",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Appetizer",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Baby corn",
+    "Ketchup",
+    "Chat masala",
+    "Coriander leaves",
+    "Black pepper",
+    "Coriander seeds",
+    "Garlic",
+    "Onion"
+  ],
+  "TrayImage": "411-VT-INDN-APTR/411-VT-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dhaniya Baby Corn",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "411-VT-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer"
+}

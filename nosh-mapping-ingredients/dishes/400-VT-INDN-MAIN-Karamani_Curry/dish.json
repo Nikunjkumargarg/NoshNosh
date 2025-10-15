@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1739955268",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "400-VT-INDN-MAIN/400-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "21 mins",
+    "2": "27 mins",
+    "3": "31 mins",
+    "4": "35 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "136",
+    "300",
+    "138",
+    "190",
+    "128",
+    "202",
+    "164"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "400-VT-INDN-MAIN/400-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1739962234
+    }
+  ],
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#400-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "400-VT-INDN-MAIN/400-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "35 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "300",
+    "138",
+    "190",
+    "128",
+    "202",
+    "164"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669660",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Black-eyed pea (lobia)",
+    "Green chilli",
+    "Coconut grated",
+    "Curry leaves",
+    "Hing",
+    "Shallots"
+  ],
+  "TrayImage": "400-VT-INDN-MAIN/400-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Karamani Curry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "400-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

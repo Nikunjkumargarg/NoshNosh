@@ -1,0 +1,72 @@
+{
+  "CreatedOn": "1732268612",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 2,
+  "DishImage": "319-NV-CNTL-APTR/319-NV-CNTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "15 mins",
+    "3": "16 mins",
+    "4": "25 mins"
+  },
+  "averageRating": 3,
+  "LandscapeImage": "319-NV-CNTL-APTR/319-NV-CNTL-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1732270414
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#319-NV-CNTL-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "319-NV-CNTL-APTR/319-NV-CNTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "25 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "207",
+    "240",
+    "104",
+    "134",
+    "393",
+    "105"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Chicken (thigh boneless)",
+    "Pasta seasoning",
+    "Black pepper",
+    "Garlic",
+    "Rosemary",
+    "Butter"
+  ],
+  "TrayImage": "319-NV-CNTL-APTR/319-NV-CNTL-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Garlic & Rosemary Chicken",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "319-NV-CNTL-APTR",
+  "Flavor1": "Garlicky",
+  "Flavor2": "Earthy",
+  "Category": "Appetizer"
+}

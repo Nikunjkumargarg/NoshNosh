@@ -1,0 +1,67 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "163-VT-CNTL-BRKF/163-VT-CNTL-BRKF-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "15 mins",
+    "2": "18 mins",
+    "3": "21 mins",
+    "4": "23 mins"
+  },
+  "averageRating": 5,
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#163-VT-CNTL-BRKF",
+  "Consistency": "Dry",
+  "DishTrivia": "The concept of granola can be traced back to the 1860s, when Dr. James Caleb Jackson, a vegetarian physician, created a breakfast cereal called \"granula\" made from graham flour. ",
+  "Allergens": [
+    "Tree nuts",
+    "Milk"
+  ],
+  "CookTime": "23 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "105",
+    "330",
+    "327",
+    "256",
+    "328",
+    "255",
+    "329",
+    "159"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669656",
+  "Ingredients": [
+    "Butter",
+    "Cinnamon powder",
+    "Rolled oats",
+    "Almonds",
+    "Walnuts",
+    "Honey",
+    "Dried cranberries",
+    "Raisins"
+  ],
+  "TrayImage": "163-VT-CNTL-BRKF/163-VT-CNTL-BRKF-TRY.webp",
+  "isPublished": true,
+  "DishName": "Fruit & Nut Granola",
+  "DishDescription": "A wholesome and nutritious breakfast or snack option made with a combination of rolled oats, dried fruits, nuts, seeds, sweeteners, and flavorings.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "163-VT-CNTL-BRKF",
+  "Flavor1": "Sweet",
+  "Flavor2": "Nutty",
+  "Category": "Breakfast"
+}

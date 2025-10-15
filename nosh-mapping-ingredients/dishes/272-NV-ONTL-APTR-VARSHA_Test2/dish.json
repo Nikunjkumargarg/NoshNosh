@@ -1,0 +1,147 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "VP",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "272-NV-ONTL-APTR/272-NV-ONTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "5 mins",
+    "2": "5 mins",
+    "3": "5 mins",
+    "4": "5 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "272-NV-ONTL-APTR/272-NV-ONTL-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1728904290
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1732261710
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1732276801
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1733471703
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1737629283
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1738660036
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748421881
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748424861
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748520946
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1748598712
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1752584925
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1754477145
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755692896
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755762098
+    },
+    {
+      "action": "Unpublished",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1755769899
+    },
+    {
+      "action": "Published",
+      "editor": "varsha@euphotic.io",
+      "timestamp": 1756366305
+    },
+    {
+      "action": "Published",
+      "editor": "sudeep@euphotic.io",
+      "timestamp": 1756367726
+    }
+  ],
+  "MainIngredient": "Coconut",
+  "Tag": "INFO",
+  "SK": "INFO#272-NV-ONTL-APTR",
+  "IngredientsIds": [
+    "316",
+    "263"
+  ],
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "272-NV-ONTL-APTR/272-NV-ONTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "5 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "316",
+    "263"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Appetizer",
+  "LastUpdated": "1757669655",
+  "Ingredients": [
+    "White pepper powder",
+    "Okra/lady finger"
+  ],
+  "TrayImage": "272-NV-ONTL-APTR/272-NV-ONTL-APTR-TRY.webp",
+  "isPublished": false,
+  "DishName": "VARSHA_Test2",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "4-1",
+    "3-1"
+  ],
+  "DishID": "272-NV-ONTL-APTR",
+  "Flavor1": "Tangy",
+  "Flavor2": "Sweet",
+  "Category": "Continental",
+  "PreparationTags": []
+}

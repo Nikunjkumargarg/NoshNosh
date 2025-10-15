@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "114-VT-INDN-MAIN/114-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "41 mins",
+    "2": "46 mins",
+    "3": "50 mins",
+    "4": "53 mins"
+  },
+  "averageRating": 4.67,
+  "LandscapeImage": "114-VT-INDN-MAIN/114-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#114-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "114-VT-INDN-MAIN/114-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "53 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "185",
+    "190",
+    "127",
+    "138",
+    "217",
+    "202",
+    "122",
+    "110",
+    "174",
+    "258",
+    "130",
+    "128"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Bottle gourd",
+    "Coconut grated",
+    "Cumin",
+    "Green chilli",
+    "Moong dal",
+    "Hing",
+    "Coriander leaves",
+    "Chana dal",
+    "Urad dal",
+    "Coconut oil",
+    "Dry chili",
+    "Curry leaves"
+  ],
+  "TrayImage": "114-VT-INDN-MAIN/114-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Sorakkai Kootu",
+  "DishDescription": "Also known as bottle gourd curry, is a traditional South Indian dish made with bottle gourd (sorakkai), spices, and coconut.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "114-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "grinding"
+  ]
+}

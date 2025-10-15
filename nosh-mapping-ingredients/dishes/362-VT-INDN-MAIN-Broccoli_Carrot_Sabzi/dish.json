@@ -1,0 +1,69 @@
+{
+  "CreatedOn": "1736332818",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "362-VT-INDN-MAIN/362-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "36 mins",
+    "2": "38 mins",
+    "3": "46 mins",
+    "4": "55 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "362-VT-INDN-MAIN/362-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1737630739
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#362-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "108",
+    "183",
+    "134"
+  ],
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "362-VT-INDN-MAIN/362-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "36 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "108",
+    "183",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669659",
+  "Ingredients": [
+    "Carrot",
+    "Broccoli",
+    "Garlic"
+  ],
+  "TrayImage": "362-VT-INDN-MAIN/362-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Broccoli Carrot Sabzi",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "362-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Garlicky",
+  "Category": "Sauteed Vegetable"
+}

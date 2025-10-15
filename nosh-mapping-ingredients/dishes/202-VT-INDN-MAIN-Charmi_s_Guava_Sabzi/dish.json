@@ -1,0 +1,63 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "202-VT-INDN-MAIN/202-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "29 mins",
+    "2": "43 mins",
+    "3": "53 mins",
+    "4": "54 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "202-VT-INDN-MAIN/202-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#202-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "202-VT-INDN-MAIN/202-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "29 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "349",
+    "137",
+    "270",
+    "122",
+    "202",
+    "138"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669646",
+  "Ingredients": [
+    "Guava",
+    "Ginger",
+    "Jaggery",
+    "Coriander leaves",
+    "Hing",
+    "Green chilli"
+  ],
+  "TrayImage": "202-VT-INDN-MAIN/202-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Charmi's Guava Sabzi",
+  "DishDescription": "A unique and flavorful dish made with ripe guavas. It's a popular recipe in Indian cuisine, particularly in regions where guavas are abundant.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "202-VT-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Earthy",
+  "Category": "Curries Veg"
+}

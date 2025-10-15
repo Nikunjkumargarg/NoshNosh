@@ -1,0 +1,46 @@
+{
+  "CreatedOn": "1753961734",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "517-NV-INDN-MAIN/517-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "31 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": null,
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#517-NV-INDN-MAIN",
+  "Consistency": "Dry",
+  "PortraitImage": null,
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "148"
+  ],
+  "PrepTime": "10 mins",
+  "IngredientDependent": false,
+  "Course": "Main",
+  "LastUpdated": "1757669648",
+  "Ingredients": [
+    "Onion"
+  ],
+  "TrayImage": "517-NV-INDN-MAIN/517-NV-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Kerala Style Chicken Roast",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "517-NV-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Non-Veg"
+}

@@ -1,0 +1,100 @@
+{
+  "CreatedOn": "1742547789",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "439-NV-INDN-MAIN/439-NV-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "28 mins",
+    "2": "33 mins",
+    "3": "40 mins",
+    "4": "43 mins"
+  },
+  "IngredientsIdList": [
+    "170",
+    "136",
+    "122",
+    "155",
+    "148",
+    "138",
+    "128",
+    "131"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "439-NV-INDN-MAIN/439-NV-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742808183
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742808412
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1742809906
+    }
+  ],
+  "MainIngredient": "Marine",
+  "Tag": "INFO",
+  "SK": "INFO#439-NV-INDN-MAIN",
+  "Consistency": "Semi-gravy",
+  "DishCategories": [],
+  "PortraitImage": "439-NV-INDN-MAIN/439-NV-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Shellfish"
+  ],
+  "CookTime": "33 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "122",
+    "155",
+    "162",
+    "173",
+    "148",
+    "138",
+    "128",
+    "131"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Coriander leaves",
+    "Prawns",
+    "Salt",
+    "Turmeric",
+    "Onion",
+    "Green chilli",
+    "Curry leaves",
+    "Fennel seeds"
+  ],
+  "TrayImage": "439-NV-INDN-MAIN/439-NV-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Tamil Prawn Thokku",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "439-NV-INDN-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Spicy",
+  "Category": "Curries Non-Veg"
+}

@@ -1,0 +1,83 @@
+{
+  "CreatedOn": "1733815297",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 25,
+  "DishImage": "340-VT-INDN-MAIN/340-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "37 mins",
+    "2": "39 mins",
+    "3": "61 mins",
+    "4": "62 mins"
+  },
+  "averageRating": 4.36,
+  "LandscapeImage": "340-VT-INDN-MAIN/340-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1734709319
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1734709484
+    },
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1734710110
+    },
+    {
+      "action": "Unpublished",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1757395741
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#340-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "0b39d256-d740-4be7-8675-7854edddbb92"
+  ],
+  "PortraitImage": "340-VT-INDN-MAIN/340-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "62 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "263",
+    "254",
+    "249",
+    "122"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Okra/lady finger",
+    "Chat masala",
+    "Amchur powder",
+    "Coriander leaves"
+  ],
+  "TrayImage": "340-VT-INDN-MAIN/340-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Bhindi Fry",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "340-VT-INDN-MAIN",
+  "Flavor1": "Spicy-sour",
+  "Flavor2": "Earthy",
+  "Category": "Sauteed Vegetable"
+}

@@ -1,0 +1,211 @@
+.title {
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.login-form {
+    margin: auto;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    border: rgb(131, 121, 121) 2px solid;
+    border-radius: 100px;
+    padding: 50px;
+}
+
+.login-input {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 10px;
+    box-sizing: border-box;
+    border: 2px solid rgb(219, 204, 204);
+    border-radius: 20px;
+    transition: width 0.4s ease-in-out;
+}
+
+.LoginPageButton {
+    display: inline-block;
+    padding: 8px 30px;
+    border: 2px solid #ff5827;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: #ff5827 !important;
+    color: white;
+    font-weight: normal;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.LoginPageButton:hover {
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+body {
+    min-height: 0vh !important;
+}
+
+.login-page {
+    background: url("../assets/background2.jpg") no-repeat center center fixed;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .admin-label {
+    display: flex;
+    align-items: center;
+    position: relative;
+    
+  }
+  
+  .admin-label input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .slider {
+    margin-left: 20px;
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+  }
+  
+  .slider:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    border-radius: 26px;
+    transition: .4s;
+  }
+  
+  .slider:after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: white;
+    top: 3px;
+    left: 3px;
+    transition: .4s;
+  }
+  
+  input:checked + .slider:before {
+    background-color: #ff5827;
+  }
+  
+  input:checked + .slider:after {
+    transform: translateX(24px);
+  } */
+
+.login-modes {
+    display: flex;
+    justify-content: space-between;
+    
+    margin-bottom: 20px;
+}
+
+.mode-button {
+    background-color: white;
+    border: none;
+    padding: 5px 20px;
+    margin: 0 10px;
+    width: 100%;
+    justify-content: center;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.mode-button:hover {
+    background-color: #ddd;
+    transform: scale(1.05);
+}
+
+.mode-button svg {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.LoginPageButton:hover {
+    background-color: #ff8c1a;
+}
+
+.mode-button.active {
+  background-color: #ff5827;
+  color: white;
+  transition: all 0.4s ease;
+}
+
+.animation-container {
+  position: relative;
+  justify-content: center;
+  left: 10px;
+  z-index: 2;
+  width: 600px;
+  height: 600px;
+  transition: transform 0.3s ease;
+}
+
+.animation-container.hide {
+  transform: translateX(-100%);
+}
+
+.error-message {
+  color: red;
+  font-weight: bold;
+  font-size: large;
+}
+
+.slider-container {
+  display: flex;
+  justify-content: center;
+  border-radius: 30px;
+  background-color: white;
+  margin-bottom: 20px;
+}
+
+.slider-button {
+  cursor: pointer;
+  background-color: white;
+  color: black;
+  border: none;
+  font-size: large;
+  font-weight: bold;
+  transition: background-color 0.5s, color 0.5s;
+  padding: 15px 40px;
+  border-radius: 30px;
+}
+
+.slider-button.active {
+  background-color: #ff5827;
+  color: white;
+}
+
+.forgot-password{
+  margin-top: 20px;
+  border: none;
+  font-size: large;
+  font-weight: 500;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.forgot-password:hover{
+  transform: scale(1.05);
+  cursor: pointer;
+}

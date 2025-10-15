@@ -1,0 +1,53 @@
+.btn {
+  background-color: #ff5827;
+  border: 2px solid #ff5827; 
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: large;
+  padding: 8px 20px;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background-color: #ff5827;
+  border: 2px solid #ff5827; 
+}
+
+.add_ingredient {
+  text-align: center;
+  color: #ff5827;
+  padding-bottom: 20px;
+  font-weight: 600;
+}
+
+.row {
+  margin-bottom: 25px;
+}
+
+.single-field-row .form-label {
+  display: block;
+}
+
+.double-field-row .col-md-6 {
+  flex: 0 0 50%;
+}
+
+.precision-field-row .col-md-4 {
+  flex: 0 0 50%;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.col-md-7 {
+  padding: 20px;
+  border: 0.8px solid lightgray;
+  border-radius: 15px;
+}
+
+.icon-block img {
+  max-width: 150px;
+  height: auto;
+}

@@ -1,0 +1,76 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 6,
+  "DishImage": "154-VT-CNTL-MAIN/154-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "68 mins",
+    "2": "81 mins",
+    "3": "90 mins",
+    "4": "99 mins"
+  },
+  "averageRating": 5,
+  "LandscapeImage": "154-VT-CNTL-MAIN/154-VT-CNTL-MAIN-LND.webp",
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#154-VT-CNTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "dfc1cec3-c4c7-4d81-b862-6a3aa638c1fb"
+  ],
+  "PortraitImage": "154-VT-CNTL-MAIN/154-VT-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "99 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "243",
+    "214",
+    "213",
+    "106",
+    "184",
+    "319",
+    "101",
+    "122",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669650",
+  "Ingredients": [
+    "Tomato",
+    "Ketchup",
+    "Red bellpepper",
+    "Yellow bellpepper",
+    "Capsicum",
+    "Sweet corn",
+    "Piri piri",
+    "Basmati rice",
+    "Coriander leaves",
+    "Garlic"
+  ],
+  "TrayImage": "154-VT-CNTL-MAIN/154-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Mexican Rice",
+  "DishDescription": "Also known as \"arroz rojo\" or \"Spanish rice,\" is a flavorful and aromatic dish that is a staple in Mexican cuisine.",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "154-VT-CNTL-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Tangy",
+  "Category": "Continental",
+  "PreparationTags": [
+    "soaking"
+  ]
+}

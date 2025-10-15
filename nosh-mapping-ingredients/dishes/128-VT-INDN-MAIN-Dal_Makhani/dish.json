@@ -1,0 +1,85 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 8,
+  "DishImage": "128-VT-INDN-MAIN/128-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "40 mins",
+    "3": "41 mins",
+    "4": "42 mins"
+  },
+  "averageRating": 4.5,
+  "LandscapeImage": "128-VT-INDN-MAIN/128-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#128-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "b09923bc-56fd-409c-af0c-4830d40d60b8"
+  ],
+  "PortraitImage": "128-VT-INDN-MAIN/128-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Traditionally, Dal Makhani is slow-cooked over a low flame for several hours. This prolonged cooking time allows the flavors to develop fully and the lentils to become soft and creamy.",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "42 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "170",
+    "136",
+    "157",
+    "110",
+    "301",
+    "105",
+    "126",
+    "140",
+    "134",
+    "102",
+    "119",
+    "211",
+    "120"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669649",
+  "Ingredients": [
+    "Tomato",
+    "Ginger garlic paste",
+    "Rajma",
+    "Chana dal",
+    "Whole black urad dal",
+    "Butter",
+    "Fresh cream",
+    "Kasuri methi",
+    "Garlic",
+    "Bay leaf",
+    "Cinnamon",
+    "Green cardamom",
+    "Cloves"
+  ],
+  "TrayImage": "128-VT-INDN-MAIN/128-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Dal Makhani",
+  "DishDescription": "Dal Makhani is a popular Indian dish originating from the Punjab region. It's a creamy and hearty lentil dish that's typically made with whole black lentils (urad dal), red kidney beans (rajma).",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "128-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

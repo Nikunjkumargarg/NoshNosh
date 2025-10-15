@@ -1,0 +1,48 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "dk",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "277-VT-INDN-MAIN/277-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "60 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "277-VT-INDN-MAIN/277-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Ghee-based",
+  "Tag": "INFO",
+  "SK": "INFO#277-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [],
+  "PortraitImage": "277-VT-INDN-MAIN/277-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "60 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    ""
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "fk"
+  ],
+  "TrayImage": "277-VT-INDN-MAIN/277-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "dev_testing_7",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "277-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Earthy",
+  "Category": "Appetizer",
+  "PreparationTags": []
+}

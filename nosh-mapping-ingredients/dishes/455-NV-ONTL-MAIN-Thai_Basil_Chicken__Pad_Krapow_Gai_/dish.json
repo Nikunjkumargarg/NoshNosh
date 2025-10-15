@@ -1,0 +1,94 @@
+{
+  "CreatedOn": "1744962705",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Oriental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "455-NV-ONTL-MAIN/455-NV-ONTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "18 mins",
+    "3": "21 mins",
+    "4": "12 mins"
+  },
+  "IngredientsIdList": [
+    "381",
+    "245",
+    "417",
+    "416",
+    "100",
+    "165",
+    "134",
+    "137",
+    "138",
+    "148"
+  ],
+  "averageRating": 0,
+  "LandscapeImage": "455-NV-ONTL-MAIN/455-NV-ONTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1745578948
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#455-NV-ONTL-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [],
+  "PortraitImage": "455-NV-ONTL-MAIN/455-NV-ONTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Soya",
+    "Wheat",
+    "Shellfish"
+  ],
+  "CookTime": "12 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "381",
+    "421",
+    "417",
+    "416",
+    "100",
+    "165",
+    "134",
+    "137",
+    "138",
+    "148"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Chicken mince",
+    "Premium dark soy sauce",
+    "Palm sugar",
+    "Oyster sauce",
+    "Basil",
+    "Spring onion",
+    "Garlic",
+    "Ginger",
+    "Green chilli",
+    "Onion"
+  ],
+  "TrayImage": "455-NV-ONTL-MAIN/455-NV-ONTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Thai Basil Chicken (Pad Krapow Gai)",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "455-NV-ONTL-MAIN",
+  "Flavor1": "Sweet-scipy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Non-Veg"
+}

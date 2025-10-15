@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 13,
+  "DishImage": "209-VT-INDN-MAIN/209-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "36 mins",
+    "2": "38 mins",
+    "3": "40 mins",
+    "4": "41 mins"
+  },
+  "averageRating": 4,
+  "LandscapeImage": "209-VT-INDN-MAIN/209-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Lentils",
+  "Tag": "INFO",
+  "SK": "INFO#209-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishCategories": [
+    "c596f56f-b92b-430c-83e6-c3569069d35f"
+  ],
+  "PortraitImage": "209-VT-INDN-MAIN/209-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "41 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "129",
+    "170",
+    "298",
+    "172",
+    "167",
+    "122",
+    "130",
+    "134",
+    "164",
+    "138",
+    "128",
+    "202"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669657",
+  "Ingredients": [
+    "Drumstick",
+    "Tomato",
+    "Sambar masala",
+    "Toor daal",
+    "Tamarind paste",
+    "Coriander leaves",
+    "Dry chili",
+    "Garlic",
+    "Shallots",
+    "Green chilli",
+    "Curry leaves",
+    "Hing"
+  ],
+  "TrayImage": "209-VT-INDN-MAIN/209-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Drumstick Sambar",
+  "DishDescription": "A popular South Indian dish made with lentils (usually toor dal), drumsticks (moringa pods), tamarind, and a blend of spices.",
+  "Recipes": [
+    "1-1",
+    "3-1",
+    "4-1",
+    "2-1"
+  ],
+  "DishID": "209-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg",
+  "PreparationTags": [
+    "soaking",
+    "pressure cooking"
+  ]
+}

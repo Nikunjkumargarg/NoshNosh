@@ -1,0 +1,81 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 62,
+  "DishImage": "45-VT-INDN-MAIN/45-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "41 mins",
+    "3": "43 mins",
+    "4": "41 mins"
+  },
+  "averageRating": 4.44,
+  "LandscapeImage": "45-VT-INDN-MAIN/45-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Pasta",
+  "Tag": "INFO",
+  "SK": "INFO#45-VT-INDN-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "3d9ba8a5-e9b2-447b-9380-23b0b2967692"
+  ],
+  "PortraitImage": "45-VT-INDN-MAIN/45-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "Fusilli Alfredo is a variation of the classic Italian dish Fettuccine Alfredo. which is traditionally made with long, flat noodles.",
+  "Allergens": [
+    "Milk"
+  ],
+  "CookTime": "43 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "145",
+    "183",
+    "184",
+    "108",
+    "240",
+    "104",
+    "286",
+    "111",
+    "126",
+    "206",
+    "134",
+    "148",
+    "105"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Main",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Mushroom",
+    "Broccoli",
+    "Sweet corn",
+    "Carrot",
+    "Pasta seasoning",
+    "Black pepper",
+    "Mini fusilli pasta",
+    "Processed cheese",
+    "Fresh cream",
+    "Parsley",
+    "Garlic",
+    "Onion",
+    "Butter"
+  ],
+  "TrayImage": "45-VT-INDN-MAIN/45-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Fusilli Alfredo",
+  "DishDescription": "A comforting and satisfying dish with rich creaminess of Alfredo sauce and delightful texture of spiral-shaped fusilli pasta, creating a flavorful Italian meal loved by many.",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "4-1",
+    "1-1"
+  ],
+  "DishID": "45-VT-INDN-MAIN",
+  "Flavor1": "Creamy",
+  "Flavor2": "Earthy",
+  "Category": "Continental"
+}

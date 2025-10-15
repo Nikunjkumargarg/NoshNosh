@@ -1,0 +1,73 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 9,
+  "DishImage": "167-VT-INDN-MAIN/167-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "38 mins",
+    "2": "47 mins",
+    "3": "47 mins",
+    "4": "53 mins"
+  },
+  "averageRating": 4.67,
+  "LandscapeImage": "167-VT-INDN-MAIN/167-VT-INDN-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1749203585
+    }
+  ],
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#167-VT-INDN-MAIN",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "a3f05afb-0e4f-4b80-8489-a3c2560ec764"
+  ],
+  "PortraitImage": "167-VT-INDN-MAIN/167-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "53 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "304",
+    "151",
+    "104",
+    "110",
+    "130",
+    "128"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "true",
+  "Course": "Main",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Cluster beans (gavar fali)",
+    "Peanuts",
+    "Black pepper",
+    "Chana dal",
+    "Dry chili",
+    "Curry leaves"
+  ],
+  "TrayImage": "167-VT-INDN-MAIN/167-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Andhra Style Cluster Beans Fry",
+  "DishDescription": "A flavorful and spicy dish hailing from the Indian state of Andhra Pradesh. ",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "167-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Nutty",
+  "Category": "Sauteed Vegetable"
+}

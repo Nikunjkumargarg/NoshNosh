@@ -1,0 +1,68 @@
+{
+  "CreatedOn": "1742648364",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 1,
+  "DishImage": "448-VT-CNTL-MAIN/448-VT-CNTL-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "10 mins",
+    "2": "12 mins"
+  },
+  "IngredientsIdList": [
+    "412",
+    "206",
+    "105",
+    "134"
+  ],
+  "averageRating": 4,
+  "LandscapeImage": "448-VT-CNTL-MAIN/448-VT-CNTL-MAIN-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1742725786
+    }
+  ],
+  "MainIngredient": "Rice",
+  "Tag": "INFO",
+  "SK": "INFO#448-VT-CNTL-MAIN",
+  "Consistency": "Whole-meal",
+  "DishCategories": [],
+  "PortraitImage": "448-VT-CNTL-MAIN/448-VT-CNTL-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "10 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "412",
+    "206",
+    "105",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669651",
+  "Ingredients": [
+    "Cooked rice",
+    "Parsley",
+    "Butter",
+    "Garlic"
+  ],
+  "TrayImage": "448-VT-CNTL-MAIN/448-VT-CNTL-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Herb Rice",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1"
+  ],
+  "DishID": "448-VT-CNTL-MAIN",
+  "Flavor1": "Savoury",
+  "Flavor2": "Buttery",
+  "Category": "Continental"
+}

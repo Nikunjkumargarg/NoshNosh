@@ -1,0 +1,87 @@
+{
+  "CreatedOn": "1733827042",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 15,
+  "DishImage": "341-VT-INDN-SNCK/341-VT-INDN-SNCK-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "37 mins",
+    "2": "37 mins",
+    "3": "59 mins",
+    "4": "63 mins"
+  },
+  "averageRating": 4.47,
+  "LandscapeImage": "341-VT-INDN-SNCK/341-VT-INDN-SNCK-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1736504351
+    }
+  ],
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#341-VT-INDN-SNCK",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "b18c38fb-b485-4603-b0d3-7f1ef99760da"
+  ],
+  "PortraitImage": "341-VT-INDN-SNCK/341-VT-INDN-SNCK-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Tree nuts",
+    "Peanut"
+  ],
+  "CookTime": "63 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "151",
+    "109",
+    "374",
+    "128",
+    "138",
+    "202",
+    "387",
+    "159",
+    "134",
+    "402",
+    "166",
+    "249"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Snacks",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Peanuts",
+    "Cashews",
+    "Roasted chana dal",
+    "Curry leaves",
+    "Green chilli",
+    "Hing",
+    "Dry coconut",
+    "Raisins",
+    "Garlic",
+    "Poha (thin flakes)",
+    "Sugar",
+    "Amchur powder"
+  ],
+  "TrayImage": "341-VT-INDN-SNCK/341-VT-INDN-SNCK-TRY.webp",
+  "isPublished": true,
+  "DishName": "Poha Chivda ",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "341-VT-INDN-SNCK",
+  "Flavor1": "Savoury",
+  "Flavor2": "Sweet-scipy",
+  "Category": "Snacks"
+}

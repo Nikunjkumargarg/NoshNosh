@@ -1,0 +1,51 @@
+{
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "241-VT-INDN-MAIN/241-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "31 mins"
+  },
+  "averageRating": 0,
+  "MainIngredient": "Vegetables",
+  "Tag": "INFO",
+  "SK": "INFO#241-VT-INDN-MAIN",
+  "Consistency": "Gravy",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "31 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "170",
+    "136",
+    "109",
+    "368"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": true,
+  "Course": "Main",
+  "LastUpdated": "1757669661",
+  "Ingredients": [
+    "Onion",
+    "Tomato",
+    "Ginger garlic paste",
+    "Cashews",
+    "Salt sugar mix"
+  ],
+  "TrayImage": "241-VT-INDN-MAIN/241-VT-INDN-MAIN-TRY.webp",
+  "isPublished": false,
+  "DishName": "Onion Gravy",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1"
+  ],
+  "DishID": "241-VT-INDN-MAIN",
+  "Flavor1": "Earthy",
+  "Flavor2": "Savoury",
+  "Category": "Curries Veg"
+}

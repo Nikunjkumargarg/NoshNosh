@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1725129000",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 125,
+  "DishImage": "33-VT-INDN-MAIN/33-VT-INDN-MAIN-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "12 mins",
+    "2": "14 mins",
+    "3": "18 mins",
+    "4": "23  mins"
+  },
+  "averageRating": 4.32,
+  "LandscapeImage": "33-VT-INDN-MAIN/33-VT-INDN-MAIN-LND.webp",
+  "MainIngredient": "Grains",
+  "Tag": "INFO",
+  "SK": "INFO#33-VT-INDN-MAIN",
+  "IngredientsIds": [
+    "148",
+    "128",
+    "138",
+    "124",
+    "153",
+    "166",
+    "122",
+    "250",
+    "151"
+  ],
+  "Consistency": "Whole-meal",
+  "DishCategories": [
+    "f049f59d-04a3-48a6-b366-17bd4ae25625"
+  ],
+  "PortraitImage": "33-VT-INDN-MAIN/33-VT-INDN-MAIN-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [
+    "Peanut"
+  ],
+  "CookTime": "23  mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "128",
+    "138",
+    "124",
+    "153",
+    "166",
+    "122",
+    "250",
+    "151"
+  ],
+  "PrepTime": "5 mins",
+  "IngredientDependent": "false",
+  "Course": "Breakfast",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Onion",
+    "Curry leaves",
+    "Green chilli",
+    "Coriander stems",
+    "Poha (medium)",
+    "Sugar",
+    "Coriander leaves",
+    "Lemon juice",
+    "Peanuts"
+  ],
+  "TrayImage": "33-VT-INDN-MAIN/33-VT-INDN-MAIN-TRY.webp",
+  "isPublished": true,
+  "DishName": "Kanda Poha",
+  "DishDescription": "A beloved Maharashtrian dish that showcases the simplicity and versatility of Indian cuisine. Its quick preparation time and nutritious ingredients make it a popular choice for breakfast or as a light meal any time of the day.\n\n\n\n",
+  "Recipes": [
+    "2-1",
+    "3-1",
+    "4-1",
+    "1-1"
+  ],
+  "DishID": "33-VT-INDN-MAIN",
+  "Flavor1": "Spicy",
+  "Flavor2": "Sour",
+  "Category": "Breakfast"
+}

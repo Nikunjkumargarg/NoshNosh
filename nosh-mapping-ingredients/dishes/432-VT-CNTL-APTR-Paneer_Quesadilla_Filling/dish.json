@@ -1,0 +1,89 @@
+{
+  "CreatedOn": "1741942707",
+  "Creator": "Nosh-Sandhya",
+  "Cuisine": "Continental",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 3,
+  "DishImage": "432-VT-CNTL-APTR/432-VT-CNTL-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "14 mins",
+    "2": "15 mins",
+    "3": "17 mins",
+    "4": "21 mins"
+  },
+  "IngredientsIdList": [
+    "148",
+    "106",
+    "214",
+    "213",
+    "150",
+    "326",
+    "122",
+    "250",
+    "134"
+  ],
+  "averageRating": 4.67,
+  "LandscapeImage": "432-VT-CNTL-APTR/432-VT-CNTL-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "sandhya@euphotic.io",
+      "timestamp": 1741944425
+    }
+  ],
+  "MainIngredient": "Cheese",
+  "Tag": "INFO",
+  "SK": "INFO#432-VT-CNTL-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "432-VT-CNTL-APTR/432-VT-CNTL-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "17 mins",
+  "PrepDifficulty": "Easy",
+  "Dishfolder": "",
+  "Type": "Vegetarian",
+  "IngredientIds": [
+    "148",
+    "106",
+    "214",
+    "213",
+    "150",
+    "326",
+    "122",
+    "250",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669654",
+  "Ingredients": [
+    "Onion",
+    "Capsicum",
+    "Red bellpepper",
+    "Yellow bellpepper",
+    "Paneer",
+    "Mexican seasoning",
+    "Coriander leaves",
+    "Lemon juice",
+    "Garlic"
+  ],
+  "TrayImage": "432-VT-CNTL-APTR/432-VT-CNTL-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Paneer Quesadilla Filling",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "432-VT-CNTL-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Savoury",
+  "Category": "Appetizer"
+}

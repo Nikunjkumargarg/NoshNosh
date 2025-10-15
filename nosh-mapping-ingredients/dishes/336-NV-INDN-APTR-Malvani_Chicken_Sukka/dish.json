@@ -1,0 +1,84 @@
+{
+  "CreatedOn": "1733144092",
+  "Creator": "Nosh-Maitreyi",
+  "Cuisine": "Indian",
+  "AvgStar": 4,
+  "Region": [],
+  "ReviewCount": 0,
+  "DishImage": "336-NV-INDN-APTR/336-NV-INDN-APTR-IMG.webp",
+  "CookTimeServingWise": {
+    "1": "26 mins",
+    "2": "32 mins",
+    "3": "37 mins",
+    "4": "41 mins"
+  },
+  "averageRating": 0,
+  "LandscapeImage": "336-NV-INDN-APTR/336-NV-INDN-APTR-LND.webp",
+  "publishHistory": [
+    {
+      "action": "Published",
+      "editor": "maitreyi@euphotic.io",
+      "timestamp": 1733379375
+    }
+  ],
+  "MainIngredient": "Poultry",
+  "Tag": "INFO",
+  "SK": "INFO#336-NV-INDN-APTR",
+  "Consistency": "Dry",
+  "DishCategories": [
+    "96045e88-d9be-4ac1-9f7c-b99a58a3606c"
+  ],
+  "PortraitImage": "336-NV-INDN-APTR/336-NV-INDN-APTR-PRT.webp",
+  "DishTrivia": "",
+  "Allergens": [],
+  "CookTime": "26 mins",
+  "PrepDifficulty": "Medium",
+  "Dishfolder": "",
+  "Type": "Non-Vegetarian",
+  "IngredientIds": [
+    "136",
+    "170",
+    "400",
+    "122",
+    "387",
+    "138",
+    "112",
+    "162",
+    "173",
+    "148",
+    "128",
+    "134"
+  ],
+  "PrepTime": "15 mins",
+  "IngredientDependent": "false",
+  "Course": "Appetizer",
+  "LastUpdated": "1757669653",
+  "Ingredients": [
+    "Ginger garlic paste",
+    "Tomato",
+    "Malvani masala",
+    "Coriander leaves",
+    "Dry coconut",
+    "Green chilli",
+    "Chicken (curry cut)",
+    "Salt",
+    "Turmeric",
+    "Onion",
+    "Curry leaves",
+    "Garlic"
+  ],
+  "TrayImage": "336-NV-INDN-APTR/336-NV-INDN-APTR-TRY.webp",
+  "isPublished": true,
+  "DishName": "Malvani Chicken Sukka",
+  "DishDescription": "",
+  "Recipes": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1"
+  ],
+  "DishID": "336-NV-INDN-APTR",
+  "Flavor1": "Spicy",
+  "Flavor2": "Nutty",
+  "Category": "Appetizer"
+}
